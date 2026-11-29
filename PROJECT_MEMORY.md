@@ -4509,3 +4509,11 @@ Observation 100시간 실무 과정,
 - **적용 내역:**
   1. 전 브라우저(iOS Safari 포함) 호환 및 빠른 초기 로딩을 위해 `720p 30fps H.264(avc1)` 무음 MP4(`yt-dlp -f 136`, 약 10.67MB)로 `assets/videos/final_hero_video.mp4` 교체
   2. `index.html` `<source>` 경로에 캐시버스트(`?v=20261128`) 적용
+
+---
+
+## ⚡ 태권도 겨루기부 보조 AT 정도엽 프로필 사진 규격화 및 연동 (2026-11-29)
+- **프로필 사진 최적화 (`assets/profile_정도엽.jpg`):**
+  - 기존 보조 AT 사진(`profile_조연지.jpg`, `profile_박은지.jpg` 등)과 동일한 상반신 인물 중심 정사각 구도로 크롭 및 `500×500` 웹 최적화 저장
+- **웹 연동 (`index.html`):**
+  - `태권도 겨루기부` 보조 AT 카드의 텍스트 폴백(`도엽`)을 실물 사진(`has-photo`, `assets/profile_정도엽.jpg?v=20261129_jdy`)으로 교체 (겨루기부 보조 AT 4인 전원 실물 사진 완비)
