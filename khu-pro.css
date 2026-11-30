@@ -5766,11 +5766,27 @@ body.intro-modal-disabled #about .assistant-person-item.has-photo:hover {
     background: #B5C0CB;
 }
 
-/* 4. AT 동아리 임원진 가로 3열 정렬 */
+/* 4. AT 동아리 임원진 가로 3열 정렬 (자문위원회 3열과 동일한 아바타 크기 통일) */
 .modern-profile-grid.grid-exec-3col {
     display: grid !important;
     grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-    gap: 24px !important;
+    gap: 24px 20px !important;
+}
+.modern-profile-grid.grid-exec-3col .modern-profile-card {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+    padding: 18px 0 22px !important;
+}
+.modern-profile-grid.grid-exec-3col .modern-avatar-container {
+    width: 112px !important;
+    height: 112px !important;
+    min-width: 112px !important;
+    aspect-ratio: 1 / 1 !important;
+    margin-bottom: 0 !important;
+    border-radius: 14px;
+    overflow: hidden;
 }
 
 /* 5. 현장 지원 12장 사진 그리드 (캡션 없음) */
