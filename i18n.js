@@ -45,7 +45,7 @@
         // [히어로 메인 배너 (#hero)]
         {
             selector: '#hero .hero-title',
-            en: '<span class="thin text-white">Leading the Future of Sports Medicine</span><br><span class="bold text-white">Kyung Hee University <span class="accent-text">AT Center</span></span>'
+            en: '<span class="thin text-white">The Standard of Sports Medicine</span><br><span class="bold text-white">Kyung Hee University <span class="accent-text">ATHLETIC TRAINING</span></span>'
         },
         {
             selector: '#hero .hero-description',
@@ -682,6 +682,10 @@
             '<li id="adv-son-line2">Director, KSIA · Professor, Eulji Univ. FMP · Mentor, KHU Campus Town</li>' +
             '<li id="adv-son-line3">Certified Public Accountant (KICPA)</li>' +
             '<li id="adv-son-line4">Former CPA, Deloitte Anjin · Seoul/KISED Evaluator · Samsung Biologics IPO Advisor</li>',
+        'J. Ty Hopkins':
+            '<li id="adv-hopkins-line1">Professor and Chair, Dept. of Exercise Sciences, Brigham Young University</li>' +
+            '<li id="adv-hopkins-line2">Editor, Journal of Athletic Training</li>' +
+            '<li id="adv-hopkins-line3">PhD in Life Sciences (Sports Medicine), Indiana State University</li>',
         '박성주':
             '<li id="adv-parksj-line1">Professor, Dept. of Sport Education, Kookmin University</li>' +
             '<li id="adv-parksj-line2">PhD in Physical Education (The Ohio State University)</li>' +
@@ -690,24 +694,28 @@
             '<li id="adv-parksj-line5">Director, Institute of Sport Ethics</li>',
         '박지홍, PhD, AT, CSCS':
             '<li>Professor, Dept. of Sports Medicine, Kyung Hee University</li>' +
+            '<li>Faculty Advisor, Athletic Training Laboratory &amp; Center</li>' +
             '<li>PhD in Exercise Sciences (Physical Medicine &amp; Rehabilitation), Brigham Young University</li>' +
             '<li>Office: College of Physical Education #422 (031-201-2721)</li>' +
             '<li>jihong.park@khu.ac.kr</li>',
         '오성민, PhD':
-            '<li>Research Professor, Dept. of Sports Medicine, Kyung Hee University</li>' +
-            '<li>Ph.D. in Motor Control &amp; Sport Psych, Sungkyunkwan University</li>' +
+            '<li>Lecturer, Dept. of Sports Medicine, Kyung Hee University</li>' +
+            '<li>PhD in Physical Education (Sport Psychology, Motor Control), Sungkyunkwan University</li>' +
             '<li>Laboratory: Seonseung-gwan AT Center</li>' +
             '<li>sungminoh@khu.ac.kr</li>',
         '김준영 실장':
             '<li>Education: M.S. in Physical Education (Athletic Training),<br>Kyung Hee University</li>' +
             '<li>Courses: Rehab Exercise &amp; Sports Taping Lab</li>' +
+            '<li>031-201-2787</li>' +
             '<li>junyoung0366@khu.ac.kr</li>',
         '최현곤 재활팀장':
             '<li>Education: M.S in Sports medicine &amp; science (Athletic Training),<br>Kyung Hee University</li>' +
+            '<li>031-201-2787</li>' +
             '<li>gusrhs24@khu.ac.kr</li>',
         '이재욱 연구팀장':
             '<li>Education: M.S. in Physical Education (Athletic Training),<br>Kyung Hee University</li>' +
             '<li>Courses: S&amp;C, Athletic Injury Management,<br>Resistance Exercise Lab</li>' +
+            '<li>031-201-2786</li>' +
             '<li>jwlee0102@khu.ac.kr</li>'
     };
 
