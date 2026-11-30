@@ -5678,7 +5678,6 @@ body.intro-modal-disabled #about .assistant-person-item.has-photo:hover {
     box-shadow: none;
 }
 .about-duty-card:last-child {
-    border-top-color: #18181B;
     border-left: 1px solid rgba(17, 17, 17, 0.1);
     padding: 20px 0 12px 28px;
 }
@@ -5694,7 +5693,7 @@ body.intro-modal-disabled #about .assistant-person-item.has-photo:hover {
     margin-bottom: 14px;
 }
 .about-duty-badge.is-external {
-    color: #18181B;
+    color: #9A1B2F;
     background: transparent;
 }
 .about-duty-list {
@@ -5722,9 +5721,6 @@ body.intro-modal-disabled #about .assistant-person-item.has-photo:hover {
     height: 4px;
     border-radius: 50%;
     background: #9A1B2F;
-}
-.about-duty-card:last-child .about-duty-list li::before {
-    background: #52525B;
 }
 .duty-app-link {
     display: inline-flex;
