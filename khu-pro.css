@@ -5845,3 +5845,22 @@ body.intro-modal-disabled #about .assistant-person-item.has-photo:hover {
         gap: 8px;
     }
 }
+
+/* =========================================================
+   전 기기·전 브라우저(iOS Safari 포함) 가로 넘침 및 타이틀 잘림 원천 차단
+   ========================================================= */
+html,
+body {
+    max-width: 100% !important;
+    overflow-x: clip !important;
+}
+#hero .hero-container {
+    max-width: min(var(--container-max, 1240px), 100%);
+    box-sizing: border-box;
+}
+#hero .hero-title,
+#hero .hero-description {
+    max-width: 100%;
+    overflow-wrap: break-word;
+    word-break: keep-all;
+}
