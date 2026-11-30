@@ -5651,46 +5651,51 @@ body.intro-modal-disabled #about .assistant-person-item.has-photo:hover {
     text-align: left !important;
 }
 
-/* 2. 소개 — 주요 업무 (교내 / 교외 2열) */
+/* 2. 소개 — 주요 업무 (교내 / 교외 2열 보더리스 오픈 에디토리얼) */
 .about-duties-section {
-    margin-top: 36px;
-    padding-top: 28px;
-    border-top: 1px solid rgba(17, 17, 17, 0.1);
+    margin-top: 40px;
+    padding-top: 32px;
+    border-top: 1px solid rgba(17, 17, 17, 0.12);
 }
 .about-duties-heading {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     font-weight: 800;
     color: #111111;
     letter-spacing: -0.02em;
-    margin: 0 0 18px 0;
+    margin: 0 0 22px 0;
 }
 .about-duties-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
+    gap: 0;
 }
 .about-duty-card {
-    background: #FFFFFF;
-    border: 1px solid rgba(17, 17, 17, 0.08);
-    border-radius: 14px;
-    padding: 22px 24px;
-    box-shadow: 0 4px 18px rgba(17, 24, 39, 0.03);
+    background: transparent;
+    border: none;
+    border-top: 2px solid #9A1B2F;
+    border-radius: 0;
+    padding: 20px 28px 12px 0;
+    box-shadow: none;
+}
+.about-duty-card:last-child {
+    border-top-color: #18181B;
+    border-left: 1px solid rgba(17, 17, 17, 0.1);
+    padding: 20px 0 12px 28px;
 }
 .about-duty-badge {
-    display: inline-flex;
-    align-items: center;
-    padding: 4px 12px;
-    border-radius: 999px;
-    font-size: 0.78rem;
+    display: inline-block;
+    padding: 0;
+    border-radius: 0;
+    font-size: 0.96rem;
     font-weight: 800;
-    letter-spacing: 0.04em;
+    letter-spacing: -0.01em;
     color: #9A1B2F;
-    background: rgba(154, 27, 47, 0.09);
+    background: transparent;
     margin-bottom: 14px;
 }
 .about-duty-badge.is-external {
-    color: #002F6C;
-    background: rgba(0, 47, 108, 0.08);
+    color: #18181B;
+    background: transparent;
 }
 .about-duty-list {
     list-style: none;
@@ -5698,13 +5703,13 @@ body.intro-modal-disabled #about .assistant-person-item.has-photo:hover {
     padding: 0;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 11px;
 }
 .about-duty-list li {
     position: relative;
     padding-left: 14px;
     font-size: 0.94rem;
-    line-height: 1.6;
+    line-height: 1.62;
     color: #27272A;
     word-break: keep-all;
 }
@@ -5713,10 +5718,13 @@ body.intro-modal-disabled #about .assistant-person-item.has-photo:hover {
     position: absolute;
     left: 0;
     top: 10px;
-    width: 5px;
-    height: 5px;
+    width: 4px;
+    height: 4px;
     border-radius: 50%;
     background: #9A1B2F;
+}
+.about-duty-card:last-child .about-duty-list li::before {
+    background: #52525B;
 }
 .duty-app-link {
     display: inline-flex;
@@ -5726,14 +5734,15 @@ body.intro-modal-disabled #about .assistant-person-item.has-photo:hover {
     border-radius: 999px;
     font-size: 0.78rem;
     font-weight: 700;
-    color: #FFFFFF !important;
-    background: #9A1B2F;
+    color: #9A1B2F !important;
+    background: rgba(154, 27, 47, 0.08);
+    border: 1px solid rgba(154, 27, 47, 0.25);
     text-decoration: none;
-    transition: background 0.18s ease, transform 0.18s ease;
+    transition: background 0.18s ease, color 0.18s ease;
 }
 .duty-app-link:hover {
-    background: #7A1424;
-    transform: translateY(-1px);
+    background: #9A1B2F;
+    color: #FFFFFF !important;
 }
 
 /* 3. 자문위원회 3명 x 2줄 그리드 & 박성주 원본 비율 */
@@ -5834,6 +5843,11 @@ body.intro-modal-disabled #about .assistant-person-item.has-photo:hover {
     .modern-profile-grid.grid-advisory.grid-advisory-3col,
     .modern-profile-grid.grid-exec-3col {
         grid-template-columns: 1fr !important;
+    }
+    .about-duty-card,
+    .about-duty-card:last-child {
+        border-left: none;
+        padding: 20px 0 24px 0;
     }
     .v2-photo-grid-12 {
         grid-template-columns: repeat(3, minmax(0, 1fr));
