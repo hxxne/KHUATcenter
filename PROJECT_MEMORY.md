@@ -4549,3 +4549,11 @@ Observation 100시간 실무 과정,
 
 ## ⚡ 현장 지원(`#field-support`) 영문 라벨 및 3개 파트 문구 업데이트 (2026-11-30)
 - **내용:** 기존 2장 사진+갤러리 버튼 레이아웃을 유지한 채 `FIELD SUPPORT` → `ATHLETIC TRAINING SERVICE`, `현장지원` → `현장 지원` 및 3개 파트(체육부 AT / 스포츠 현장 부상 예방 및 컨디셔닝 서비스 지원 / 스포츠재활 프로그램 운영) 세부 문구 국·영문 업데이트
+
+---
+
+## ⚡ 현장 지원(`#field-support`) 01~03 영문 라벨 제거·제목 교체 및 전역 가독성 개선 (2026-12-01)
+- **내용:**
+  - `#field-support`의 `01 · ATHLETIC TRAINING`, `02 · EVENT MEDICAL`, `03 · SPORTS REHABILITATION` 라벨 삭제
+  - 3개 파트 제목을 `경희대학교 체육부`, `스포츠 현장 부상 예방 및 컨디셔닝 서비스 지원`, `경희대학교 교직원 1:1 스포츠재활 체력단련 프로그램`으로 정비
+  - 전역 `word-break: keep-all` + 제목 `text-wrap: balance` 및 `#field-support` 좌측 텍스트 열 여유 폭(`minmax(280px, 340px)`) 적용으로 문장 잘림 없이 자연스러운 줄바꿈 구현
