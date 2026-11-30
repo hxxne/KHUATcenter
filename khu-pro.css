@@ -400,8 +400,9 @@ a {
     position: relative;
     width: 100%;
     max-width: 100%;
-    height: min(92vh, 840px);
-    min-height: 600px;
+    height: clamp(460px, 56.25vw, 660px);
+    min-height: 440px;
+    max-height: calc(100vh - var(--header-height) - 20px);
     display: flex;
     align-items: center;
     background-color: var(--bg-dark);
@@ -444,9 +445,9 @@ a {
 }
 
 .hero-title {
-    margin: 0 0 22px 0;
-    font-size: clamp(2.25rem, 4.9vw, 4.1rem);
-    line-height: 1.12;
+    margin: 0 0 18px 0;
+    font-size: clamp(1.9rem, 4.1vw, 3.45rem);
+    line-height: 1.15;
     letter-spacing: -0.035em;
     color: #FFFFFF;
 }
