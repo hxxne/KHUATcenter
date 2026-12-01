@@ -4607,3 +4607,11 @@ Observation 100시간 실무 과정,
 ## ⚡ 메인 히어로(인트로) 홍보영상 최신본 교체 (2026-12-01)
 - **원본 소스:** YouTube (`https://youtu.be/hjbpnLivYxk`)
 - **적용 내역:** `720p 30fps H.264(avc1)` 무음 MP4(`9.86MB`)로 `assets/videos/final_hero_video.mp4` 교체 및 `index.html` 캐시버스트(`?v=20261201_v2`) 갱신
+
+---
+
+## ⚡ 구성원 6인 AT 관심사 추가 및 대학원생 2인 연구 주제 업데이트 (2026-12-01)
+- **관심사 1줄 추가 (학번/과정 하단):** `조연지`, `이도형`, `홍진후`, `윤서연`, `유승아`, `송찬`
+- **대학원생 연구 주제 수정:**
+  - `권준홍`: `Fatigue dose via velocity-loss (VL) thresholds and injury-risk markers`
+  - `조현준`: `발목 정렬과 무릎의 연관성`
