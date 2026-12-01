@@ -6905,26 +6905,25 @@
         // }
     };
 
-    // 역대 수상자 무대(.award-stage-v2)에 공개된 현재 소속·진로 미리보기 자동 연동
+    // 역대 수상자 무대(.award-stage-v2)에 현재 소속·진로 미리보기 자동 연동 (정보 없음/미공개 시 '미공개' 표기)
     (function populateAwardStageCareers() {
-        const hiddenValues = new Set(["", "미공개", "정보 준비중"]);
         document.querySelectorAll('.award-stage-v2 .award-stage-cell:not(.is-dual-cell)').forEach(cell => {
             const nameEl = cell.querySelector('.honor-name-text');
             if (!nameEl) return;
             const koName = nameEl.textContent.trim();
-            const career = alumniCareerData[koName] || alumniCareerData[koName.replace(/\s+/g, '')] || "";
-            if (!career || hiddenValues.has(career.trim())) return;
+            const raw = (alumniCareerData[koName] || alumniCareerData[koName.replace(/\s+/g, '')] || "").trim();
+            const displayCareer = (raw && raw !== "정보 준비중") ? raw : "미공개";
             const span = document.createElement('span');
-            span.className = 'award-stage-career';
-            span.textContent = career.trim();
+            span.className = 'award-stage-career' + (displayCareer === '미공개' ? ' is-private' : '');
+            span.textContent = displayCareer;
             cell.appendChild(span);
         });
         document.querySelectorAll('.award-stage-v2 .award-stage-dual-btn').forEach(btn => {
             const nameEl = btn.querySelector('.honor-name-text');
             if (!nameEl) return;
             const koName = nameEl.textContent.trim();
-            const career = alumniCareerData[koName] || alumniCareerData[koName.replace(/\s+/g, '')] || "";
-            if (!career || hiddenValues.has(career.trim())) return;
+            const raw = (alumniCareerData[koName] || alumniCareerData[koName.replace(/\s+/g, '')] || "").trim();
+            const displayCareer = (raw && raw !== "정보 준비중") ? raw : "미공개";
             const headWrap = document.createElement('span');
             headWrap.className = 'award-stage-dual-head';
             while (btn.firstChild) {
@@ -6932,8 +6931,8 @@
             }
             btn.appendChild(headWrap);
             const span = document.createElement('span');
-            span.className = 'award-stage-career';
-            span.textContent = career.trim();
+            span.className = 'award-stage-career' + (displayCareer === '미공개' ? ' is-private' : '');
+            span.textContent = displayCareer;
             btn.classList.add('has-career');
             btn.appendChild(span);
         });
