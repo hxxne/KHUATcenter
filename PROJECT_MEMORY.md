@@ -4615,3 +4615,10 @@ Observation 100시간 실무 과정,
 - **대학원생 연구 주제 수정:**
   - `권준홍`: `Fatigue dose via velocity-loss (VL) thresholds and injury-risk markers`
   - `조현준`: `발목 정렬과 무릎의 연관성`
+
+---
+
+## ⚡ 활동 사진 카드 부가 설명 제거 및 부서/태그 단독 표기 통일 (2026-12-01)
+- **내용:**
+  - 메인 페이지 `현장 지원`(`#field-support`), `연구`(`#research`), `교육`(`#education`)의 모든 사진 카드(`.v2-photo-caption`)에서 `대회 현장 케어`, `경기장 스포츠 테이핑` 등 부가 설명 텍스트를 제거하고 부서/카테고리 태그(`.v2-photo-tag`)만 단독 표기
+  - 주제별 사진 팝업 모달(`#topic-gallery-modal`)의 모든 카드에서도 `<span class="topic-gallery-cap">`을 제거하고 `<span class="topic-gallery-tag">`(부서/태그)만 1줄로 깔끔하게 표시되도록 스타일(`khu-pro.css?v=20261201_tag_only`) 및 라이트박스 캡션 통일

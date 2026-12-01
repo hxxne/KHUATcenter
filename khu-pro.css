@@ -6454,21 +6454,15 @@ h1, h2, h3, .v2-step-title, .about-lead {
     opacity: 1;
 }
 .topic-gallery-meta {
-    padding: 11px 13px 13px;
+    padding: 11px 14px;
     display: flex;
-    flex-direction: column;
-    gap: 3px;
+    align-items: center;
 }
 .topic-gallery-tag {
-    font-size: 0.73rem;
-    font-weight: 800;
-    color: #9A1B2F;
-}
-.topic-gallery-cap {
     font-size: 0.86rem;
-    font-weight: 600;
-    color: #18181B;
-    line-height: 1.4;
+    font-weight: 700;
+    color: #9A1B2F;
+    line-height: 1.35;
 }
 
 @media (max-width: 768px) {
