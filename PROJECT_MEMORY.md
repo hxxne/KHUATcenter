@@ -4629,3 +4629,12 @@ Observation 100시간 실무 과정,
 - **내용:**
   - 메인 `교육` 섹션(`#education` → `AT Center 정기교육`)의 2개 카드에 `SEMINAR_SLIDES['2026_09']`(15장), `INSERVICE_SLIDES['2026_2_3']`(6장) 멀티 슬라이드 연동 및 우측 상단 장수 배지(`.v2-slide-count`) 추가
   - `AT Center 정기교육` `[ + 더보기 ]` 팝업(`#topic-gallery-modal` → `edu-regular`)에 정기 세미나 3종(`2026_09` 15장, `2026_03` 19장, `2025_09` 20장)과 2026-2학기 정기 In-service 6종(`1~6회차`) 전원 연동 — 각 카드 클릭 시 고화질 멀티 슬라이드 라이트박스에서 좌우 화살표·키보드로 전체 사진 넘겨보기 지원 (`khu-pro.css?v=20261201_seminar_slides`)
+
+---
+
+## ⚡ 영문 전환(`English`) 미번역 항목 전수 보완 및 권준홍 연구주제 한·영 전환 (2026-12-01)
+- **내용:**
+  - **권준홍 연구주제:** 한국어 모드 `속도 손실(VL) 역치를 통한 피로량과 부상 위험 지표` / English 모드 `Fatigue dose via velocity-loss (VL) thresholds and injury-risk markers` 이중 언어 전환 적용
+  - **대학원생·구성원 미번역 항목:** `유영민`, `조현준` 연구주제 및 `조연지`, `이도형`, `홍진후`, `송찬`, `유승아`, `윤서연` 관심사 10개 항목에 `data-ko` / `data-en` 영문 번역 전면 추가
+  - **주제별 사진 더보기 팝업 (`#topic-gallery-modal`):** 전체 6개 카테고리 모든 사진 카드에 `tagEn`, `captionEn` 추가하여 English 모드에서 팝업·라이트박스까지 100% 영문 전환 지원
+  - **동문 모달 (`#alumni-modal`):** `인스타그램` / `블로그` 버튼 영문(`Instagram` / `Blog`) 전환 지원
