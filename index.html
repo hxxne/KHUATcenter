@@ -34,7 +34,7 @@
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="khu-modals.css?v=20261111_pro2">
-    <link rel="stylesheet" href="khu-pro.css?v=20261201_research4_clean">
+    <link rel="stylesheet" href="khu-pro.css?v=20261201_ledger4">
     <link rel="stylesheet" href="ui-motion-bklit.css?v=20261116_editorial">
 </head>
 <body>
@@ -1776,109 +1776,50 @@
                 <div class="divider"></div>
             </div>
 
-            <!-- 좌우 비대칭 에디토리얼 스플릿 (좌: 173,316건 히어로 | 우: 547명 교육 · 64편 연구 2단 스택) -->
-            <div class="v2-journey-part-label"><span class="jp-num">PART 01</span><span class="jp-name" data-ko="누적기록" data-en="Achievements">누적기록</span><span class="jp-line"></span></div>
-            <div class="asymmetric-ledger">
-
-                <!-- 좌측 히어로 블록: 서비스 대표 수치 -->
-                <div class="ledger-hero-pane ledger-row-srv">
-                    <span class="ledger-watermark" aria-hidden="true">2013–2026</span>
-                    <div class="ledger-hero-top">
-                        <span class="ledger-cat">서비스</span>
+            <!-- 4열 균등 에디토리얼 누적기록 (SERVICE · EDUCATION · RESEARCH · PATENT) -->
+            <div class="ledger-grid-4">
+                <div class="ledger-card-4 ledger-row-srv">
+                    <div class="ledger-card-4-top">
+                        <span class="ledger-cat">SERVICE</span>
                     </div>
-                    <div class="ledger-hero-num-wrap">
+                    <div class="ledger-num-col">
                         <span class="stat-number metric-num" data-target="173316">173,316</span>
-                        <span class="stat-unit">건</span>
-                    </div>
-
-                    <!-- 13년 아카이브 타임라인 눈금 바 -->
-                    <div class="ledger-timeline-strip" aria-hidden="true">
-                        <div class="lt-track">
-                            <span class="lt-node"><i class="lt-dot"></i><em>2013</em></span>
-                            <span class="lt-node"><i class="lt-dot"></i><em>2017</em></span>
-                            <span class="lt-node"><i class="lt-dot"></i><em>2021</em></span>
-                            <span class="lt-node lt-node-now"><i class="lt-dot"></i><em>2026</em></span>
-                        </div>
-                    </div>
-
-                    <div class="ledger-hero-bottom">
-                        <h3 class="ledger-title">부상 예방 및 컨디셔닝</h3>
-                        <p class="ledger-desc">급성 · 만성 손상 재활, 컨디셔닝, 퍼포먼스 향상, 저항 운동, 스포츠 테이핑</p>
+                        <span class="stat-unit" data-ko="건" data-en="">건</span>
                     </div>
                 </div>
 
-                <!-- 우측 2단 스택: 교육 · 연구 -->
-                <div class="ledger-stack-pane">
-
-                    <!-- 상단: 교육 부문 (클릭 시 교육 모달) -->
-                    <div class="ledger-stack-item ledger-row-edu clickable-stat-card" id="btn-edu-modal" role="button" tabindex="0" onclick="openPillarModal('edu')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openPillarModal('edu');}" title="클릭하여 교육 과정 세부내용 확인" aria-label="AT 센터 기본 교육 이수 547명 - 교육 과정 세부내용 보기">
-                        <div class="ledger-stack-top">
-                            <span class="ledger-cat">교육</span>
-                            <span class="ledger-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
-                        </div>
-                        <div class="ledger-num-col">
-                            <span class="stat-number metric-num" data-target="547">547</span>
-                            <span class="stat-unit">명</span>
-                        </div>
-                        <h3 class="ledger-title">AT 센터 기본 교육 이수</h3>
-                        <p class="ledger-desc">AT Center 100시간 관찰 경험, 응급처치/심폐소생술 자격, 성희롱/폭력 예방교육, Modality 교육, 학술 세미나 전 과정 이수</p>
+                <div class="ledger-card-4 ledger-row-edu clickable-stat-card" id="btn-edu-modal" role="button" tabindex="0" onclick="openPillarModal('edu')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openPillarModal('edu');}" title="클릭하여 교육 과정 세부내용 확인" aria-label="EDUCATION 547명 - 교육 과정 세부내용 보기">
+                    <div class="ledger-card-4-top">
+                        <span class="ledger-cat">EDUCATION</span>
+                        <span class="ledger-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
                     </div>
-
-                    <!-- 하단: 연구 부문 (클릭 시 논문 모달) -->
-                    <div class="ledger-stack-item ledger-row-res clickable-stat-card" id="btn-research-modal" role="button" tabindex="0" onclick="openResearchModal()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openResearchModal();}" title="클릭하여 연구 논문 목록 확인" aria-label="국내외 학술 연구 논문 64편 - 논문 64편 목록 보기">
-                        <div class="ledger-stack-top">
-                            <span class="ledger-cat">연구</span>
-                            <span class="ledger-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
-                        </div>
-                        <div class="ledger-num-col">
-                            <span class="stat-number metric-num" data-target="64">64</span>
-                            <span class="stat-unit">편</span>
-                        </div>
-                        <h3 class="ledger-title">국내외 학술 연구 논문</h3>
-                        <p class="ledger-desc">국내외 스포츠과학 및 임상 저널 출판 및 학술대회 발표</p>
-                        <!-- 실제 수록 저널 논문 연도별 분포 막대 (2012~2026) -->
-                        <div class="ledger-real-bars" aria-label="연도별 저널 논문 발표 분포 (2012~2026)">
-                            <div class="lbar-list">
-                                <span class="lbar" style="--h:33%" title="2012: 3편"></span>
-                                <span class="lbar" style="--h:22%" title="2013: 2편"></span>
-                                <span class="lbar" style="--h:11%" title="2014: 1편"></span>
-                                <span class="lbar" style="--h:11%" title="2015: 1편"></span>
-                                <span class="lbar" style="--h:11%" title="2016: 1편"></span>
-                                <span class="lbar" style="--h:44%" title="2017: 4편"></span>
-                                <span class="lbar" style="--h:11%" title="2018: 1편"></span>
-                                <span class="lbar" style="--h:11%" title="2019: 1편"></span>
-                                <span class="lbar" style="--h:44%" title="2020: 4편"></span>
-                                <span class="lbar lbar-peak" style="--h:100%" title="2021: 9편"></span>
-                                <span class="lbar lbar-peak" style="--h:89%" title="2022: 8편"></span>
-                                <span class="lbar" style="--h:33%" title="2023: 3편"></span>
-                                <span class="lbar lbar-peak" style="--h:78%" title="2024: 7편"></span>
-                                <span class="lbar" style="--h:33%" title="2025: 3편"></span>
-                                <span class="lbar lbar-peak" style="--h:67%" title="2026: 6편"></span>
-                            </div>
-                            <div class="lbar-axis">
-                                <span>2012</span>
-                                <span data-ko="연도별 저널 논문 추이 (최대 2021 · 9편)" data-en="Annual Journal Output (Peak 2021 · 9)">연도별 저널 논문 추이 (최대 2021 · 9편)</span>
-                                <span>2026</span>
-                            </div>
-                        </div>
+                    <div class="ledger-num-col">
+                        <span class="stat-number metric-num" data-target="547">547</span>
+                        <span class="stat-unit" data-ko="명" data-en="">명</span>
                     </div>
-
-                    <!-- 하단 추가: 특허출원 부문 -->
-                    <div class="ledger-stack-item ledger-row-patent">
-                        <div class="ledger-stack-top">
-                            <span class="ledger-cat" data-ko="특허출원" data-en="Patents">특허출원</span>
-                            <span class="ledger-patent-period">2025–2026년</span>
-                        </div>
-                        <div class="ledger-num-col">
-                            <span class="stat-number metric-num" data-target="3">3</span>
-                            <span class="stat-unit" data-ko="건" data-en="filed">건</span>
-                        </div>
-                        <h3 class="ledger-title" data-ko="특허출원 3건 (2025-2026년)" data-en="3 Patent Applications (2025–2026)">특허출원 3건 (2025-2026년)</h3>
-                        <p class="ledger-desc" data-ko="스포츠의학·운동재활 기반 데이터 측정 및 컨디셔닝 기술 특허 출원" data-en="Patent applications in sports medicine, rehabilitation assessment, and conditioning technologies">스포츠의학·운동재활 기반 데이터 측정 및 컨디셔닝 기술 특허 출원</p>
-                    </div>
-
                 </div>
 
+                <div class="ledger-card-4 ledger-row-res clickable-stat-card" id="btn-research-modal" role="button" tabindex="0" onclick="openResearchModal()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openResearchModal();}" title="클릭하여 연구 논문 목록 확인" aria-label="RESEARCH 64편 - 논문 64편 목록 보기">
+                    <div class="ledger-card-4-top">
+                        <span class="ledger-cat">RESEARCH</span>
+                        <span class="ledger-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                    <div class="ledger-num-col">
+                        <span class="stat-number metric-num" data-target="64">64</span>
+                        <span class="stat-unit" data-ko="편" data-en="">편</span>
+                    </div>
+                </div>
+
+                <div class="ledger-card-4 ledger-row-patent">
+                    <div class="ledger-card-4-top">
+                        <span class="ledger-cat">PATENT</span>
+                        <span class="ledger-patent-period">2025–2026</span>
+                    </div>
+                    <div class="ledger-num-col">
+                        <span class="stat-number metric-num" data-target="3">3</span>
+                        <span class="stat-unit" data-ko="건" data-en="">건</span>
+                    </div>
+                </div>
             </div>
         </div>
     </div>

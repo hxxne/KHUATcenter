@@ -5976,3 +5976,93 @@ h1, h2, h3, .v2-step-title, .about-lead {
     color: #9A1B2F;
     white-space: nowrap;
 }
+
+/* =========================================================
+   누적기록 4열 균등 미니멀 에디토리얼 그리드 (SERVICE · EDUCATION · RESEARCH · PATENT)
+   ========================================================= */
+.ledger-grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-top: 1.5px solid #18181B;
+    border-bottom: 1px solid rgba(17, 17, 17, 0.12);
+    margin-top: 28px;
+}
+.ledger-card-4 {
+    padding: 32px 24px 36px;
+    border-right: 1px solid rgba(17, 17, 17, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+    background: transparent;
+    transition: background 0.18s ease;
+}
+.ledger-card-4:first-child {
+    padding-left: 4px;
+}
+.ledger-card-4:last-child {
+    border-right: none;
+    padding-right: 4px;
+}
+.ledger-card-4.clickable-stat-card {
+    cursor: pointer;
+}
+.ledger-card-4.clickable-stat-card:hover {
+    background: rgba(154, 27, 47, 0.035);
+}
+.ledger-card-4-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+.ledger-card-4 .ledger-cat {
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    color: #9A1B2F;
+    text-transform: uppercase;
+}
+.ledger-card-4 .ledger-num-col {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+    flex-wrap: nowrap;
+}
+.ledger-card-4 .stat-number.metric-num {
+    font-size: clamp(2.1rem, 3.1vw, 3.1rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    color: #111111;
+}
+.ledger-card-4 .stat-unit {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #52525B;
+}
+@media (max-width: 960px) {
+    .ledger-grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .ledger-card-4:nth-child(2n) {
+        border-right: none;
+    }
+    .ledger-card-4:nth-child(1),
+    .ledger-card-4:nth-child(2) {
+        border-bottom: 1px solid rgba(17, 17, 17, 0.1);
+    }
+}
+@media (max-width: 520px) {
+    .ledger-grid-4 {
+        grid-template-columns: 1fr;
+    }
+    .ledger-card-4 {
+        border-right: none;
+        border-bottom: 1px solid rgba(17, 17, 17, 0.1);
+        padding: 24px 4px;
+    }
+    .ledger-card-4:last-child {
+        border-bottom: none;
+    }
+}
