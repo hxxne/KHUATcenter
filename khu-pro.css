@@ -6211,3 +6211,25 @@ h1, h2, h3, .v2-step-title, .about-lead {
     font-size: 0.85rem;
     color: #A1A1AA;
 }
+
+/* =========================================================
+   후원(#donate) 발전기금 영역 배경 — 경희대학교 공식 교표 워터마크
+   ========================================================= */
+#donate .donate-hero-banner {
+    position: relative;
+    overflow: hidden;
+}
+#donate .donate-hero-banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('assets/khu_logo.png') center 48% / min(680px, 88vw) auto no-repeat;
+    opacity: 0.095;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+    z-index: 0;
+}
+#donate .donate-hero-content {
+    position: relative;
+    z-index: 2;
+}
