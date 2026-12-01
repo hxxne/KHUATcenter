@@ -5952,13 +5952,26 @@ h1, h2, h3, .v2-step-title, .about-lead {
 }
 .v2-research-item-top {
     display: flex;
-    align-items: center;
+    align-items: baseline;
     justify-content: space-between;
     gap: 12px;
-    margin-bottom: 4px;
+    margin-bottom: 8px;
+}
+.v2-research-item.is-clickable .v2-step-title {
+    margin: 0;
+    font-size: 1.24rem;
+    line-height: 1.35;
+}
+.v2-research-item.is-clickable .v2-step-desc {
+    margin: 0;
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: #52525B;
+    word-break: keep-all;
+    text-wrap: pretty;
 }
 .v2-research-count {
-    font-size: 0.78rem;
+    font-size: 0.82rem;
     font-weight: 700;
     color: #9A1B2F;
     white-space: nowrap;
