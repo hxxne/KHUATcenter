@@ -34,7 +34,7 @@
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="khu-modals.css?v=20261111_pro2">
-    <link rel="stylesheet" href="khu-pro.css?v=20261201_adv3">
+    <link rel="stylesheet" href="khu-pro.css?v=20261201_appmodal">
     <link rel="stylesheet" href="ui-motion-bklit.css?v=20261116_editorial">
 </head>
 <body>
@@ -181,7 +181,7 @@
                                     <li data-ko="스포츠 현장 부상 예방 및 컨디셔닝 서비스 지원 (프로스포츠, 국가대표, 초·중·고 학생 선수, 생활체육 참여자)" data-en="On-site injury prevention and conditioning support (pro sports, national teams, youth athletes, and community sports)">스포츠 현장 부상 예방 및 컨디셔닝 서비스 지원 (프로스포츠, 국가대표, 초·중·고 학생 선수, 생활체육 참여자)</li>
                                     <li>
                                         <span data-ko="모바일 앱 기반 운동 기록 및 처방 플랫폼 제공" data-en="Mobile app-based exercise logging and prescription platform">모바일 앱 기반 운동 기록 및 처방 플랫폼 제공</span>
-                                        <a href="#contact" class="duty-app-link" id="duty-app-link" title="모바일 앱 플랫폼 연결 링크" data-ko="클릭" data-en="Click">클릭</a>
+                                        <button type="button" class="duty-app-link" id="duty-app-link" onclick="openAppDownloadModal()" title="PaceMind 모바일 앱 다운로드 (Android / iOS)" data-ko="클릭" data-en="Click">클릭</button>
                                     </li>
                                     <li data-ko="체력단련 및 재활운동 시설 운영 컨설팅" data-en="Consulting for strength, conditioning, and rehabilitation facility operations">체력단련 및 재활운동 시설 운영 컨설팅</li>
                                     <li data-ko="근골격계 질환 예방 및 건강 증진/유지 전략 교육 프로그램 개발 및 교육" data-en="Development and delivery of educational programs for musculoskeletal injury prevention and health promotion">근골격계 질환 예방 및 건강 증진/유지 전략 교육 프로그램 개발 및 교육</li>
@@ -7782,5 +7782,53 @@ window.showEditorialYear = function(year, btn) {
             }
         });
     })();
+    </script>
+
+    <!-- PaceMind 모바일 앱 다운로드 선택 모달 (Android / iOS) -->
+    <div id="app-download-modal" class="app-download-modal" role="dialog" aria-modal="true" aria-labelledby="app-modal-title" style="display: none;" onclick="closeAppDownloadModal()">
+        <div class="app-download-dialog" onclick="event.stopPropagation()">
+            <button type="button" class="app-download-close" onclick="closeAppDownloadModal()" aria-label="닫기"><i class="fa-solid fa-xmark"></i></button>
+            <div class="app-download-eyebrow">PACEMIND MOBILE APP</div>
+            <h3 class="app-download-title" id="app-modal-title" data-ko="페이스마인드(PaceMind) 앱 다운로드" data-en="Download PaceMind App">페이스마인드(PaceMind) 앱 다운로드</h3>
+            <p class="app-download-desc" data-ko="사용하시는 기기에 맞는 스토어를 선택해 주세요." data-en="Please choose the store for your device.">사용하시는 기기에 맞는 스토어를 선택해 주세요.</p>
+            <div class="app-download-buttons">
+                <a href="https://play.google.com/store/apps/details?id=com.pacemind.pacemind_mobile" target="_blank" rel="noopener noreferrer" class="app-store-btn is-android">
+                    <i class="fa-brands fa-google-play"></i>
+                    <div class="app-store-text">
+                        <span class="app-store-sub">Android</span>
+                        <span class="app-store-main">Google Play</span>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square app-store-ext"></i>
+                </a>
+                <a href="https://apps.apple.com/kr/app/%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%A7%88%EC%9D%B8%EB%93%9C-pacemind/id6824937473" target="_blank" rel="noopener noreferrer" class="app-store-btn is-ios">
+                    <i class="fa-brands fa-apple"></i>
+                    <div class="app-store-text">
+                        <span class="app-store-sub">iOS (iPhone / iPad)</span>
+                        <span class="app-store-main">App Store</span>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square app-store-ext"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    <script>
+        function openAppDownloadModal() {
+            const modal = document.getElementById('app-download-modal');
+            if (!modal) return;
+            modal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+        function closeAppDownloadModal() {
+            const modal = document.getElementById('app-download-modal');
+            if (!modal) return;
+            modal.style.display = 'none';
+            document.body.style.overflow = '';
+        }
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                const modal = document.getElementById('app-download-modal');
+                if (modal && modal.style.display === 'flex') closeAppDownloadModal();
+            }
+        });
     </script>
 </body></html>

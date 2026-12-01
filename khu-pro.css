@@ -6088,3 +6088,122 @@ h1, h2, h3, .v2-step-title, .about-lead {
         border-bottom: none;
     }
 }
+
+/* =========================================================
+   PaceMind 모바일 앱 다운로드 선택 모달 (Android / iOS)
+   ========================================================= */
+.duty-app-link {
+    cursor: pointer;
+    font-family: inherit;
+}
+.app-download-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 10050;
+    background: rgba(15, 23, 42, 0.58);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.app-download-dialog {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    background: #FFFFFF;
+    border-radius: 18px;
+    padding: 32px 28px 28px;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.24);
+    text-align: left;
+}
+.app-download-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: none;
+    background: #F4F4F5;
+    color: #3F3F46;
+    font-size: 1rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.18s ease, color 0.18s ease;
+}
+.app-download-close:hover {
+    background: #E4E4E7;
+    color: #111111;
+}
+.app-download-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    color: #9A1B2F;
+    margin-bottom: 6px;
+}
+.app-download-title {
+    margin: 0 0 8px 0;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #111111;
+    letter-spacing: -0.02em;
+}
+.app-download-desc {
+    margin: 0 0 22px 0;
+    font-size: 0.9rem;
+    color: #52525B;
+}
+.app-download-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.app-store-btn {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 15px 18px;
+    border-radius: 12px;
+    border: 1.5px solid #E4E4E7;
+    background: #FAFAFA;
+    color: #111111;
+    text-decoration: none;
+    transition: border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+}
+.app-store-btn:hover {
+    border-color: #9A1B2F;
+    background: rgba(154, 27, 47, 0.04);
+    transform: translateY(-1px);
+}
+.app-store-btn > i:first-child {
+    font-size: 1.55rem;
+    width: 28px;
+    text-align: center;
+    color: #111111;
+}
+.app-store-btn.is-android > i:first-child {
+    color: #16A34A;
+}
+.app-store-text {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.app-store-sub {
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: #71717A;
+}
+.app-store-main {
+    font-size: 1.02rem;
+    font-weight: 800;
+    color: #111111;
+}
+.app-store-ext {
+    font-size: 0.85rem;
+    color: #A1A1AA;
+}

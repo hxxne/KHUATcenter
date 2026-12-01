@@ -4581,3 +4581,8 @@ Observation 100시간 실무 과정,
 - **프로필 사진 최적화 (`500×500` JPEG):**
   - `assets/profile_Hopkins.jpg` (`1200×1200` → `500×500`, 47KB) 웹 최적화 및 `index.html` 자문위원회 1번 카드 대소문자 경로 일치(`profile_Hopkins.jpg`)
   - `assets/profile_남수현.jpg` (`3024×4032` → 상반신 팔짱 정사각 크롭 `500×500`, 43KB) 최적화 및 태권도 시범단 보조 AT 카드 실물 사진(`has-photo`) 연동
+
+---
+
+## ⚡ 교외 주요 업무 PaceMind 모바일 앱 다운로드 선택 모달(Android / iOS) 연동 (2026-12-01)
+- **내용:** `모바일 앱 기반 운동 기록 및 처방 플랫폼 제공 [클릭]` 클릭 시 Android(Google Play) / iOS(App Store) 공식 PaceMind 앱 스토어를 선택할 수 있는 팝업 모달(`#app-download-modal`) 구현 및 연동
