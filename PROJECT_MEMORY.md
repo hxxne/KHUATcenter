@@ -4644,4 +4644,4 @@ Observation 100시간 실무 과정,
 ## ⚡ 연구(`#research`) 우측 대형 세로 [ + 더보기 ] 레일 및 신규 연구 사진 3장(총 9장) 아카이브 팝업 연동 (2026-12-01)
 - **내용:**
   - `assets/연구1.jpg`(생체역학 3D 모션캡처·트레드밀 보행 분석), `assets/연구2.jpg`(ACSM 국제학회 참가 — EXIF 정방향 보정·최적화), `assets/연구3.jpg`(Khreative U+ PULP 행복한 연구실 1.0 수상 — EXIF 정방향 보정·최적화) 추가
-  - `연구` 섹션 2×2 사진 우측에 2행 전체 높이로 뻗는 대형 세로 `[ + 더보기 ]` 레일(`.v2-more-rail-tall`) 배치 및 `TOPIC_GALLERY_DATA['research']`(총 9장, 한·영 완벽 지원) 팝업 연동 (`khu-pro.css?v=20261201_research_more`)
+  - `연구` 섹션 2×2 사진 우측에 2행 전체 높이로 뻗는 대형 세로 `[ + 더보기 ]` 레일(`.v2-more-rail-tall`) 배치 및 `TOPIC_GALLERY_DATA['research']`(인스타 연구 게시물 `post_11`, `post_26`, `post_25`, `post_34`, `post_16`, `post_21`, `post_4` 포함 총 15장, 한·영 완벽 지원) 팝업 연동 (`khu-pro.css?v=20261201_research_more`)

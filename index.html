@@ -6381,6 +6381,7 @@
                             </div>
                             <div class="paper-authors" style="font-size: 0.88rem; color: #64748b; margin-bottom: 5px;"><i class="fa-solid fa-user-pen" style="font-size: 0.75rem; margin-right: 4px; opacity: 0.7;"></i>Matthew K. Seeley, W. Matt Denning, Jihong Park, Kaitland Croft, W. Zachary Horton, J. Ty Hopkins.</div>
                             <div style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px;">
+                            <div style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px;">
                                 <span style="background: #A50034; color: white; font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; margin-top: 2px;">#17</span>
                                 <h3 style="margin: 0; font-size: 1.02rem; font-weight: 700; color: #0f172a; line-height: 1.45;">Training and detraining effects of a rehabilitation programme with or without electro-cryotherapy in patients with anterior knee pain.</h3>
                             </div>
@@ -7949,18 +7950,24 @@ window.showEditorialYear = function(year, btn) {
                     eyebrow: 'RESEARCH',
                     titleKo: '연구 활동 아카이브',
                     titleEn: 'Research Activity Archive',
-                    subKo: '생체역학 실험, 국내·국제 스포츠의학 학술대회(ACSM · ECSS · WCKSS) 발표 및 우수 연구실 수상 현장',
-                    subEn: 'Biomechanics experiments, international sports medicine conferences (ACSM, ECSS, WCKSS), and lab research awards.',
+                    subKo: '생체역학 실험, 국내·국제 스포츠의학 학술대회(ACSM · ECSS · WCKSS · ICOMES), 학술 논문 게재 및 우수 연구실 수상 현장',
+                    subEn: 'Biomechanics experiments, international conferences (ACSM, ECSS, WCKSS, ICOMES), journal publications, and lab research awards.',
                     photos: [
                         { src: 'assets/연구1.jpg', tag: '생체역학 실험', tagEn: 'Biomechanics Lab', caption: '3D 모션캡처·트레드밀 보행 분석 실험', captionEn: '3D motion-capture & treadmill gait analysis' },
                         { src: 'assets/연구2.jpg', tag: '국제 학회', tagEn: 'International', caption: '미국스포츠의학회(ACSM) 학술대회 참가', captionEn: 'ACSM Annual Meeting attendance & team photo' },
                         { src: 'assets/연구3.jpg', tag: '연구 수상', tagEn: 'Award', caption: 'Khreative U+ PULP 행복한 연구실 1.0 수상', captionEn: 'Khreative U+ PULP Happy Lab 1.0 Award' },
-                        { src: 'assets/images/insta/post_1.jpg', tag: '국내 학회', tagEn: 'Domestic', caption: '대한비만학회 무릎 연골 두께 초음파 포스터', captionEn: 'KSSO femoral cartilage ultrasound poster' },
+                        { src: 'assets/images/insta/post_1.jpg', tag: '국내 학회', tagEn: 'Domestic', caption: '대한비만학회 무릎 연골 두께 초음파 포스터', captionEn: 'KSSO femoral cartilage ultrasound poster', contain: true },
                         { src: 'assets/images/insta/post_18.jpg', tag: '국제 학회', tagEn: 'International', caption: '2025 세계운동학학술대회(WCKSS) 참가', captionEn: '2025 World Congress on Kinesiology' },
                         { src: 'assets/images/insta/post_30.jpg', tag: '국제 학회', tagEn: 'International', caption: '유럽스포츠과학회(ECSS) 학술대회 참가', captionEn: 'ECSS International Congress attendance' },
+                        { src: 'assets/images/insta/post_25.jpg', tag: '국제 학회', tagEn: 'International', caption: 'ICOMES 2025 비만·대사증후군 학술대회 발표', captionEn: 'ICOMES 2025 Congress presentation' },
                         { src: 'assets/images/insta/post_29.jpg', tag: '연구 수상', tagEn: 'Award', caption: 'The Brain Awards for Lab 장려상 수상', captionEn: 'The Brain Awards for Lab Merit Award' },
-                        { src: 'assets/images/activity/대학원/7M305974.jpg', tag: 'AT Lab 연구팀', tagEn: 'AT Lab', caption: '경희대학교 AT Lab 대학원 연구팀 프로필', captionEn: 'KHU AT Lab graduate research team portrait' },
-                        { src: 'assets/images/activity/대학원/7M305992.jpg', tag: 'AT Lab 연구팀', tagEn: 'AT Lab', caption: '경희대학교 AT Lab 연구팀 단체사진', captionEn: 'KHU AT Lab research team group photo' }
+                        { src: 'assets/images/insta/post_11.jpg', tag: '학술 논문', tagEn: 'Publication', caption: '스쿼트 RM 부하 추정 선형 방정식 논문 게재', captionEn: 'Linear Equations for Squat RM Workload Paper', contain: true },
+                        { src: 'assets/images/insta/post_26.jpg', tag: '학술 논문', tagEn: 'Publication', caption: '태권도 ACWR 부상 역학 논문 (JAT 게재)', captionEn: 'Taekwondo ACWR Injury Epidemiology Paper (JAT)', contain: true },
+                        { src: 'assets/images/insta/post_34.jpg', tag: '연구실적', tagEn: 'Research Report', caption: 'AT Lab 연구실적 PART 4 · 부상 조사 분석', captionEn: 'AT Lab Research Part 4: Injury Surveillance', contain: true },
+                        { src: 'assets/images/insta/post_16.jpg', tag: '임상 연구', tagEn: 'Case Research', caption: 'Fabella Syndrome 임상 연구 발표', captionEn: 'Fabella Syndrome Clinical Research Presentation', contain: true },
+                        { src: 'assets/images/insta/post_21.jpg', tag: '임상 연구', tagEn: 'Case Study', caption: 'Bankart Rehabilitation 케이스 스터디', captionEn: 'Bankart Rehabilitation: Case Study', contain: true },
+                        { src: 'assets/images/insta/post_4.jpg', tag: 'AT Lab', tagEn: 'AT Lab', caption: '경희대학교 AT Lab 대학원 학위수여식', captionEn: 'KHU AT Lab graduate commencement' },
+                        { src: 'assets/images/activity/대학원/7M305974.jpg', tag: 'AT Lab', tagEn: 'AT Lab', caption: '경희대학교 AT Lab 대학원 연구팀 프로필', captionEn: 'KHU AT Lab graduate research team portrait' }
                     ]
                 },
                 'edu-basic': {
@@ -7985,14 +7992,14 @@ window.showEditorialYear = function(year, btn) {
                     subKo: '학기 세미나, 인서비스(2주 마다), 동문 특강 — 각 카드를 클릭하면 전체 슬라이드 사진을 넘겨볼 수 있습니다.',
                     subEn: 'Semester seminars, bi-weekly in-service sessions, and alumni lectures — click any card to browse all photos.',
                     photos: [
-                        { src: 'assets/images/insta/seminars/2026_09/slide_13.jpg', tag: '정기 세미나', tagEn: 'Seminar', caption: '2026년 9월 정기 세미나 (일정표·이론·실기)', captionEn: 'Sep 2026 Regular Seminar', slidesGroup: 'seminar', slidesKey: '2026_09' },
-                        { src: 'assets/images/insta/seminars/2026_03/slide_02.jpg', tag: '정기 세미나', tagEn: 'Seminar', caption: '2026년 3월 정기 세미나 & 동문 교류회', captionEn: 'Mar 2026 Regular Seminar & Alumni Meet', slidesGroup: 'seminar', slidesKey: '2026_03' },
-                        { src: 'assets/images/insta/seminars/2025_09/slide_02.jpg', tag: '정기 세미나', tagEn: 'Seminar', caption: '2025년 9월 추계 정기 세미나 & 워크숍', captionEn: 'Sep 2025 Fall Regular Seminar', slidesGroup: 'seminar', slidesKey: '2025_09' },
-                        { src: 'assets/images/insta/inservices/2026_2_6/slide_02.jpg', tag: '인서비스', tagEn: 'In-service', caption: '2026-2학기 6회차 In-service (11/9)', captionEn: '2026-2 In-service #6 (Nov 9)', slidesGroup: 'inservice', slidesKey: '2026_2_6', contain: true },
-                        { src: 'assets/images/insta/inservices/2026_2_5/slide_02.jpg', tag: '인서비스', tagEn: 'In-service', caption: '2026-2학기 5회차 In-service (10/26)', captionEn: '2026-2 In-service #5 (Oct 26)', slidesGroup: 'inservice', slidesKey: '2026_2_5', contain: true },
-                        { src: 'assets/images/insta/inservices/2026_2_4/slide_02.jpg', tag: '인서비스', tagEn: 'In-service', caption: '2026-2학기 4회차 In-service (10/12)', captionEn: '2026-2 In-service #4 (Oct 12)', slidesGroup: 'inservice', slidesKey: '2026_2_4', contain: true },
-                        { src: 'assets/images/insta/inservices/2026_2_3/slide_02.jpg', tag: '동문 특강', tagEn: 'Alumni Lecture', caption: '2026-2학기 3회차 박지현 동문 초청 특강 (9/29)', captionEn: '2026-2 In-service #3: Jihyun Park Alumni Lecture', slidesGroup: 'inservice', slidesKey: '2026_2_3' },
-                        { src: 'assets/images/insta/inservices/2026_2_2/slide_02.jpg', tag: '인서비스', tagEn: 'In-service', caption: '2026-2학기 2회차 In-service (9/14)', captionEn: '2026-2 In-service #2 (Sep 14)', slidesGroup: 'inservice', slidesKey: '2026_2_2', contain: true },
+                        { src: 'assets/images/insta/seminars/2026_09/slide_13.jpg', tag: '정기 세미나', tagEn: 'Seminar', caption: '2026년 9월 정기 세미나 (일정표·이론·실기)', captionEn: 'Sep 2026 Regular Seminar (15 photos)', slidesGroup: 'seminar', slidesKey: '2026_09' },
+                        { src: 'assets/images/insta/seminars/2026_03/slide_02.jpg', tag: '정기 세미나', tagEn: 'Seminar', caption: '2026년 3월 정기 세미나 & 동문 교류회', captionEn: 'Mar 2026 Regular Seminar & Alumni Meet (19 photos)', slidesGroup: 'seminar', slidesKey: '2026_03' },
+                        { src: 'assets/images/insta/seminars/2025_09/slide_02.jpg', tag: '정기 세미나', tagEn: 'Seminar', caption: '2025년 9월 추계 정기 세미나 & 워크숍', captionEn: 'Sep 2025 Fall Regular Seminar (20 photos)', slidesGroup: 'seminar', slidesKey: '2025_09' },
+                        { src: 'assets/images/insta/inservices/2026_2_6/slide_02.jpg', tag: '인서비스', tagEn: 'In-service', caption: '2026-2학기 6회차 In-service (11/9)', captionEn: '2026-2 In-service #6 (Nov 9, 10 photos)', slidesGroup: 'inservice', slidesKey: '2026_2_6', contain: true },
+                        { src: 'assets/images/insta/inservices/2026_2_5/slide_02.jpg', tag: '인서비스', tagEn: 'In-service', caption: '2026-2학기 5회차 In-service (10/26)', captionEn: '2026-2 In-service #5 (Oct 26, 9 photos)', slidesGroup: 'inservice', slidesKey: '2026_2_5', contain: true },
+                        { src: 'assets/images/insta/inservices/2026_2_4/slide_02.jpg', tag: '인서비스', tagEn: 'In-service', caption: '2026-2학기 4회차 In-service (10/12)', captionEn: '2026-2 In-service #4 (Oct 12, 10 photos)', slidesGroup: 'inservice', slidesKey: '2026_2_4', contain: true },
+                        { src: 'assets/images/insta/inservices/2026_2_3/slide_02.jpg', tag: '동문 특강', tagEn: 'Alumni Lecture', caption: '2026-2학기 3회차 박지현 동문 초청 특강 (9/29)', captionEn: '2026-2 In-service #3: Jihyun Park Alumni Lecture (6 photos)', slidesGroup: 'inservice', slidesKey: '2026_2_3' },
+                        { src: 'assets/images/insta/inservices/2026_2_2/slide_02.jpg', tag: '인서비스', tagEn: 'In-service', caption: '2026-2학기 2회차 In-service (9/14)', captionEn: '2026-2 In-service #2 (Sep 14, 6 photos)', slidesGroup: 'inservice', slidesKey: '2026_2_2', contain: true },
                         { src: 'assets/images/insta/inservices/2026_2_1/slide_02.jpg', tag: '인서비스', tagEn: 'In-service', caption: '2026-2학기 1회차 커리큘럼 일정표 (8/31)', captionEn: '2026-2 In-service #1: Curriculum Schedule (Aug 31)', slidesGroup: 'inservice', slidesKey: '2026_2_1', contain: true }
                     ]
                 },
@@ -8032,6 +8039,10 @@ window.showEditorialYear = function(year, btn) {
                     } else if (item.slidesGroup === 'inservice' && window.INSERVICE_SLIDES) {
                         slides = window.INSERVICE_SLIDES[item.slidesKey] || null;
                     }
+                    const slideCount = Array.isArray(slides) ? slides.length : 0;
+                    const countBadge = slideCount > 1
+                        ? '<span class="topic-gallery-count"><i class="fa-regular fa-images"></i> ' + slideCount + '</span>'
+                        : '';
                     const imgCls = item.contain ? ' class="is-contain"' : '';
                     const tagText = isEn ? (item.tagEn || item.tag) : item.tag;
                     const capText = isEn ? (item.captionEn || item.caption) : item.caption;
@@ -8046,6 +8057,7 @@ window.showEditorialYear = function(year, btn) {
                     };
                     btn.innerHTML =
                         '<div class="topic-gallery-thumb">' +
+                            countBadge +
                             '<img src="' + item.src + '" alt="' + tagText + ' ' + capText + '"' + imgCls + ' loading="lazy">' +
                             '<span class="topic-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>' +
                         '</div>' +
