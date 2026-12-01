@@ -665,33 +665,27 @@
         '정태유':
             '<li id="adv-jung-line1">Professor, Dept. of Kinesiology, California State University, Northridge</li>' +
             '<li id="adv-jung-line2">Executive Director, The Center of Achievement through Adapted Physical Activity</li>' +
-            '<li id="adv-jung-line3">PhD (University of Virginia) · ATC · CAPE</li>' +
-            '<li id="adv-jung-line4">Tenured Professor at CSUN · Lead in Adapted PE, Aquatic Rehab &amp; Neuromuscular Research</li>',
+            '<li id="adv-jung-line3">PhD (University of Virginia) · ATC · CAPE</li>',
         '박욱':
             '<li id="adv-parkwook-line1">Professor, Dept. of Electronic Engineering, Kyung Hee University</li>' +
             '<li id="adv-parkwook-line2">Vice Director, KHU Industry-Academic Cooperation Foundation · Director, KHU Tech Holdings</li>' +
-            '<li id="adv-parkwook-line3">PhD · Registered Technology Trader (MOTIE)</li>' +
-            '<li id="adv-parkwook-line4">Former Chair, Graduate Dept. of EE · Nature Materials Cover · Young Researcher Award</li>',
+            '<li id="adv-parkwook-line3">PhD · Registered Technology Trader (MOTIE)</li>',
         '방형식':
             '<li id="adv-bang-line1">Director of Orthopedics, GODOIL Hospital</li>' +
             '<li id="adv-bang-line2">Team Physician, Korea National Short Track Speed Skating Team (KSU)</li>' +
-            '<li id="adv-bang-line3">MD, PhD (CHA Univ.) · Orthopedic Surgeon · FIFA / IOC Diploma</li>' +
-            '<li id="adv-bang-line4">National Short Track Team Physician · Asan/Samsung Sub-Intern · SNUH Ortho Rotation</li>',
+            '<li id="adv-bang-line3">MD, PhD (CHA Univ.) · Orthopedic Surgeon · FIFA / IOC Diploma</li>',
         '손진원':
             '<li id="adv-son-line1">Vice President / Partner, CLUST YEIN ACC. · CEO, CLUST VENTURES</li>' +
             '<li id="adv-son-line2">Director, KSIA · Professor, Eulji Univ. FMP · Mentor, KHU Campus Town</li>' +
-            '<li id="adv-son-line3">Certified Public Accountant (KICPA)</li>' +
-            '<li id="adv-son-line4">Former CPA, Deloitte Anjin · Seoul/KISED Evaluator · Samsung Biologics IPO Advisor</li>',
+            '<li id="adv-son-line3">Certified Public Accountant (KICPA)</li>',
         'J. Ty Hopkins':
             '<li id="adv-hopkins-line1">Professor and Chair, Dept. of Exercise Sciences, Brigham Young University</li>' +
             '<li id="adv-hopkins-line2">Editor, Journal of Athletic Training</li>' +
             '<li id="adv-hopkins-line3">PhD in Life Sciences (Sports Medicine), Indiana State University</li>',
         '박성주':
             '<li id="adv-parksj-line1">Professor, Dept. of Sport Education, Kookmin University</li>' +
-            '<li id="adv-parksj-line2">PhD in Physical Education (The Ohio State University)</li>' +
-            '<li id="adv-parksj-line3">Director, Wellness Center, Graduate School of Sports Industry</li>' +
-            '<li id="adv-parksj-line4">Director, Center for Teaching &amp; Learning</li>' +
-            '<li id="adv-parksj-line5">Director, Institute of Sport Ethics</li>',
+            '<li id="adv-parksj-line2">Director, Wellness Center · Center for Teaching &amp; Learning · Institute of Sport Ethics</li>' +
+            '<li id="adv-parksj-line3">PhD in Physical Education (The Ohio State University)</li>',
         '박지홍, PhD, AT, CSCS':
             '<li>Professor, Dept. of Sports Medicine, Kyung Hee University</li>' +
             '<li>Faculty Advisor, Athletic Training Laboratory &amp; Center</li>' +
