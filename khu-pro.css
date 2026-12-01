@@ -6223,8 +6223,8 @@ h1, h2, h3, .v2-step-title, .about-lead {
     content: '';
     position: absolute;
     inset: 0;
-    background: url('assets/khu_logo.png') center 62% / min(840px, 94vw) auto no-repeat;
-    opacity: 0.095;
+    background: url('assets/khu_emblem_centered.png') center 125px / min(330px, 68vw) auto no-repeat;
+    opacity: 0.1;
     mix-blend-mode: multiply;
     pointer-events: none;
     z-index: 0;
