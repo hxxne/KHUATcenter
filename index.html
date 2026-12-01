@@ -34,7 +34,7 @@
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="khu-modals.css?v=20261111_pro2">
-    <link rel="stylesheet" href="khu-pro.css?v=20261201_seminar_slides">
+    <link rel="stylesheet" href="khu-pro.css?v=20261201_research_more">
     <link rel="stylesheet" href="ui-motion-bklit.css?v=20261116_editorial">
 </head>
 <body>
@@ -1617,7 +1617,7 @@
                     </button>
                 </div>
 
-                <div class="v2-research-wall">
+                <div class="v2-research-wall has-more-rail">
                     <button type="button" class="v2-photo-card" onclick="openPhotoLightbox('assets/images/insta/post_1.jpg', '국내 학회 — 대한비만학회 무릎 연골 두께 초음파 포스터')">
                         <div class="v2-photo-frame">
                             <img src="assets/images/insta/post_1.jpg" alt="대한비만학회 무릎 연골 두께 초음파 연구 포스터" loading="lazy">
@@ -1645,6 +1645,10 @@
                             <span class="v2-photo-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                         </div>
                         <span class="v2-photo-caption"><span class="v2-photo-tag" data-ko="연구 수상" data-en="Award">연구 수상</span><span data-ko="The Brain Awards for Lab 장려상" data-en="The Brain Awards for Lab Merit">The Brain Awards for Lab 장려상</span></span>
+                    </button>
+                    <button type="button" class="v2-more-rail v2-more-rail-tall" onclick="openCategoryGalleryModal('research')" aria-label="연구 활동 사진 더보기" title="연구 활동 사진 더보기">
+                        <span class="v2-more-rail-icon"><i class="fa-solid fa-plus"></i></span>
+                        <span class="v2-more-rail-label" data-ko="더보기" data-en="More">더보기</span>
                     </button>
                 </div>
             </div>
@@ -6380,15 +6384,6 @@
                             <div class="paper-authors" style="font-size: 0.88rem; color: #64748b; margin-bottom: 5px;"><i class="fa-solid fa-user-pen" style="font-size: 0.75rem; margin-right: 4px; opacity: 0.7;"></i>Matthew K. Seeley, W. Matt Denning, Jihong Park, Kaitland Croft, W. Zachary Horton, J. Ty Hopkins.</div>
                             <span class="paper-journal" style="font-size: 0.8rem; font-weight: 700; color: #A50034; background: rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.08); padding: 3px 10px; border-radius: 6px; display: inline-block;"><i class="fa-solid fa-book-bookmark" style="font-size: 0.75rem; margin-right: 4px;"></i>Clinical Biomechanics. 105458. 2021.</span>
                         </li>
-                        <li class="paper-item" style="background: #ffffff; border-radius: 12px; padding: 18px 22px; border: 1px solid #e2e8f0; border-left: 4.5px solid #A50034; box-shadow: 0 2px 8px rgba(0,0,0,0.03); transition: transform 0.2s ease;">
-                            <div style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px;">
-                                <span style="background: #A50034; color: white; font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; margin-top: 2px;">#16</span>
-                                <h3 style="margin: 0; font-size: 1.02rem; font-weight: 700; color: #0f172a; line-height: 1.45;">Chronic unilateral knee pain experience bilateral deficits in quadriceps function and lower quarter flexibility.</h3>
-                            </div>
-                            <div class="paper-authors" style="font-size: 0.88rem; color: #64748b; margin-bottom: 5px;"><i class="fa-solid fa-user-pen" style="font-size: 0.75rem; margin-right: 4px; opacity: 0.7;"></i>Sungwan Kim, Jihong Park.</div>
-                            <span class="paper-journal" style="font-size: 0.8rem; font-weight: 700; color: #A50034; background: rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.08); padding: 3px 10px; border-radius: 6px; display: inline-block;"><i class="fa-solid fa-book-bookmark" style="font-size: 0.75rem; margin-right: 4px;"></i>Physiotherapy Theory Practice. 28:2531. 2021.</span>
-                        </li>
-                        <li class="paper-item" style="background: #ffffff; border-radius: 12px; padding: 18px 22px; border: 1px solid #e2e8f0; border-left: 4.5px solid #A50034; box-shadow: 0 2px 8px rgba(0,0,0,0.03); transition: transform 0.2s ease;">
                             <div style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px;">
                                 <span style="background: #A50034; color: white; font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; margin-top: 2px;">#17</span>
                                 <h3 style="margin: 0; font-size: 1.02rem; font-weight: 700; color: #0f172a; line-height: 1.45;">Training and detraining effects of a rehabilitation programme with or without electro-cryotherapy in patients with anterior knee pain.</h3>
@@ -7952,6 +7947,24 @@ window.showEditorialYear = function(year, btn) {
                         { src: 'assets/images/activity/스재/rehab_10.jpg', tag: '스포츠재활', tagEn: 'Sports Rehab', caption: 'FMS 능동 하지 직거상(ASLR) 평가', captionEn: 'FMS Active Straight-Leg Raise screening' },
                         { src: 'assets/images/activity/스재/rehab_11.jpg', tag: '스포츠재활', tagEn: 'Sports Rehab', caption: 'FMS 인라인 런지 움직임 평가', captionEn: 'FMS In-Line Lunge movement screening' },
                         { src: 'assets/images/activity/스재/7M306005.jpg', tag: '스포츠재활', tagEn: 'Sports Rehab', caption: '스포츠재활 강사진 단체 프로필', captionEn: 'Sports rehabilitation instructors team photo' }
+                    ]
+                },
+                'research': {
+                    eyebrow: 'RESEARCH',
+                    titleKo: '연구 활동 아카이브',
+                    titleEn: 'Research Activity Archive',
+                    subKo: '생체역학 실험, 국내·국제 스포츠의학 학술대회(ACSM · ECSS · WCKSS) 발표 및 우수 연구실 수상 현장',
+                    subEn: 'Biomechanics experiments, international sports medicine conferences (ACSM, ECSS, WCKSS), and lab research awards.',
+                    photos: [
+                        { src: 'assets/연구1.jpg', tag: '생체역학 실험', tagEn: 'Biomechanics Lab', caption: '3D 모션캡처·트레드밀 보행 분석 실험', captionEn: '3D motion-capture & treadmill gait analysis' },
+                        { src: 'assets/연구2.jpg', tag: '국제 학회', tagEn: 'International', caption: '미국스포츠의학회(ACSM) 학술대회 참가', captionEn: 'ACSM Annual Meeting attendance & team photo' },
+                        { src: 'assets/연구3.jpg', tag: '연구 수상', tagEn: 'Award', caption: 'Khreative U+ PULP 행복한 연구실 1.0 수상', captionEn: 'Khreative U+ PULP Happy Lab 1.0 Award' },
+                        { src: 'assets/images/insta/post_1.jpg', tag: '국내 학회', tagEn: 'Domestic', caption: '대한비만학회 무릎 연골 두께 초음파 포스터', captionEn: 'KSSO femoral cartilage ultrasound poster' },
+                        { src: 'assets/images/insta/post_18.jpg', tag: '국제 학회', tagEn: 'International', caption: '2025 세계운동학학술대회(WCKSS) 참가', captionEn: '2025 World Congress on Kinesiology' },
+                        { src: 'assets/images/insta/post_30.jpg', tag: '국제 학회', tagEn: 'International', caption: '유럽스포츠과학회(ECSS) 학술대회 참가', captionEn: 'ECSS International Congress attendance' },
+                        { src: 'assets/images/insta/post_29.jpg', tag: '연구 수상', tagEn: 'Award', caption: 'The Brain Awards for Lab 장려상 수상', captionEn: 'The Brain Awards for Lab Merit Award' },
+                        { src: 'assets/images/activity/대학원/7M305974.jpg', tag: 'AT Lab 연구팀', tagEn: 'AT Lab', caption: '경희대학교 AT Lab 대학원 연구팀 프로필', captionEn: 'KHU AT Lab graduate research team portrait' },
+                        { src: 'assets/images/activity/대학원/7M305992.jpg', tag: 'AT Lab 연구팀', tagEn: 'AT Lab', caption: '경희대학교 AT Lab 연구팀 단체사진', captionEn: 'KHU AT Lab research team group photo' }
                     ]
                 },
                 'edu-basic': {
