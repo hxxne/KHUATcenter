@@ -6213,7 +6213,7 @@ h1, h2, h3, .v2-step-title, .about-lead {
 }
 
 /* =========================================================
-   후원(#donate) 발전기금 영역 배경 — 경희대학교 공식 교표 워터마크
+   후원(#donate) 발전기금 영역 배경 — 경희대학교 공식 교표 워터마크 (버튼·문구 정중앙 정렬)
    ========================================================= */
 #donate .donate-hero-banner {
     position: relative;
@@ -6223,7 +6223,7 @@ h1, h2, h3, .v2-step-title, .about-lead {
     content: '';
     position: absolute;
     inset: 0;
-    background: url('assets/khu_logo.png') center 48% / min(680px, 88vw) auto no-repeat;
+    background: url('assets/khu_logo.png') center 62% / min(840px, 94vw) auto no-repeat;
     opacity: 0.095;
     mix-blend-mode: multiply;
     pointer-events: none;
@@ -6232,4 +6232,14 @@ h1, h2, h3, .v2-step-title, .about-lead {
 #donate .donate-hero-content {
     position: relative;
     z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+#donate .donate-cta-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
