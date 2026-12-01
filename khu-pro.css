@@ -6431,6 +6431,29 @@ h1, h2, h3, .v2-step-title, .about-lead {
     display: block;
     transition: transform 0.32s ease;
 }
+.topic-gallery-thumb img.is-contain {
+    object-fit: contain;
+    background: #FFFFFF;
+}
+.v2-slide-count,
+.topic-gallery-count {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: rgba(17, 17, 17, 0.72);
+    backdrop-filter: blur(4px);
+    color: #FFFFFF;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    pointer-events: none;
+}
 .topic-gallery-card:hover .topic-gallery-thumb img {
     transform: scale(1.04);
 }

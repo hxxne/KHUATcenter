@@ -34,7 +34,7 @@
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="khu-modals.css?v=20261111_pro2">
-    <link rel="stylesheet" href="khu-pro.css?v=20261201_exact_captions">
+    <link rel="stylesheet" href="khu-pro.css?v=20261201_seminar_slides">
     <link rel="stylesheet" href="ui-motion-bklit.css?v=20261116_editorial">
 </head>
 <body>
@@ -1697,19 +1697,21 @@
                         <p class="v2-step-desc" data-ko="학기 세미나, 인서비스(2주 마다), 동문 특강, 부서별 이론/실기 스터디, 신입기수 스터디" data-en="Semester seminars, bi-weekly in-service sessions, alumni lectures, departmental theory/practical studies, and new cohort studies.">학기 세미나, 인서비스(2주 마다), 동문 특강, 부서별 이론/실기 스터디, 신입기수 스터디</p>
                     </div>
                     <div class="v2-paired-photos has-more-rail">
-                        <button type="button" class="v2-photo-card" onclick="openPhotoLightbox('assets/images/insta/seminars/2026_09/slide_13.jpg', '실기 세미나 — 트레이닝실 현장 컨디셔닝 실기 세미나')">
+                        <button type="button" class="v2-photo-card" onclick="openPhotoLightbox(SEMINAR_SLIDES['2026_09'], '2026년 9월 정기 세미나 — 일정표 · 이론/실기 세션 · 필드 활동')">
                             <div class="v2-photo-frame">
+                                <span class="v2-slide-count"><i class="fa-regular fa-images"></i> 15</span>
                                 <img src="assets/images/insta/seminars/2026_09/slide_13.jpg" alt="트레이닝실 현장 컨디셔닝 실기 세미나" loading="lazy">
                                 <span class="v2-photo-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                             </div>
-                            <span class="v2-photo-caption"><span class="v2-photo-tag" data-ko="실기 세미나" data-en="Seminar">실기 세미나</span><span data-ko="트레이닝실 컨디셔닝 실기 세미나" data-en="Weight-room conditioning seminar">트레이닝실 컨디셔닝 실기 세미나</span></span>
+                            <span class="v2-photo-caption"><span class="v2-photo-tag" data-ko="정기 세미나" data-en="Seminar">정기 세미나</span><span data-ko="2026년 9월 정기 세미나 (15장)" data-en="Sep 2026 Regular Seminar (15 photos)">2026년 9월 정기 세미나 (15장)</span></span>
                         </button>
-                        <button type="button" class="v2-photo-card" onclick="openPhotoLightbox(INSERVICE_SLIDES['2026_2_3'], '동문 특강 — 강당 초청 특강 및 전체 구성원 기념사진')">
+                        <button type="button" class="v2-photo-card" onclick="openPhotoLightbox(INSERVICE_SLIDES['2026_2_3'], '2026-2학기 3회차 In-service (9/29) — 박지현 동문 초청 특강')">
                             <div class="v2-photo-frame">
+                                <span class="v2-slide-count"><i class="fa-regular fa-images"></i> 6</span>
                                 <img src="assets/images/insta/inservices/2026_2_3/slide_02.jpg" alt="강당 초청 특강 및 전체 구성원 기념사진" style="object-position: center 65%;" loading="lazy">
                                 <span class="v2-photo-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                             </div>
-                            <span class="v2-photo-caption"><span class="v2-photo-tag" data-ko="동문 특강" data-en="Lecture">동문 특강</span><span data-ko="강당 초청 특강 및 전체 기념사진" data-en="Auditorium guest lecture &amp; group photo">강당 초청 특강 및 전체 기념사진</span></span>
+                            <span class="v2-photo-caption"><span class="v2-photo-tag" data-ko="동문 특강" data-en="Lecture">동문 특강</span><span data-ko="박지현 동문 초청 특강 (6장)" data-en="Alumni Guest Lecture (6 photos)">박지현 동문 초청 특강 (6장)</span></span>
                         </button>
                         <button type="button" class="v2-more-rail" onclick="openCategoryGalleryModal('edu-regular')" aria-label="AT Center 정기교육 사진 더보기" title="정기교육 사진 더보기">
                             <span class="v2-more-rail-icon"><i class="fa-solid fa-plus"></i></span>
@@ -7971,15 +7973,18 @@ window.showEditorialYear = function(year, btn) {
                     eyebrow: 'EDUCATION',
                     titleKo: 'AT Center 정기교육',
                     titleEn: 'AT Center Regular Education',
-                    subKo: '학기 세미나, 인서비스(2주 마다), 동문 특강, 부서별 이론/실기 스터디, 신입기수 스터디',
-                    subEn: 'Semester seminars, bi-weekly in-service sessions, alumni lectures, and study groups.',
+                    subKo: '학기 세미나, 인서비스(2주 마다), 동문 특강 — 각 카드를 클릭하면 전체 슬라이드 사진을 넘겨볼 수 있습니다.',
+                    subEn: 'Semester seminars, bi-weekly in-service sessions, and alumni lectures — click any card to browse all photos.',
                     photos: [
-                        { src: 'assets/images/insta/seminars/2026_09/slide_13.jpg', tag: '실기 세미나', caption: '트레이닝실 컨디셔닝 실기 세미나' },
-                        { src: 'assets/images/insta/inservices/2026_2_3/slide_02.jpg', tag: '동문 특강', caption: '강당 초청 특강 및 전체 기념사진' },
-                        { src: 'assets/images/insta/seminars/2026_09/slide_04.jpg', tag: '이론 세미나', caption: '강당 학기 오리엔테이션·일정 발표' },
-                        { src: 'assets/images/insta/inservice_2026_2_1.jpg', tag: '인서비스', caption: '2026-2학기 정기 In-service 안내' },
-                        { src: 'assets/images/insta/inservice_2026_2_2.jpg', tag: '인서비스', caption: '26-2학기 9/14 정기 In-service 안내' },
-                        { src: 'assets/images/insta/inservice_2026_2_3.jpg', tag: '인서비스', caption: '26-2학기 9/29 정기 In-service 안내' }
+                        { src: 'assets/images/insta/seminars/2026_09/slide_13.jpg', tag: '정기 세미나', caption: '2026년 9월 정기 세미나 (일정표·이론·실기)', slidesGroup: 'seminar', slidesKey: '2026_09' },
+                        { src: 'assets/images/insta/seminars/2026_03/slide_02.jpg', tag: '정기 세미나', caption: '2026년 3월 정기 세미나 & 동문 교류회', slidesGroup: 'seminar', slidesKey: '2026_03' },
+                        { src: 'assets/images/insta/seminars/2025_09/slide_02.jpg', tag: '정기 세미나', caption: '2025년 9월 추계 정기 세미나 & 워크숍', slidesGroup: 'seminar', slidesKey: '2025_09' },
+                        { src: 'assets/images/insta/inservices/2026_2_6/slide_02.jpg', tag: '인서비스', caption: '2026-2학기 6회차 In-service (11/9)', slidesGroup: 'inservice', slidesKey: '2026_2_6', contain: true },
+                        { src: 'assets/images/insta/inservices/2026_2_5/slide_02.jpg', tag: '인서비스', caption: '2026-2학기 5회차 In-service (10/26)', slidesGroup: 'inservice', slidesKey: '2026_2_5', contain: true },
+                        { src: 'assets/images/insta/inservices/2026_2_4/slide_02.jpg', tag: '인서비스', caption: '2026-2학기 4회차 In-service (10/12)', slidesGroup: 'inservice', slidesKey: '2026_2_4', contain: true },
+                        { src: 'assets/images/insta/inservices/2026_2_3/slide_02.jpg', tag: '동문 특강', caption: '2026-2학기 3회차 박지현 동문 초청 특강 (9/29)', slidesGroup: 'inservice', slidesKey: '2026_2_3' },
+                        { src: 'assets/images/insta/inservices/2026_2_2/slide_02.jpg', tag: '인서비스', caption: '2026-2학기 2회차 In-service (9/14)', slidesGroup: 'inservice', slidesKey: '2026_2_2', contain: true },
+                        { src: 'assets/images/insta/inservices/2026_2_1/slide_02.jpg', tag: '인서비스', caption: '2026-2학기 1회차 커리큘럼 일정표 (8/31)', slidesGroup: 'inservice', slidesKey: '2026_2_1', contain: true }
                     ]
                 },
                 'edu-major': {
@@ -8012,17 +8017,30 @@ window.showEditorialYear = function(year, btn) {
 
                 grid.innerHTML = '';
                 data.photos.forEach(function (item) {
+                    let slides = null;
+                    if (item.slidesGroup === 'seminar' && window.SEMINAR_SLIDES) {
+                        slides = window.SEMINAR_SLIDES[item.slidesKey] || null;
+                    } else if (item.slidesGroup === 'inservice' && window.INSERVICE_SLIDES) {
+                        slides = window.INSERVICE_SLIDES[item.slidesKey] || null;
+                    }
+                    const slideCount = Array.isArray(slides) ? slides.length : 0;
+                    const countBadge = slideCount > 1
+                        ? '<span class="topic-gallery-count"><i class="fa-regular fa-images"></i> ' + slideCount + '</span>'
+                        : '';
+                    const imgCls = item.contain ? ' class="is-contain"' : '';
+
                     const btn = document.createElement('button');
                     btn.type = 'button';
                     btn.className = 'topic-gallery-card';
                     btn.onclick = function () {
                         if (typeof openPhotoLightbox === 'function') {
-                            openPhotoLightbox(item.src, item.tag + ' — ' + item.caption);
+                            openPhotoLightbox(slides || item.src, item.tag + ' — ' + item.caption);
                         }
                     };
                     btn.innerHTML =
                         '<div class="topic-gallery-thumb">' +
-                            '<img src="' + item.src + '" alt="' + item.tag + ' ' + item.caption + '" loading="lazy">' +
+                            countBadge +
+                            '<img src="' + item.src + '" alt="' + item.tag + ' ' + item.caption + '"' + imgCls + ' loading="lazy">' +
                             '<span class="topic-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>' +
                         '</div>' +
                         '<div class="topic-gallery-meta">' +
@@ -8045,6 +8063,8 @@ window.showEditorialYear = function(year, btn) {
 
             document.addEventListener('keydown', function (e) {
                 if (e.key === 'Escape') {
+                    const lb = document.getElementById('activity-lightbox-modal');
+                    if (lb && lb.classList.contains('show')) return;
                     const tg = document.getElementById('topic-gallery-modal');
                     if (tg && tg.classList.contains('is-open')) window.closeCategoryGalleryModal();
                 }
