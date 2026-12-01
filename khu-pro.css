@@ -6456,13 +6456,22 @@ h1, h2, h3, .v2-step-title, .about-lead {
 .topic-gallery-meta {
     padding: 11px 14px;
     display: flex;
-    align-items: center;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 5px 8px;
 }
 .topic-gallery-tag {
-    font-size: 0.86rem;
-    font-weight: 700;
+    font-size: 0.78rem;
+    font-weight: 800;
     color: #9A1B2F;
-    line-height: 1.35;
+    flex-shrink: 0;
+}
+.topic-gallery-cap {
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: #18181B;
+    line-height: 1.4;
+    word-break: keep-all;
 }
 
 @media (max-width: 768px) {
