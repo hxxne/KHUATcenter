@@ -5922,3 +5922,44 @@ h1, h2, h3, .v2-step-title, .about-lead {
         gap: 20px;
     }
 }
+
+/* =========================================================
+   연구 섹션 4개 파트(Part 1~4) 클릭 연동 리스트 스타일
+   ========================================================= */
+.v2-research-list-4 {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+.v2-research-item.is-clickable {
+    appearance: none;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(17, 17, 17, 0.1);
+    width: 100%;
+    text-align: left;
+    padding: 18px 8px;
+    cursor: pointer;
+    transition: background 0.18s ease, padding-left 0.18s ease;
+    font-family: inherit;
+}
+.v2-research-item.is-clickable:first-child {
+    padding-top: 6px;
+}
+.v2-research-item.is-clickable:hover {
+    background: rgba(154, 27, 47, 0.04);
+    padding-left: 14px;
+}
+.v2-research-item-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 4px;
+}
+.v2-research-count {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #9A1B2F;
+    white-space: nowrap;
+}

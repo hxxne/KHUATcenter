@@ -4557,3 +4557,8 @@ Observation 100시간 실무 과정,
   - `#field-support`의 `01 · ATHLETIC TRAINING`, `02 · EVENT MEDICAL`, `03 · SPORTS REHABILITATION` 라벨 삭제
   - 3개 파트 제목을 `경희대학교 체육부`, `스포츠 현장 부상 예방 및 컨디셔닝 서비스 지원`, `경희대학교 교직원 1:1 스포츠재활 체력단련 프로그램`으로 정비
   - 전역 `word-break: keep-all` + 제목 `text-wrap: balance` 및 `#field-support` 좌측 텍스트 열 여유 폭(`minmax(280px, 340px)`) 적용으로 문장 잘림 없이 자연스러운 줄바꿈 구현
+
+---
+
+## ⚡ 연구(`#research`) 섹션 4개 핵심 파트(Part 1~4) 확장 및 논문 모달 직접 연동 (2026-12-01)
+- **내용:** `#research` 좌측 3개 항목을 실제 연구 논문 4개 파트(`Part 1. 스포츠재활 31편`, `Part 2. 운동유발 피로 회복 9편`, `Part 3. 경기력 향상 18편`, `Part 4. 부상 조사 분석 6편`)로 재구성하고, 각 항목 클릭 시 논문 모달의 해당 파트 탭으로 즉시 이동하도록 연동

@@ -34,7 +34,7 @@
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="khu-modals.css?v=20261111_pro2">
-    <link rel="stylesheet" href="khu-pro.css?v=20261201_readability">
+    <link rel="stylesheet" href="khu-pro.css?v=20261201_research4">
     <link rel="stylesheet" href="ui-motion-bklit.css?v=20261116_editorial">
 </head>
 <body>
@@ -1597,22 +1597,39 @@
             </div>
 
             <div class="v2-research-split">
-                <div class="v2-research-list">
-                    <div class="v2-research-item">
-                        <span class="v2-step-kicker">01 · BIOMECHANICS</span>
-                        <h3 class="v2-step-title" data-ko="손상 기전 및 예방 연구" data-en="Injury Mechanism &amp; Prevention">손상 기전 및 예방 연구</h3>
-                        <p class="v2-step-desc" data-ko="생체역학적(Biomechanics) 분석 기반 부상 위험 요인 규명" data-en="Identifying injury risk factors through biomechanical analysis.">생체역학적(Biomechanics) 분석 기반 부상 위험 요인 규명</p>
-                    </div>
-                    <div class="v2-research-item">
-                        <span class="v2-step-kicker">02 · EPIDEMIOLOGY</span>
-                        <h3 class="v2-step-title" data-ko="대학 스포츠 부상 역학" data-en="Collegiate Injury Epidemiology">대학 스포츠 부상 역학</h3>
-                        <p class="v2-step-desc" data-ko="부상감시시스템(ISS) 기반 엘리트 선수단 손상 추이 분석" data-en="Tracking elite collegiate athlete injury trends via Injury Surveillance System (ISS).">부상감시시스템(ISS) 기반 엘리트 선수단 손상 추이 분석</p>
-                    </div>
-                    <div class="v2-research-item">
-                        <span class="v2-step-kicker">03 · CONFERENCES</span>
-                        <h3 class="v2-step-title" data-ko="국내외 학술대회 교류" data-en="Global Conferences">국내외 학술대회 교류</h3>
-                        <p class="v2-step-desc" data-ko="ECSS · WCK · 국내 주요 학회 발표" data-en="ECSS, WCK &amp; domestic presentations.">ECSS · WCK · 국내 주요 학회 발표</p>
-                    </div>
+                <div class="v2-research-list v2-research-list-4">
+                    <button type="button" class="v2-research-item is-clickable" onclick="openResearchModal(); switchResearchTab(1);">
+                        <div class="v2-research-item-top">
+                            <span class="v2-step-kicker">PART 01 · SPORTS REHABILITATION</span>
+                            <span class="v2-research-count" data-ko="31편 →" data-en="31 Papers →">31편 →</span>
+                        </div>
+                        <h3 class="v2-step-title" data-ko="스포츠재활" data-en="Sports Rehabilitation">스포츠재활</h3>
+                        <p class="v2-step-desc" data-ko="ACL 재건술·만성 발목 불안정성·관절 연골 초음파 및 신경근 기능 회복 연구" data-en="ACL reconstruction, chronic ankle instability, cartilage ultrasonography, and neuromuscular recovery.">ACL 재건술·만성 발목 불안정성·관절 연골 초음파 및 신경근 기능 회복 연구</p>
+                    </button>
+                    <button type="button" class="v2-research-item is-clickable" onclick="openResearchModal(); switchResearchTab(2);">
+                        <div class="v2-research-item-top">
+                            <span class="v2-step-kicker">PART 02 · FATIGUE RECOVERY</span>
+                            <span class="v2-research-count" data-ko="9편 →" data-en="9 Papers →">9편 →</span>
+                        </div>
+                        <h3 class="v2-step-title" data-ko="운동유발 피로 회복" data-en="Exercise-Induced Fatigue Recovery">운동유발 피로 회복</h3>
+                        <p class="v2-step-desc" data-ko="고강도 운동 후 신경근·생리적 피로 기전 규명 및 과학적 회복 중재 전략 연구" data-en="Neuromuscular and physiological fatigue mechanisms and evidence-based recovery interventions.">고강도 운동 후 신경근·생리적 피로 기전 규명 및 과학적 회복 중재 전략 연구</p>
+                    </button>
+                    <button type="button" class="v2-research-item is-clickable" onclick="openResearchModal(); switchResearchTab(3);">
+                        <div class="v2-research-item-top">
+                            <span class="v2-step-kicker">PART 03 · PERFORMANCE</span>
+                            <span class="v2-research-count" data-ko="18편 →" data-en="18 Papers →">18편 →</span>
+                        </div>
+                        <h3 class="v2-step-title" data-ko="경기력 향상" data-en="Athletic Performance">경기력 향상</h3>
+                        <p class="v2-step-desc" data-ko="생체역학 분석·저항운동·컨디셔닝 기반 엘리트 선수 퍼포먼스 최적화 연구" data-en="Optimizing elite athletic performance via biomechanics, resistance training, and conditioning.">생체역학 분석·저항운동·컨디셔닝 기반 엘리트 선수 퍼포먼스 최적화 연구</p>
+                    </button>
+                    <button type="button" class="v2-research-item is-clickable" onclick="openResearchModal(); switchResearchTab(4);">
+                        <div class="v2-research-item-top">
+                            <span class="v2-step-kicker">PART 04 · EPIDEMIOLOGY</span>
+                            <span class="v2-research-count" data-ko="6편 →" data-en="6 Papers →">6편 →</span>
+                        </div>
+                        <h3 class="v2-step-title" data-ko="부상 조사 분석" data-en="Injury Surveillance &amp; Analysis">부상 조사 분석</h3>
+                        <p class="v2-step-desc" data-ko="대학 엘리트 선수단 부상감시시스템(ISS) 기반 손상 역학 및 위험 요인 분석" data-en="Collegiate athlete injury epidemiology and risk factor analysis via Injury Surveillance System (ISS).">대학 엘리트 선수단 부상감시시스템(ISS) 기반 손상 역학 및 위험 요인 분석</p>
+                    </button>
                 </div>
 
                 <div class="v2-research-wall">
