@@ -5744,13 +5744,35 @@ body.intro-modal-disabled #about .assistant-person-item.has-photo:hover {
 /* 3. 자문위원회 3명 x 2줄 그리드 & 박성주 원본 비율 */
 .modern-profile-grid.grid-advisory.grid-advisory-3col {
     grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-    gap: 24px 20px !important;
+    gap: 36px 44px !important;
 }
 .modern-profile-grid.grid-advisory.grid-advisory-3col .modern-profile-card {
     flex-direction: column !important;
     align-items: flex-start !important;
-    gap: 14px !important;
-    padding: 18px 0 22px !important;
+    gap: 16px !important;
+    padding: 20px 6px 26px !important;
+    min-width: 0 !important;
+}
+.modern-profile-grid.grid-advisory.grid-advisory-3col .modern-profile-info-col {
+    width: 100%;
+    min-width: 0;
+}
+.modern-profile-grid.grid-advisory.grid-advisory-3col .modern-profile-name {
+    font-size: 1.06rem !important;
+    line-height: 1.38 !important;
+    margin-bottom: 10px !important;
+    white-space: normal !important;
+    overflow-wrap: break-word;
+    word-break: keep-all;
+}
+.modern-profile-grid.grid-advisory.grid-advisory-3col .modern-profile-exp {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.modern-profile-grid.grid-advisory.grid-advisory-3col .modern-profile-exp li {
+    font-size: 0.88rem !important;
+    line-height: 1.55 !important;
 }
 .modern-profile-grid.grid-advisory.grid-advisory-3col .modern-avatar-container {
     width: 112px !important;
