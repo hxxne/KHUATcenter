@@ -5788,7 +5788,7 @@ body.intro-modal-disabled #about .assistant-person-item.has-photo:hover {
     background: #B5C0CB;
 }
 
-/* 4. AT 동아리 임원진 가로 3열 정렬 (자문위원회 3열과 동일한 아바타 크기 통일) */
+/* 4. AT 동아리 임원진 가로 3열 정렬 (대학원생·Staff와 동일한 아바타 크기 148x172 통일) */
 .modern-profile-grid.grid-exec-3col {
     display: grid !important;
     grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
@@ -5802,13 +5802,21 @@ body.intro-modal-disabled #about .assistant-person-item.has-photo:hover {
     padding: 18px 0 22px !important;
 }
 .modern-profile-grid.grid-exec-3col .modern-avatar-container {
-    width: 112px !important;
-    height: 112px !important;
-    min-width: 112px !important;
-    aspect-ratio: 1 / 1 !important;
+    width: 148px !important;
+    height: 172px !important;
+    min-width: 148px !important;
+    aspect-ratio: auto !important;
     margin-bottom: 0 !important;
     border-radius: 14px;
     overflow: hidden;
+}
+@media (max-width: 768px) {
+    .modern-profile-grid.grid-exec-3col .modern-avatar-container {
+        width: 96px !important;
+        height: 114px !important;
+        min-width: 96px !important;
+        border-radius: 12px;
+    }
 }
 
 /* 5. 현장 지원 12장 사진 그리드 (캡션 없음) */
