@@ -191,9 +191,9 @@
         { selector: '#donate .donation-instructions > p', en: 'Please visit the official donation page above and enter the details as follows:' },
         {
             selector: '#donate .donation-instructions ol',
-            en: '<li>Under <strong>Recipient (기부하실 곳)</strong>, enter <span style="color: var(--color-primary, #901522); font-weight: 600;">\'AT 센터\' (AT Center)</span></li>' +
-                '<li>Select <strong>\'직접 입력\' (Direct Input)</strong> from the dropdown and enter <span style="color: var(--color-primary, #901522); font-weight: 600;">\'AT 센터\'</span></li>' +
-                '<li><strong>Purpose of Donation (기부 사유)</strong>: AT 센터 운영 (AT Center Operations)</li>'
+            en: '<li>Under <strong>Recipient</strong>, enter <span style="color: var(--color-primary, #901522); font-weight: 600;">\'AT Center\'</span></li>' +
+                '<li>Select <strong>\'Direct Input\'</strong> from the dropdown and enter <span style="color: var(--color-primary, #901522); font-weight: 600;">\'AT Center\'</span></li>' +
+                '<li><strong>Purpose of Donation</strong>: AT Center Operations</li>'
         },
 
         // [갤러리 (#activities)]
