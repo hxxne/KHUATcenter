@@ -4668,3 +4668,11 @@ Observation 100시간 실무 과정,
   - `Staff → 스포츠재활 강사` 탭에서 `기윤서` 카드 제외
   - `Staff → 체육부 전담 AT` 및 `핸드볼부` 상세 모달(`sportsData['핸드볼']`) 전담 AT를 `기윤서` → `정준영`(`assets/profile_정준영.jpg`)으로 교체 (가나다순 배치)
   - `AT 센터 보조 → 핸드볼부` 명단에서 `정준영` 제외(4명→3명) 및 `professors['정준영']` 프로필 직책 업데이트
+
+---
+
+## ⚡ 홈페이지 코드 보안 강화 조치 완료 (2026-12-02)
+- **내용:**
+  - Cloudflare Pages/정적 호스팅 표준 HTTP 보안 헤더 파일([_headers](file:///c:/Users/LG/OneDrive/바탕%20화면/AI/khu-at-center/_headers)) 신규 생성 (`Strict-Transport-Security`, `X-Frame-Options: SAMEORIGIN`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `Permissions-Policy`, `X-XSS-Protection`)
+  - `index.html` `<head>`에 `referrer`, `X-Content-Type-Options` 메타 태그 추가, OG 이미지 `http://` → `https://pacemind.co.kr/assets/images/logo_khu_lion_only.png` HTTPS 전환, Font Awesome 6.4.0 CDN에 공식 SHA-512 SRI(`integrity`) 및 `crossorigin="anonymous"` 적용
+  - 과거 일회성 루트 작업 스크립트(`.py`, 일회성 `.js` 등)를 로컬 파일은 보존한 채 `git rm --cached` 및 `.gitignore` 등록으로 공개 웹 호스팅 노출 차단

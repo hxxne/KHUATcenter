@@ -17,3 +17,20 @@ scratch*
 
 
 assets/raw_backup/
+
+# One-off local helper/migration scripts (keep out of public web hosting)
+/*.py
+/add_*.js
+/apply_*.js
+/balance_*.js
+/clean_*.js
+/do_*.js
+/execute_*.js
+/extract_*.js
+/fix_*.js
+/inject_*.js
+/papers_data*.js
+/refine_*.js
+/restore_*.js
+/update_*.js
+/upgrade_*.js
