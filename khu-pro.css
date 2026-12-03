@@ -6612,3 +6612,8 @@ html[lang="en"] #research .v2-research-item-top {
 html[lang="en"] #education .v2-step-title {
     margin-bottom: 0;
 }
+
+/* 4. 영문 모드에서 현장 지원 메인 사진 옆 국문 전용 설명 숨김 */
+html[lang="en"] .v2-photo-desc-ko-only {
+    display: none !important;
+}
