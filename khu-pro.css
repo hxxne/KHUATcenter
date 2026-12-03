@@ -6573,7 +6573,8 @@ html[lang="en"] #hero .hero-description {
 /* 2. 헤딩 중복 빨간 아이브로우 숨김 (검은 메인 제목만 유지) */
 html[lang="en"] #field-support .v2-pillar-eyebrow,
 html[lang="en"] #research .v2-pillar-eyebrow,
-html[lang="en"] #education .v2-pillar-eyebrow {
+html[lang="en"] #education .v2-pillar-eyebrow,
+html[lang="en"] #journey .v2-journey-eyebrow {
     display: none !important;
 }
 
