@@ -6654,3 +6654,205 @@ html[lang="en"] #research-modal .bklit-research-line {
         grid-template-columns: 1fr;
     }
 }
+
+/* =========================================================
+   모바일(<= 640px) 정렬·가독성 전면 정교화
+   ========================================================= */
+/* 후원 강조 키워드('AT 센터' / 'AT Center') 줄바꿈 갈라짐 방지 */
+#donate .donate-emphasis,
+#donate .donation-instructions ol li span {
+    white-space: nowrap;
+    display: inline-block;
+}
+
+@media (max-width: 640px) {
+    /* 1. 첫 화면 히어로: 국문·영문 줄바꿈 균형 및 텍스트 대비 강화 */
+    #hero .hero-title {
+        font-size: clamp(1.52rem, 6.4vw, 2.05rem);
+        line-height: 1.28;
+        text-shadow: 0 2px 14px rgba(0, 0, 0, 0.42);
+    }
+    #hero .hero-title .accent-text {
+        display: inline-block;
+    }
+    #hero .hero-description {
+        font-size: 0.88rem;
+        line-height: 1.65;
+        text-shadow: 0 1px 10px rgba(0, 0, 0, 0.48);
+    }
+    html[lang="en"] #hero .hero-bg-overlay {
+        background: linear-gradient(180deg, rgba(11, 14, 20, 0.06) 0%, rgba(11, 14, 20, 0.08) 52%, rgba(11, 14, 20, 0.66) 100%);
+    }
+    html[lang="en"] #hero .hero-title {
+        font-size: clamp(1.18rem, 5.1vw, 1.48rem);
+        line-height: 1.28;
+        text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
+    }
+
+    /* 2. 구성원 디렉토리 4개 탭: 3+1 깨짐 방지 -> 2×2 균등 그리드 정렬 */
+    #members .member-dir-tabs {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 8px !important;
+        border-bottom: none !important;
+        padding-bottom: 4px !important;
+    }
+    #members .member-dir-tab-btn {
+        justify-content: center;
+        text-align: center;
+        padding: 10px 8px !important;
+        font-size: 0.86rem !important;
+        border: 1px solid rgba(17, 17, 17, 0.1) !important;
+        border-radius: 10px !important;
+        background: #ffffff !important;
+        white-space: normal !important;
+        line-height: 1.25;
+    }
+    #members .member-dir-tab-btn.active {
+        border-color: #9A1B2F !important;
+        background: rgba(154, 27, 47, 0.06) !important;
+        color: #9A1B2F !important;
+    }
+    #members .member-dir-tab-btn::after {
+        display: none !important;
+    }
+
+    /* 3. 현장 지원·교육 2열 사진 아래 캡션: 태그(위) + 설명(아래) 깔끔 정렬 */
+    .v2-photo-caption {
+        display: flex !important;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+        line-height: 1.38;
+        margin-top: 7px;
+    }
+    .v2-photo-tag {
+        font-size: 0.78rem;
+        margin-right: 0 !important;
+    }
+    .v2-photo-caption > span:not(.v2-photo-tag) {
+        font-size: 0.78rem;
+        color: #3F3F46;
+        word-break: keep-all;
+    }
+
+    /* 4. 걸어온 길 누적기록 4열: 세로 긴 1열 -> 컴팩트 2×2 균등 그리드 */
+    #journey .ledger-grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 0 !important;
+    }
+    #journey .ledger-card-4 {
+        padding: 20px 14px !important;
+        border-right: none !important;
+        border-bottom: 1px solid rgba(17, 17, 17, 0.1) !important;
+    }
+    #journey .ledger-card-4:nth-child(odd) {
+        border-right: 1px solid rgba(17, 17, 17, 0.1) !important;
+    }
+    #journey .ledger-card-4:nth-child(n+3) {
+        border-bottom: none !important;
+    }
+    #journey .ledger-card-4 .stat-number {
+        font-size: clamp(1.55rem, 6.2vw, 2.1rem) !important;
+    }
+    #journey .ledger-patent-period {
+        font-size: 0.7rem !important;
+    }
+
+    /* 5. 역대 리더: 모바일 좌측 정렬 2단 스택 (긴 소속도 1줄 시원하게) */
+    #stream-past-leaders .ed-stream-row.is-static-leader {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 4px !important;
+        padding: 14px 12px !important;
+    }
+    #stream-past-leaders .ed-stream-row .ed-term {
+        font-size: 0.76rem !important;
+        color: #71717A !important;
+        order: 1;
+    }
+    #stream-past-leaders .ed-stream-row .ed-leader-identity {
+        align-items: flex-start !important;
+        text-align: left !important;
+        width: 100%;
+        order: 2;
+        gap: 2px;
+    }
+    #stream-past-leaders .ed-stream-row .ed-name {
+        font-size: 1rem !important;
+        text-align: left !important;
+    }
+    #stream-past-leaders .ed-stream-row .ed-affil {
+        font-size: 0.84rem !important;
+        text-align: left !important;
+        line-height: 1.4;
+        word-break: keep-all;
+    }
+
+    /* 6. 연구 논문 모달: 헤더 닫기 버튼 여백 확보 & 4개 탭 2×2 균등 정렬 */
+    #research-modal .research-modal-header {
+        padding: 20px 54px 18px 18px !important;
+    }
+    #research-modal .research-modal-header > div:first-child {
+        flex-wrap: wrap;
+        gap: 6px !important;
+    }
+    #research-modal .research-modal-header h2 {
+        font-size: 1.24rem !important;
+        line-height: 1.32;
+    }
+    #research-modal .research-modal-header p {
+        font-size: 0.84rem !important;
+        line-height: 1.48;
+    }
+    #research-modal .research-tabs-container {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 6px !important;
+        padding: 10px 12px !important;
+        overflow-x: visible !important;
+    }
+    html[lang="en"] #research-modal .research-tabs-container {
+        grid-template-columns: 1fr !important;
+    }
+    #research-modal .rtab-btn {
+        padding: 9px 10px !important;
+        font-size: 0.82rem !important;
+        text-align: left !important;
+        display: flex !important;
+        align-items: center;
+        justify-content: space-between;
+        white-space: normal !important;
+        line-height: 1.28;
+        border: 1px solid #e2e8f0 !important;
+        border-radius: 8px !important;
+    }
+    #research-modal .rtab-btn.active {
+        border-color: #A50034 !important;
+        background: rgba(165, 0, 52, 0.05) !important;
+    }
+    #research-modal .bklit-tab-indicator,
+    #research-modal .bklit-research-line {
+        display: none !important;
+    }
+    #research-modal .rtab-content-area {
+        padding: 14px 12px !important;
+    }
+    #research-modal .paper-item {
+        padding: 14px 14px !important;
+    }
+    #research-modal .paper-item h3 {
+        font-size: 0.92rem !important;
+    }
+
+    /* 7. 플로팅 맨위로 버튼: 모바일에서 본문 가림 최소화 */
+    #btn-back-to-top {
+        width: 40px !important;
+        height: 40px !important;
+        right: 14px !important;
+        bottom: 16px !important;
+        font-size: 0.9rem !important;
+        opacity: 0.86;
+    }
+}

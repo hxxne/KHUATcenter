@@ -394,6 +394,74 @@
     }
 }
 
+@media (max-width: 640px) {
+    .bklit-research-summary {
+        padding: 12px 12px;
+        gap: 12px;
+    }
+    .bklit-panel {
+        min-width: 0;
+        padding: 14px 14px;
+        overflow: hidden;
+    }
+    .bklit-panel-head {
+        flex-wrap: wrap;
+        gap: 4px 8px;
+        align-items: baseline;
+    }
+    .bklit-panel-title {
+        font-size: 0.9rem;
+    }
+    .bklit-panel-sub {
+        font-size: 0.76rem;
+    }
+    .bklit-ring-layout {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 12px;
+    }
+    .bklit-ring-stage,
+    .bklit-ring-svg {
+        width: 118px;
+        height: 118px;
+    }
+    .bklit-ring-legend {
+        width: 100%;
+        gap: 6px;
+    }
+    .bklit-legend-item {
+        width: 100%;
+        box-sizing: border-box;
+        gap: 8px;
+        padding: 6px 8px;
+    }
+    .bklit-legend-left {
+        min-width: 0;
+        flex: 1;
+    }
+    .bklit-legend-name {
+        white-space: normal;
+        font-size: 0.8rem;
+        line-height: 1.32;
+        word-break: keep-all;
+    }
+    .bklit-legend-right {
+        flex-shrink: 0;
+        white-space: nowrap;
+        font-size: 0.78rem;
+    }
+    .bklit-bar-stage {
+        width: 100%;
+        overflow: hidden;
+    }
+    .bklit-bar-svg {
+        width: 100% !important;
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+}
+
 /* --------------------------------------------------------------------------
    3. 상단 헤더 초슬림 스크롤 진행률 바 (Step 2 — Motion scroll())
    -------------------------------------------------------------------------- */
