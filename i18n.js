@@ -170,8 +170,8 @@
         { selector: '#adv-son-line2', en: 'Director, Korea Sports Industry Association · Professor, Eulji University FMP · Mentor, Kyung Hee University Campus Town' },
         { selector: '#adv-son-line3', en: 'Certified Public Accountant' },
         { selector: '#adv-son-line4', en: 'Former CPA, Deloitte Anjin · Seoul/KISED Evaluator · Samsung Biologics IPO Advisor' },
-        { selector: '#btn-tab-sports', en: 'Team AT' },
-        { selector: '#btn-tab-rehab', en: 'Sports Rehab Instructors' },
+        { selector: '#btn-tab-sports', en: 'Dept. of Athletics' },
+        { selector: '#btn-tab-rehab', en: 'Sports Rehabilitation' },
 
         // [역사 (#awards)]
         { selector: '#awards .section-title', en: 'Our Journey' },
@@ -340,10 +340,10 @@
                 'Advisory Board',
                 'Faculty members',
                 'Leaders',
-                'Graduate Assistance',
+                'Graduate Assistant',
                 'AT Student Society',
                 'AT Staff',
-                'Undergraduate Assistance'
+                'Undergraduate Assistant'
             ]
         },
         // 활동 사진 메인 카테고리 탭 4개
