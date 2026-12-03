@@ -62,7 +62,7 @@
         },
         {
             selector: '#about .about-lead',
-            en: 'Located in Seonseung-gwan at Kyung Hee University Global Campus, the <strong>Athletic Training Center</strong> conducts sports medicine research with AT Club undergraduates and AT Lab graduate researchers, delivers hands-on field-oriented professional education, and provides diverse services for varsity athletes, faculty, and staff.'
+            en: 'Located in Seonseung-gwan at Kyung Hee University Global Campus, the <strong>Athletic Training Laboratory &amp; Center</strong> is an integrated platform uniting clinical practice, research, and professional education to lead sports medicine in Korea.'
         },
 
         // [활동 섹션 (#pillars)]

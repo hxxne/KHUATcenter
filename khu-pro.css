@@ -600,7 +600,7 @@ a {
     margin: 0;
 }
 .about-lead strong {
-    color: var(--khu-crimson);
+    color: #9A1B2F !important;
     font-weight: 800;
 }
 .about-lead .pc-br {
@@ -1515,7 +1515,10 @@ html[lang="en"] .about-detail .pc-br {
 .modern-profile-exp li {
     position: relative;
     padding-left: 11px;
-    text-wrap: balance;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    text-wrap: pretty;
+    line-height: 1.58;
 }
 .modern-profile-exp li::before {
     content: "";
