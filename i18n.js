@@ -137,7 +137,7 @@
         },
         {
             selector: '#rtab-btn-2',
-            en: 'Part 2. Recovery from Exercise-Induced Fatigue <span style="background: rgba(0,0,0,0.06); color: #64748b; padding: 2px 8px; border-radius: 12px; font-size: 0.78rem; font-weight: 700; margin-left: 4px;">9</span>'
+            en: 'Part 2. Recovery from Exercise-Induced Fatigue <span style="background: rgba(0,0,0,0.06); color: #64748b; padding: 2px 8px; border-radius: 12px; font-size: 0.78rem; font-weight: 700; margin-left: 4px;">10</span>'
         },
         {
             selector: '#rtab-btn-3',
@@ -145,7 +145,7 @@
         },
         {
             selector: '#rtab-btn-4',
-            en: 'Part 4. Injury Surveillance &amp; Analysis <span style="background: rgba(0,0,0,0.06); color: #64748b; padding: 2px 8px; border-radius: 12px; font-size: 0.78rem; font-weight: 700; margin-left: 4px;">6</span>'
+            en: 'Part 4. Injury Surveillance &amp; Analysis <span style="background: rgba(0,0,0,0.06); color: #64748b; padding: 2px 8px; border-radius: 12px; font-size: 0.78rem; font-weight: 700; margin-left: 4px;">5</span>'
         },
 
         // [소개 내 구성원 탭 (#members)]

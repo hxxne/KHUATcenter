@@ -321,10 +321,10 @@
        2. 연구 논문 64편 모달 (#research-modal) — Bklit UI RingChart & BarChart
        ====================================================================== */
     const RESEARCH_PARTS = [
-        { part: 1, count: 31, color: '#A50034', nameKo: 'Part 1. 스포츠재활',   nameEn: 'Part 1. Sports Rehab' },
-        { part: 2, count: 9,  color: '#1E293B', nameKo: 'Part 2. 피로 회복',     nameEn: 'Part 2. Recovery' },
-        { part: 3, count: 18, color: '#D97706', nameKo: 'Part 3. 경기력 향상',   nameEn: 'Part 3. Performance' },
-        { part: 4, count: 6,  color: '#0284C7', nameKo: 'Part 4. 부상 조사 분석', nameEn: 'Part 4. Injury Epi.' }
+        { part: 1, count: 31, color: '#A50034', nameKo: 'Part 1. 스포츠재활',         nameEn: 'Part 1. Musculoskeletal Injury and Rehabilitation' },
+        { part: 2, count: 10, color: '#1E293B', nameKo: 'Part 2. 운동유발 피로 회복', nameEn: 'Part 2. Recovery from Exercise-Induced Fatigue' },
+        { part: 3, count: 18, color: '#D97706', nameKo: 'Part 3. 경기력 향상',        nameEn: 'Part 3. Athletic Performance' },
+        { part: 4, count: 5,  color: '#0284C7', nameKo: 'Part 4. 부상 조사 분석',     nameEn: 'Part 4. Injury Surveillance & Analysis' }
     ];
     const TOTAL_PAPERS = 64;
 
