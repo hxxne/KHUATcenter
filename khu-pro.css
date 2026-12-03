@@ -2955,7 +2955,7 @@ html[lang="en"] .assistant-person-name {
     margin-bottom: 40px;
 }
 #contact .section-title::before {
-    content: "CONTACT & CONSULTATION";
+    content: "CONTACT US";
     display: block;
     font-size: 0.96rem;
     font-weight: 800;
@@ -6561,18 +6561,33 @@ h1, h2, h3, .v2-step-title, .about-lead {
 /* =========================================================
    영문(English) 모드 전용 레이아웃 및 타이포그래피 정교화
    ========================================================= */
-/* 1. 첫 화면: 자막 제외, 타이틀 중앙 정렬 */
+/* 1. 첫 화면: 자막 제외, 동영상 하단 한 줄 중앙 배치 */
+html[lang="en"] #hero {
+    align-items: flex-end;
+    padding-bottom: clamp(28px, 4.5vh, 52px);
+}
+html[lang="en"] #hero .hero-bg-overlay {
+    background: linear-gradient(180deg, rgba(11, 14, 20, 0.14) 0%, rgba(11, 14, 20, 0.14) 48%, rgba(11, 14, 20, 0.74) 100%);
+}
 html[lang="en"] #hero .hero-container {
     text-align: center;
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-end;
 }
 html[lang="en"] #hero .hero-title {
     text-align: center;
     margin: 0 auto;
+    font-size: clamp(1.15rem, 3.05vw, 2.75rem);
     line-height: 1.2;
+    white-space: nowrap;
+}
+@media (max-width: 640px) {
+    html[lang="en"] #hero .hero-title {
+        white-space: normal;
+        font-size: clamp(1.15rem, 4.8vw, 1.5rem);
+    }
 }
 html[lang="en"] #hero .hero-description {
     display: none !important;

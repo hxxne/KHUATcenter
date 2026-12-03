@@ -45,7 +45,7 @@
         // [히어로 메인 배너 (#hero)]
         {
             selector: '#hero .hero-title',
-            en: '<span class="bold text-white">KYUNG HEE UNIVERSITY</span><br><span class="bold accent-text">ATHLETIC TRAINING</span>'
+            en: '<span class="bold text-white">KYUNG HEE UNIVERSITY <span class="accent-text">ATHLETIC TRAINING</span></span>'
         },
         {
             selector: '#hero .hero-description',
@@ -203,8 +203,7 @@
         { selector: '#activities .btn-insta-visit', en: 'Visit @khuatcenter <i class="fa-solid fa-arrow-up-right-from-square"></i>' },
 
         // [상담 및 문의 (#contact)]
-        { selector: '#contact .section-title', en: 'Support &amp; Inquiry' },
-        { selector: '#contact .section-subtitle', en: 'Rehabilitation Consultation &amp; Education/Research Collaboration' },
+        { selector: '#contact .section-title', en: 'Contact Us' },
         { selector: '#contact .contact-info h3', en: 'Athletic Training Laboratory &amp; Center' },
         {
             selector: '#contact .contact-desc',
