@@ -28,7 +28,7 @@
         { selector: '#main-header .nav-menu a[href="#dashboard"]', en: 'Achievements' },
         { selector: '#main-header .nav-menu a[href="#awards"]', en: 'Our Journey' },
         { selector: '#main-header .nav-menu a[href="#activities"]', en: 'Photo &amp; Video' },
-        { selector: '#main-header .nav-menu a[href="#donate"]', en: 'Sponsorship' },
+        { selector: '#main-header .nav-menu a[href="#donate"]', en: 'Donation' },
         { selector: '#main-header .nav-menu a[href="#contact"]', en: 'Contact us' },
 
         // [모바일 전체화면 드로어 메뉴]
@@ -37,7 +37,7 @@
         { selector: '#mobile-nav-drawer .mobile-menu a[href="#dashboard"]', en: '<i class="fa-solid fa-chart-line"></i> Achievements' },
         { selector: '#mobile-nav-drawer .mobile-menu a[href="#awards"]', en: '<i class="fa-solid fa-award"></i> Our Journey' },
         { selector: '#mobile-nav-drawer .mobile-menu a[href="#activities"]', en: '<i class="fa-solid fa-camera"></i> Photo &amp; Video' },
-        { selector: '#mobile-nav-drawer .mobile-menu a[href="#donate"]', en: '<i class="fa-solid fa-hand-holding-heart"></i> Sponsorship' },
+        { selector: '#mobile-nav-drawer .mobile-menu a[href="#donate"]', en: '<i class="fa-solid fa-hand-holding-heart"></i> Donation' },
         { selector: '#mobile-nav-drawer .mobile-menu a[href="#contact"]', en: '<i class="fa-regular fa-paper-plane"></i> Contact us' },
         { selector: '#mobile-nav-drawer .mobile-menu a.insta-link', en: '<i class="fa-brands fa-instagram" style="color: #E1306C;"></i> Official Instagram (@khuatcenter)' },
         { selector: '#mobile-nav-drawer .mobile-drawer-footer p:first-child', en: 'AT Center (B1), Seonseung-gwan, Kyung Hee University Global Campus' },
@@ -181,7 +181,7 @@
         { selector: '#stream-graduate-assistants .stream-sub-desc', en: 'Graduate alumni who completed academic research and clinical field training at Seonseung-gwan AT Center.' },
 
         // [후원 (#donate)]
-        { selector: '#donate .donate-section-title', en: 'Sponsorship' },
+        { selector: '#donate .donate-section-title', en: 'Donation' },
         { selector: '#donate .dh-subtitle', en: 'Kyung Hee University AT Center Development Fund' },
         { selector: '#donate .dh-title', en: 'Nurturing Future Sports Medicine Leaders' },
         { selector: '#donate .dh-desc', en: 'Your generous contribution is transparently used to improve student research and educational environments, and qualifies for tax benefits.' },
