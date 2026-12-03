@@ -691,7 +691,12 @@
     function syncChartLanguage(lang) {
         const isEn = lang === 'en';
         document.querySelectorAll('[data-ko][data-en]').forEach((el) => {
-            el.textContent = isEn ? el.getAttribute('data-en') : el.getAttribute('data-ko');
+            const val = isEn ? el.getAttribute('data-en') : el.getAttribute('data-ko');
+            if (val !== null && val.indexOf('<br') !== -1) {
+                el.innerHTML = val;
+            } else {
+                el.textContent = val;
+            }
         });
         document.querySelectorAll('.bklit-legend-count').forEach((el) => {
             const c = el.getAttribute('data-count');

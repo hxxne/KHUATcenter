@@ -6549,3 +6549,42 @@ h1, h2, h3, .v2-step-title, .about-lead {
         grid-template-columns: 1fr;
     }
 }
+
+/* =========================================================
+   영문(English) 모드 전용 레이아웃 및 타이포그래피 정교화
+   ========================================================= */
+/* 1. 첫 화면: 자막 제외, 타이틀 중앙 정렬 */
+html[lang="en"] #hero .hero-container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+html[lang="en"] #hero .hero-title {
+    text-align: center;
+    margin: 0 auto;
+    line-height: 1.2;
+}
+html[lang="en"] #hero .hero-description {
+    display: none !important;
+}
+
+/* 2. 헤딩 중복 빨간 아이브로우 숨김 (검은 메인 제목만 유지) */
+html[lang="en"] #field-support .v2-pillar-eyebrow,
+html[lang="en"] #research .v2-pillar-eyebrow,
+html[lang="en"] #education .v2-pillar-eyebrow {
+    display: none !important;
+}
+
+/* 3. Research · Education 영문 버전 하단 설명 숨김 */
+html[lang="en"] #research .v2-step-desc,
+html[lang="en"] #education .v2-step-desc {
+    display: none !important;
+}
+html[lang="en"] #research .v2-research-item-top {
+    margin-bottom: 0;
+}
+html[lang="en"] #education .v2-step-title {
+    margin-bottom: 0;
+}

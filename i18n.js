@@ -29,7 +29,7 @@
         { selector: '#main-header .nav-menu a[href="#awards"]', en: 'Our Journey' },
         { selector: '#main-header .nav-menu a[href="#activities"]', en: 'Photo &amp; Video' },
         { selector: '#main-header .nav-menu a[href="#donate"]', en: 'Sponsorship' },
-        { selector: '#main-header .nav-menu a[href="#contact"]', en: 'Contact' },
+        { selector: '#main-header .nav-menu a[href="#contact"]', en: 'Contact us' },
 
         // [모바일 전체화면 드로어 메뉴]
         { selector: '#mobile-nav-drawer .mobile-menu a[href="#about"]', en: '<i class="fa-regular fa-building"></i> Who We Are' },
@@ -38,18 +38,18 @@
         { selector: '#mobile-nav-drawer .mobile-menu a[href="#awards"]', en: '<i class="fa-solid fa-award"></i> Our Journey' },
         { selector: '#mobile-nav-drawer .mobile-menu a[href="#activities"]', en: '<i class="fa-solid fa-camera"></i> Photo &amp; Video' },
         { selector: '#mobile-nav-drawer .mobile-menu a[href="#donate"]', en: '<i class="fa-solid fa-hand-holding-heart"></i> Sponsorship' },
-        { selector: '#mobile-nav-drawer .mobile-menu a[href="#contact"]', en: '<i class="fa-regular fa-paper-plane"></i> Consultation &amp; Inquiry' },
+        { selector: '#mobile-nav-drawer .mobile-menu a[href="#contact"]', en: '<i class="fa-regular fa-paper-plane"></i> Contact us' },
         { selector: '#mobile-nav-drawer .mobile-menu a.insta-link', en: '<i class="fa-brands fa-instagram" style="color: #E1306C;"></i> Official Instagram (@khuatcenter)' },
-        { selector: '#mobile-nav-drawer .mobile-drawer-footer p:first-child', en: 'AT Center (B1), Seonseung-gwan, KHU Global Campus' },
+        { selector: '#mobile-nav-drawer .mobile-drawer-footer p:first-child', en: 'AT Center (B1), Seonseung-gwan, Kyung Hee University Global Campus' },
 
         // [히어로 메인 배너 (#hero)]
         {
             selector: '#hero .hero-title',
-            en: '<span class="thin text-white">The Standard of Sports Medicine</span><br><span class="bold text-white">Kyung Hee University <span class="accent-text">ATHLETIC TRAINING</span></span>'
+            en: '<span class="bold text-white">KYUNG HEE UNIVERSITY</span><br><span class="bold accent-text">ATHLETIC TRAINING</span>'
         },
         {
             selector: '#hero .hero-description',
-            en: 'Bringing specialized Athletic Training services to every sports field!<br>Driving digital transformation and intelligence in sports medicine through standardized physical activity data!<br>Cultivating field-ready professionals where learning turns into expertise and expertise serves the field!'
+            en: ''
         },
         { selector: '#hero .hero-actions a[href="#pillars"]', en: 'What We Do' },
         { selector: '#hero .hero-actions a[href="#contact"]', en: 'Book a Consultation' },
@@ -62,7 +62,7 @@
         },
         {
             selector: '#about .about-lead',
-            en: 'Located in Seonseung-gwan at Kyung Hee University Global Campus, the <strong>Athletic Training Laboratory &amp; Center</strong> is an integrated platform uniting clinical practice, research, and professional education to lead sports medicine in Korea.'
+            en: 'The <strong>Athletic Training Laboratory &amp; Center</strong> is an integrated platform that brings together athletic training practice, clinical research, and professional education to advance sports medicine in Korea.'
         },
 
         // [활동 섹션 (#pillars)]
@@ -77,7 +77,7 @@
 
         // Pillar 2: Research
         { selector: '.bento-card-res .bento-title', en: 'Research' },
-        { selector: '.bento-card-res .bento-subtitle', en: 'Evidence-Based Sports Medicine (EBM)' },
+        { selector: '.bento-card-res .bento-subtitle', en: 'Evidence-Based Sports Medicine' },
         { selector: '.bento-card-res .bento-tags', en: '<span>Biomechanics</span><span>Clinical Data</span><span>Publications</span>' },
         { selector: '.bento-card-res .bento-action-btn span', en: 'View Details' },
 
@@ -89,7 +89,7 @@
 
         // [핵심 사업 상세 모달 (#pillar-detail-modal)]
         { selector: '#pmodal-main-title', en: 'Core Pillars Overview' },
-        { selector: '#pillar-detail-modal .pmodal-desc', en: 'Detailed initiatives and vision of KHU AT Center\'s three core pillars: Education, Research, and Service.' },
+        { selector: '#pillar-detail-modal .pmodal-desc', en: 'Detailed initiatives and vision of Kyung Hee University AT Center\'s three core pillars: Education, Research, and Service.' },
         { selector: '#ptab-btn-edu .ptab-text', en: 'Education' },
         { selector: '#ptab-btn-res .ptab-text', en: 'Research' },
         { selector: '#ptab-btn-srv .ptab-text', en: 'Service' },
@@ -97,12 +97,12 @@
             selector: '#pmodal-panel-edu .quote-text',
             en: '"By combining systematic academic theory with rich on-field clinical practice, we cultivate the next generation of elite sports medicine and athletic training professionals."'
         },
-        { selector: '#pmodal-panel-edu .quote-author', en: 'KHU AT Center Education Vision' },
+        { selector: '#pmodal-panel-edu .quote-author', en: 'Kyung Hee University AT Center Education Vision' },
         {
             selector: '#pmodal-panel-res .quote-text',
-            en: '"We scientifically investigate biomechanical injury mechanisms in sports and lead Evidence-Based Sports Medicine (EBM)."'
+            en: '"We scientifically investigate biomechanical injury mechanisms in sports and lead Evidence-Based Sports Medicine."'
         },
-        { selector: '#pmodal-panel-res .quote-author', en: 'KHU AT Center Research Vision' },
+        { selector: '#pmodal-panel-res .quote-author', en: 'Kyung Hee University AT Center Research Vision' },
         {
             selector: '#pmodal-panel-res .deeplink-text',
             en: '<strong>View All 64 Research Publications</strong><span>Explore our full list of verified SCIE &amp; KCI journal articles</span>'
@@ -111,7 +111,7 @@
             selector: '#pmodal-panel-srv .quote-text',
             en: '"From enhancing elite athlete performance to promoting campus-wide wellness, we deliver top-tier professional sports rehabilitation care."'
         },
-        { selector: '#pmodal-panel-srv .quote-author', en: 'KHU AT Center Service Vision' },
+        { selector: '#pmodal-panel-srv .quote-author', en: 'Kyung Hee University AT Center Service Vision' },
 
         // [누적기록 대장 (#dashboard)]
         { selector: '#dashboard .section-title', en: 'Achievements' },
@@ -130,22 +130,22 @@
 
         // [연구 논문 모달 (#research-modal)]
         { selector: '#research-modal .research-modal-header h2', en: 'Research &amp; Academic Publications' },
-        { selector: '#research-modal .research-modal-header p', en: 'Explore our research achievements across 4 core Evidence-Based Sports Medicine (EBM) domains.' },
+        { selector: '#research-modal .research-modal-header p', en: 'Explore our research achievements across 4 core Evidence-Based Sports Medicine domains.' },
         {
             selector: '#rtab-btn-1',
-            en: 'Part 1. Sports Rehabilitation <span style="background: rgba(165,0,52,0.1); color: #A50034; padding: 2px 8px; border-radius: 12px; font-size: 0.78rem; font-weight: 700; margin-left: 4px;">31</span>'
+            en: 'Part 1. Musculoskeletal Injury and Rehabilitation <span style="background: rgba(165,0,52,0.1); color: #A50034; padding: 2px 8px; border-radius: 12px; font-size: 0.78rem; font-weight: 700; margin-left: 4px;">31</span>'
         },
         {
             selector: '#rtab-btn-2',
-            en: 'Part 2. Fatigue Recovery <span style="background: rgba(0,0,0,0.06); color: #64748b; padding: 2px 8px; border-radius: 12px; font-size: 0.78rem; font-weight: 700; margin-left: 4px;">9</span>'
+            en: 'Part 2. Recovery from Exercise-Induced Fatigue <span style="background: rgba(0,0,0,0.06); color: #64748b; padding: 2px 8px; border-radius: 12px; font-size: 0.78rem; font-weight: 700; margin-left: 4px;">9</span>'
         },
         {
             selector: '#rtab-btn-3',
-            en: 'Part 3. Performance Enhancement <span style="background: rgba(0,0,0,0.06); color: #64748b; padding: 2px 8px; border-radius: 12px; font-size: 0.78rem; font-weight: 700; margin-left: 4px;">18</span>'
+            en: 'Part 3. Athletic Performance <span style="background: rgba(0,0,0,0.06); color: #64748b; padding: 2px 8px; border-radius: 12px; font-size: 0.78rem; font-weight: 700; margin-left: 4px;">18</span>'
         },
         {
             selector: '#rtab-btn-4',
-            en: 'Part 4. Injury Epidemiology <span style="background: rgba(0,0,0,0.06); color: #64748b; padding: 2px 8px; border-radius: 12px; font-size: 0.78rem; font-weight: 700; margin-left: 4px;">6</span>'
+            en: 'Part 4. Injury Surveillance &amp; Analysis <span style="background: rgba(0,0,0,0.06); color: #64748b; padding: 2px 8px; border-radius: 12px; font-size: 0.78rem; font-weight: 700; margin-left: 4px;">6</span>'
         },
 
         // [소개 내 구성원 탭 (#members)]
@@ -153,22 +153,22 @@
         { selector: '#adv-name-jung', en: 'Taeyou Jung, PhD, ATC, CAPE' },
         { selector: '#adv-jung-line1', en: 'Professor, Dept. of Kinesiology, California State University, Northridge' },
         { selector: '#adv-jung-line2', en: 'Executive Director, The Center of Achievement through Adapted Physical Activity' },
-        { selector: '#adv-jung-line3', en: 'PhD (University of Virginia) · ATC · CAPE' },
-        { selector: '#adv-jung-line4', en: 'Tenured Professor at CSUN · Lead in Adapted PE, Aquatic Rehab &amp; Neuromuscular Research' },
+        { selector: '#adv-jung-line3', en: 'PhD (University of Virginia)' },
+        { selector: '#adv-jung-line4', en: 'Tenured Professor at California State University, Northridge · Lead in Adapted PE, Aquatic Rehab &amp; Neuromuscular Research' },
         { selector: '#adv-name-parkwook', en: 'Wook Park, PhD' },
         { selector: '#adv-parkwook-line1', en: 'Professor, Dept. of Electronic Engineering, Kyung Hee University' },
-        { selector: '#adv-parkwook-line2', en: 'Vice Director, KHU Industry-Academic Cooperation Foundation · Director, KHU Tech Holdings' },
-        { selector: '#adv-parkwook-line3', en: 'PhD · Registered Technology Trader (MOTIE)' },
+        { selector: '#adv-parkwook-line2', en: 'Vice Director, Kyung Hee University Industry-Academic Cooperation Foundation · Director, Kyung Hee University Technology Holdings' },
+        { selector: '#adv-parkwook-line3', en: 'PhD (Seoul National University)' },
         { selector: '#adv-parkwook-line4', en: 'Former Chair, Graduate Dept. of EE · Nature Materials Cover · Young Researcher Award' },
         { selector: '#adv-name-bang', en: 'Hyeongsig Bang, MD, PhD' },
         { selector: '#adv-bang-line1', en: 'Director of Orthopedics, GODOIL Hospital' },
-        { selector: '#adv-bang-line2', en: 'Team Physician, Korea National Short Track Speed Skating Team (KSU)' },
-        { selector: '#adv-bang-line3', en: 'MD, PhD (CHA Univ.) · Orthopedic Surgeon · FIFA / IOC Diploma' },
+        { selector: '#adv-bang-line2', en: 'Team Physician, Korea National Short Track Speed Skating Team' },
+        { selector: '#adv-bang-line3', en: 'PhD (Cha University)' },
         { selector: '#adv-bang-line4', en: 'National Short Track Team Physician · Asan/Samsung Sub-Intern · SNUH Ortho Rotation' },
         { selector: '#adv-name-son', en: 'Jin-won Son, KICPA' },
         { selector: '#adv-son-line1', en: 'Vice President / Partner, CLUST YEIN ACC. · CEO, CLUST VENTURES' },
-        { selector: '#adv-son-line2', en: 'Director, KSIA · Professor, Eulji Univ. FMP · Mentor, KHU Campus Town' },
-        { selector: '#adv-son-line3', en: 'Certified Public Accountant (KICPA)' },
+        { selector: '#adv-son-line2', en: 'Director, Korea Sports Industry Association · Professor, Eulji University FMP · Mentor, Kyung Hee University Campus Town' },
+        { selector: '#adv-son-line3', en: 'Certified Public Accountant' },
         { selector: '#adv-son-line4', en: 'Former CPA, Deloitte Anjin · Seoul/KISED Evaluator · Samsung Biologics IPO Advisor' },
         { selector: '#btn-tab-sports', en: 'Team AT' },
         { selector: '#btn-tab-rehab', en: 'Sports Rehab Instructors' },
@@ -182,7 +182,7 @@
 
         // [후원 (#donate)]
         { selector: '#donate .donate-section-title', en: 'Sponsorship' },
-        { selector: '#donate .dh-subtitle', en: 'KHU AT Center Development Fund' },
+        { selector: '#donate .dh-subtitle', en: 'Kyung Hee University AT Center Development Fund' },
         { selector: '#donate .dh-title', en: 'Nurturing Future Sports Medicine Leaders' },
         { selector: '#donate .dh-desc', en: 'Your generous contribution is transparently used to improve student research and educational environments, and qualifies for tax benefits.' },
         { selector: '#donate .mb-header', en: 'Official Giving Guide' },
@@ -212,9 +212,9 @@
         },
         {
             selector: '#contact .contact-details li:first-child span',
-            en: 'AT Lab &amp; Center (B1), Seonseung-gwan, KHU Global Campus, 1732 Deogyeong-daero, Giheung-gu, Yongin-si, Gyeonggi-do'
+            en: 'AT Lab &amp; Center (B1), Seonseung-gwan, Kyung Hee University Global Campus, 1732 Deogyeong-daero, Giheung-gu, Yongin-si, Gyeonggi-do'
         },
-        { selector: '#contact .map-overlay span', en: 'Seonseung-gwan B1, KHU Global Campus' },
+        { selector: '#contact .map-overlay span', en: 'Seonseung-gwan B1, Kyung Hee University Global Campus' },
         { selector: '#contact .map-overlay a', en: 'Directions &amp; Map' },
         { selector: 'label[for="form-name"]', en: 'Name *' },
         { selector: 'label[for="form-phone"]', en: 'Phone *' },
@@ -665,27 +665,28 @@
         '정태유':
             '<li id="adv-jung-line1">Professor, Dept. of Kinesiology, California State University, Northridge</li>' +
             '<li id="adv-jung-line2">Executive Director, The Center of Achievement through Adapted Physical Activity</li>' +
-            '<li id="adv-jung-line3">PhD (University of Virginia) · ATC · CAPE</li>',
+            '<li id="adv-jung-line3">PhD (University of Virginia)</li>',
         '박욱':
             '<li id="adv-parkwook-line1">Professor, Dept. of Electronic Engineering, Kyung Hee University</li>' +
-            '<li id="adv-parkwook-line2">Vice Director, KHU Industry-Academic Cooperation Foundation · Director, KHU Tech Holdings</li>' +
-            '<li id="adv-parkwook-line3">PhD · Registered Technology Trader (MOTIE)</li>',
+            '<li id="adv-parkwook-line2">Vice Director, Kyung Hee University Industry-Academic Cooperation Foundation · Director, Kyung Hee University Technology Holdings</li>' +
+            '<li id="adv-parkwook-line3">PhD (Seoul National University)</li>',
         '방형식':
             '<li id="adv-bang-line1">Director of Orthopedics, GODOIL Hospital</li>' +
-            '<li id="adv-bang-line2">Team Physician, Korea National Short Track Speed Skating Team (KSU)</li>' +
-            '<li id="adv-bang-line3">MD, PhD (CHA Univ.) · Orthopedic Surgeon · FIFA / IOC Diploma</li>',
+            '<li id="adv-bang-line2">Team Physician, Korea National Short Track Speed Skating Team</li>' +
+            '<li id="adv-bang-line3">PhD (Cha University)</li>',
         '손진원':
             '<li id="adv-son-line1">Vice President / Partner, CLUST YEIN ACC. · CEO, CLUST VENTURES</li>' +
-            '<li id="adv-son-line2">Director, KSIA · Professor, Eulji Univ. FMP · Mentor, KHU Campus Town</li>' +
-            '<li id="adv-son-line3">Certified Public Accountant (KICPA)</li>',
+            '<li id="adv-son-line2">Director, Korea Sports Industry Association · Professor, Eulji University FMP · Mentor, Kyung Hee University Campus Town</li>' +
+            '<li id="adv-son-line3">Certified Public Accountant</li>',
         'J. Ty Hopkins':
             '<li id="adv-hopkins-line1">Professor and Chair, Dept. of Exercise Sciences, Brigham Young University</li>' +
             '<li id="adv-hopkins-line2">Editor, Journal of Athletic Training</li>' +
-            '<li id="adv-hopkins-line3">PhD in Life Sciences (Sports Medicine), Indiana State University</li>',
+            '<li id="adv-hopkins-line3">PhD (Indiana State University)</li>',
         '박성주':
             '<li id="adv-parksj-line1">Professor, Dept. of Sport Education, Kookmin University</li>' +
             '<li id="adv-parksj-line2">Director, Wellness Center · Center for Teaching &amp; Learning · Institute of Sport Ethics</li>' +
-            '<li id="adv-parksj-line3">PhD in Physical Education (The Ohio State University)</li>',
+            '<li id="adv-parksj-line3">Editor, Journal of Sport Ethics</li>' +
+            '<li id="adv-parksj-line4">PhD (Ohio State University)</li>',
         '박지홍, PhD, AT, CSCS':
             '<li>Professor, Dept. of Sports Medicine, Kyung Hee University</li>' +
             '<li>Faculty Advisor, Athletic Training Laboratory &amp; Center</li>' +
@@ -725,7 +726,7 @@
             '학위명: 스포츠심리학-운동제어 박사(Motor Control 전공)': 'Degree: Ph.D. in Motor Control & Sport Psych',
             '최종학력: 성균관대학교': 'Alma Mater: Sungkyunkwan University',
             '담당과목: 운동손상평가': 'Courses: Evaluation of Athletic Injuries',
-            '연구실: 경희대학교 선승관 AT Center': 'Office: Seonseung-gwan AT Center, KHU',
+            '연구실: 경희대학교 선승관 AT Center': 'Office: Seonseung-gwan AT Center, Kyung Hee University',
             '학위명: 체육학 석사 (Athletic Training 전공)': 'Degree: M.S. in PE (Athletic Training)',
             '학위명: 체육학 석사 (Sports Medicine and Science 전공)': 'Degree: M.S. in PE (Sports Medicine & Sci.)',
             '최종학력: 경희대학교': 'Alma Mater: Kyung Hee University',
@@ -735,15 +736,15 @@
             '담당과목: 저항운동과컨디셔닝, 운동손상관리, 저항운동실습': 'Courses: S&C, Athletic Injury Management',
             '경희대학교 무용학부 졸업': 'B.A. in Dance, Kyung Hee University',
             '경희대학교 무용학과 졸업': 'B.A. in Dance, Kyung Hee University',
-            '경희대학교 무용학부 한국무용 졸업': 'B.A. in Korean Dance, Kyung Hee Univ.',
-            '경희대학교 체육학과 졸업': 'B.S. in Physical Education, Kyung Hee Univ.',
-            '일반대학원 석사 졸업': 'M.S. in Physical Education, KHU',
-            '경희대학교 일반대학원 석사 졸업': 'M.S. in Physical Education, KHU',
-            '경희대학교 스포츠의학과 졸업': 'B.S. in Sports Medicine, Kyung Hee Univ.',
+            '경희대학교 무용학부 한국무용 졸업': 'B.A. in Korean Dance, Kyung Hee University',
+            '경희대학교 체육학과 졸업': 'B.S. in Physical Education, Kyung Hee University',
+            '일반대학원 석사 졸업': 'M.S. in Physical Education, Kyung Hee University',
+            '경희대학교 일반대학원 석사 졸업': 'M.S. in Physical Education, Kyung Hee University',
+            '경희대학교 스포츠의학과 졸업': 'B.S. in Sports Medicine, Kyung Hee University',
             '경희대학교 태권도학과 졸업': 'B.S. in Taekwondo, Kyung Hee University',
-            '조선대학교 체육학과 졸업': 'B.S. in Physical Education, Chosun Univ.',
-            '성결대학교 체육교육과 졸업': 'B.S. in Physical Education, Sungkyul Univ.',
-            '경희대학교 체육대학': 'College of Physical Education, KHU',
+            '조선대학교 체육학과 졸업': 'B.S. in Physical Education, Chosun University',
+            '성결대학교 체육교육과 졸업': 'B.S. in Physical Education, Sungkyul University',
+            '경희대학교 체육대학': 'College of Physical Education, Kyung Hee University',
             'AT 동아리 회장': 'President, Athletic Training Club',
             'AT 동아리 부회장': 'Vice President, Athletic Training Club',
             'AT 동아리 총무': 'Secretary General, Athletic Training Club',
@@ -763,7 +764,7 @@
         // 일반대학원 기수
         const gradMatch = t.match(/^일반대학원\s*(?:석사과정\s*)?(\d+)기$/);
         if (gradMatch) {
-            return `KHU Graduate School of PE (Cohort ${gradMatch[1]})`;
+            return `Kyung Hee University Graduate School of Physical Education (Cohort ${gradMatch[1]})`;
         }
 
         // 연구주제 (카드 폭에 맞게 영문 변환)
@@ -795,13 +796,13 @@
         }
 
         if (t === '일반대학원 체육학과 석사 졸업') {
-            return 'M.S. in Physical Education, KHU';
+            return 'M.S. in Physical Education, Kyung Hee University';
         }
         if (t === '스포츠의학과 학사과정') {
-            return 'B.S. Program in Sports Medicine, KHU';
+            return 'B.S. Program in Sports Medicine, Kyung Hee University';
         }
         if (t === '스포츠지도학과 학사과정') {
-            return 'B.S. Program in Sports Coaching, KHU';
+            return 'B.S. Program in Sports Coaching, Kyung Hee University';
         }
 
         // 전담 AT / 보조 AT 패턴
@@ -824,18 +825,18 @@
         if (!str) return str;
         let s = str.trim();
         return s
-            .replace(/현\)\s*/g, 'Current: ')
+            .replace(/현\)\s*/g, '')
             .replace(/전\)\s*/g, 'Former: ')
-            .replace(/경희대학교 일반대학원 석사과정 \((\d+)기\)/g, 'M.S. Program, KHU Graduate School (Cohort $1)')
-            .replace(/일반대학원 체육학과 석사 졸업/g, 'M.S. in Physical Education, KHU Graduate School')
-            .replace(/덕성여자대학교 레저스포츠학과 졸업/g, 'B.S. in Leisure Sports, Duksung Women\'s Univ.')
-            .replace(/경희대학교 스포츠의학과 졸업/g, 'B.S. in Sports Medicine, KHU')
-            .replace(/경희대학교 태권도학과 졸업/g, 'B.S. in Taekwondo, KHU')
-            .replace(/경희대학교 무용학부 한국무용 졸업/g, 'B.A. in Korean Dance, KHU')
-            .replace(/경희대학교 무용학부 졸업/g, 'B.A. in Dance, KHU')
-            .replace(/경희대학교 무용학과 졸업/g, 'B.A. in Dance, KHU')
-            .replace(/경희대학교 체육학과 졸업/g, 'B.S. in Physical Education, KHU')
-            .replace(/일반대학원 석사 졸업/g, 'M.S. in Physical Education, KHU Graduate School')
+            .replace(/경희대학교 일반대학원 석사과정 \((\d+)기\)/g, 'M.S. Program, Kyung Hee University Graduate School (Cohort $1)')
+            .replace(/일반대학원 체육학과 석사 졸업/g, 'M.S. in Physical Education, Kyung Hee University Graduate School')
+            .replace(/덕성여자대학교 레저스포츠학과 졸업/g, 'B.S. in Leisure Sports, Duksung Women\'s University')
+            .replace(/경희대학교 스포츠의학과 졸업/g, 'B.S. in Sports Medicine, Kyung Hee University')
+            .replace(/경희대학교 태권도학과 졸업/g, 'B.S. in Taekwondo, Kyung Hee University')
+            .replace(/경희대학교 무용학부 한국무용 졸업/g, 'B.A. in Korean Dance, Kyung Hee University')
+            .replace(/경희대학교 무용학부 졸업/g, 'B.A. in Dance, Kyung Hee University')
+            .replace(/경희대학교 무용학과 졸업/g, 'B.A. in Dance, Kyung Hee University')
+            .replace(/경희대학교 체육학과 졸업/g, 'B.S. in Physical Education, Kyung Hee University')
+            .replace(/일반대학원 석사 졸업/g, 'M.S. in Physical Education, Kyung Hee University Graduate School')
             .replace(/무용학부 한국무용/g, 'School of Dance (Korean Dance)')
             .replace(/무용학부/g, 'School of Dance')
             .replace(/저체중, 마른비만, 정상체중 여성 성인의 혈액지표, 신체구성, 신체기능 및 자가보고 설문 비교/g, 'Comparison of Blood Biomarkers, Body Composition, Physical Function, and Self-Reported Questionnaires in Underweight, Normal-Weight Obese, and Normal-Weight Adult Women')
@@ -844,25 +845,25 @@
             .replace(/운동 동호인들의 무릎, 발목 골관절염 실태조사/g, 'Knee & Ankle Osteoarthritis Survey in Active Adults')
             .replace(/무릎 및 발목 골관절염 및 신체활동 설문조사/g, 'Knee and Ankle Osteoarthritis and Physical Activity Survey')
             .replace(/2024 운동학 학술대회/g, '2024 Korean Academy of Kinesiology Conference')
-            .replace(/조선대학교 체육학과 졸업/g, 'B.S. in Physical Education, Chosun Univ.')
-            .replace(/성결대학교 체육교육과 졸업/g, 'B.S. in Physical Education, Sungkyul Univ.')
+            .replace(/조선대학교 체육학과 졸업/g, 'B.S. in Physical Education, Chosun University')
+            .replace(/성결대학교 체육교육과 졸업/g, 'B.S. in Physical Education, Sungkyul University')
             .replace(/체육과학 박사\(Physical Medicine & Rehabilitation 전공\)/g, 'PhD in Exercise Sciences (Physical Medicine & Rehabilitation)')
             .replace(/^Brigham Young University$/g, 'Brigham Young University, Utah, USA')
             .replace(/스포츠심리학-운동제어 박사\(Motor Control 전공\)/g, 'Ph.D. in Sport Psychology & Motor Control')
             .replace(/체육학 석사 \(Athletic Training 전공\)/g, 'M.S. in Physical Education (Athletic Training)')
             .replace(/체육학 석사 \(Sports Medicine and Science 전공\)/g, 'M.S. in Physical Education (Sports Medicine & Science)')
-            .replace(/경희대학교 선승관 AT Center/g, 'Seonseung-gwan AT Center, KHU')
+            .replace(/경희대학교 선승관 AT Center/g, 'Seonseung-gwan AT Center, Kyung Hee University')
             .replace(/선승관 AT center/gi, 'Seonseung-gwan AT Center')
-            .replace(/경희대학교 AT Center/g, 'KHU AT Center')
-            .replace(/경희대학교 체육대학 스포츠의학과 교수/g, 'Professor, Dept. of Sports Medicine, KHU')
-            .replace(/경희대학교 생명윤리위원회 위원/g, 'Member, Institutional Review Board (IRB), KHU')
-            .replace(/경희대학교 스포츠의학과 학과장/g, 'Chair, Dept. of Sports Medicine, KHU')
-            .replace(/경희대학교 스포츠의학과 강사/g, 'Lecturer, Dept. of Sports Medicine, KHU')
-            .replace(/경희대학교 체육대학 강사/g, 'Lecturer, College of Physical Education, KHU')
-            .replace(/경희대학교 체육시설운영단 팀장/g, 'Team Lead, KHU Sports Facility Management Corps')
-            .replace(/스포츠재활팀 팀장/g, 'Sports Rehabilitation Team Lead')
-            .replace(/경희대학교/g, 'Kyung Hee Univ.')
-            .replace(/성균관대학교/g, 'Sungkyunkwan Univ.')
+            .replace(/경희대학교 AT Center/g, 'Kyung Hee University AT Center')
+            .replace(/경희대학교 체육대학 스포츠의학과 교수/g, 'Professor, Dept. of Sports Medicine, Kyung Hee University')
+            .replace(/경희대학교 생명윤리위원회 위원/g, 'Member, Institutional Review Board, Kyung Hee University')
+            .replace(/경희대학교 스포츠의학과 학과장/g, 'Chair, Dept. of Sports Medicine, Kyung Hee University')
+            .replace(/경희대학교 스포츠의학과 강사/g, 'Lecturer, Dept. of Sports Medicine, Kyung Hee University')
+            .replace(/경희대학교 체육대학 강사/g, 'Lecturer, College of Physical Education, Kyung Hee University')
+            .replace(/경희대학교 체육시설운영단 팀장/g, 'Team Leader, Kyung Hee University Sports Facility Management Corps')
+            .replace(/스포츠재활팀 팀장/g, 'Sports Rehabilitation Team Leader')
+            .replace(/경희대학교/g, 'Kyung Hee University')
+            .replace(/성균관대학교/g, 'Sungkyunkwan University')
             .replace(/스포츠의학과/g, 'Dept. of Sports Medicine')
             .replace(/체육학과/g, 'Dept. of Physical Education')
             .replace(/스포츠지도학과/g, 'Dept. of Sports Coaching')
@@ -874,8 +875,8 @@
             .replace(/체육시설운영단/g, 'Sports Facility Corps')
             .replace(/센터장/g, 'Director')
             .replace(/연구교수/g, 'Research Professor')
-            .replace(/연구팀장/g, 'Research Team Lead')
-            .replace(/재활팀장/g, 'Rehab Team Lead')
+            .replace(/연구팀장/g, 'Research Team Leader')
+            .replace(/재활팀장/g, 'Rehab Team Leader')
             .replace(/실장/g, 'General Manager')
             .replace(/교수/g, 'Professor')
             .replace(/대학원생/g, 'Graduate Researcher')
@@ -1062,7 +1063,7 @@
         // HTML lang 속성 및 문서 타이틀 업데이트
         document.documentElement.setAttribute('lang', lang);
         document.title = (lang === 'en')
-            ? 'Kyung Hee University - Athletic Training Center (KHU AT Center)'
+            ? 'Kyung Hee University - Athletic Training Center'
             : '경희대학교 체육대학 - Athletic Training Center (AT센터)';
 
         // 상단 헤더 & 모바일 드로어의 토글 버튼 active 상태 동기화
@@ -1183,7 +1184,7 @@
         document.querySelectorAll('#awards .award-stage-career').forEach(el => {
             if (el.dataset.koOrig === undefined) return;
             el.innerHTML = (lang === 'en')
-                ? el.dataset.koOrig.replace(/현\)\s*/g, 'Current: ').replace(/휴직/g, 'On Leave')
+                ? el.dataset.koOrig.replace(/현\)\s*/g, '').replace(/휴직/g, 'On Leave').replace(/미공개/g, 'Undisclosed')
                 : el.dataset.koOrig;
         });
 
@@ -1217,7 +1218,7 @@
         const resHeaderSpans = document.querySelectorAll('#research-modal .research-modal-header span');
         if (resHeaderSpans.length >= 2) {
             resHeaderSpans[0].innerHTML = (lang === 'en') ? 'EBM RESEARCH (64 Papers)' : resHeaderSpans[0].dataset.koOrig;
-            resHeaderSpans[1].innerHTML = (lang === 'en') ? 'KHU AT Center Academic Achievements' : resHeaderSpans[1].dataset.koOrig;
+            resHeaderSpans[1].innerHTML = (lang === 'en') ? 'Kyung Hee University AT Center Academic Achievements' : resHeaderSpans[1].dataset.koOrig;
         }
 
         // 8) 활동 사진 부서별 카드(.dept-gallery-card) 및 Empty State 문구 동기화
@@ -1444,19 +1445,17 @@
 
                     const MODAL_UNIFIED_EN = {
                         '정태유': {
-                            role: 'Advisory Board Member · Professor, CSUN',
+                            role: 'Advisory Board Member · Professor, California State University, Northridge',
                             customRows: [
                                 { label: 'Affiliation', value: 'Professor, Dept. of Kinesiology, California State University, Northridge' },
                                 { label: 'Position', value: 'Executive Director, The Center of Achievement through Adapted Physical Activity' },
-                                { label: 'Degree & Cert', value: 'PhD (University of Virginia) · ATC · CAPE' },
+                                { label: 'Degree & Cert', value: 'PhD (University of Virginia)' },
                                 { label: 'Focus Area', value: 'Sports Medicine · Adapted Physical Activity · Aquatic & Neuromuscular Rehab' }
                             ],
                             career: [
                                 'Professor (Tenured), Dept. of Kinesiology, California State University, Northridge',
                                 'Executive Director, The Center of Achievement through Adapted Physical Activity',
-                                'Advisory Board Member, Kyung Hee University Athletic Training Center',
-                                'Certified Athletic Trainer (ATC)',
-                                'Certified Adapted Physical Educator (CAPE)'
+                                'Advisory Board Member, Kyung Hee University Athletic Training Center'
                             ],
                             research: [
                                 'Sports Medicine and Adapted Physical Activity',
@@ -1465,16 +1464,16 @@
                             ]
                         },
                         '박욱': {
-                            role: 'Advisory Board Member · Professor, Dept. of Electronic Engineering, KHU',
+                            role: 'Advisory Board Member · Professor, Dept. of Electronic Engineering, Kyung Hee University',
                             customRows: [
                                 { label: 'Affiliation', value: 'Professor, Dept. of Electronic Engineering, Kyung Hee University' },
-                                { label: 'Position', value: 'Vice Director, KHU Industry-Academic Cooperation Foundation · Director, KHU Tech Holdings' },
-                                { label: 'Degree & Cert', value: 'PhD in Engineering · Registered Technology Trader (MOTIE)' },
+                                { label: 'Position', value: 'Vice Director, Kyung Hee University Industry-Academic Cooperation Foundation · Director, Kyung Hee University Technology Holdings' },
+                                { label: 'Degree & Cert', value: 'PhD (Seoul National University)' },
                                 { label: 'Focus Area', value: 'Biochips · Microfluidics · Advanced Sensors & Tech Commercialization' }
                             ],
                             career: [
                                 'Professor, Dept. of Electronic Engineering, Kyung Hee University',
-                                'Vice Director, KHU Industry-Academic Cooperation Foundation · Director, KHU Technology Holdings',
+                                'Vice Director, Kyung Hee University Industry-Academic Cooperation Foundation · Director, Kyung Hee University Technology Holdings',
                                 'Advisory Board Member, Kyung Hee University Athletic Training Center',
                                 'Former Chair, Graduate Dept. of Electronic Engineering, Kyung Hee University',
                                 'Young Researcher Academic Award, Korean Biochip Society (2017)',
@@ -1489,17 +1488,17 @@
                             role: 'Advisory Board Member · Director of Orthopedics, GODOIL Hospital',
                             customRows: [
                                 { label: 'Affiliation', value: 'Director of Orthopedics, GODOIL Hospital' },
-                                { label: 'Position', value: 'Team Physician, Korea National Short Track Speed Skating Team (KSU)' },
-                                { label: 'Degree & Cert', value: 'MD, PhD (CHA Univ.) · Board-Certified Orthopedic Surgeon · FIFA / IOC Diploma' },
+                                { label: 'Position', value: 'Team Physician, Korea National Short Track Speed Skating Team' },
+                                { label: 'Degree & Cert', value: 'PhD (Cha University)' },
                                 { label: 'Focus Area', value: 'Orthopedic Conditions & Elite National Athlete Sports Injury Care' }
                             ],
                             career: [
                                 'Director of Orthopedics, GODOIL Hospital',
-                                'Team Physician, Korea National Short Track Speed Skating Team (KSU)',
+                                'Team Physician, Korea National Short Track Speed Skating Team',
                                 'Advisory Board Member, Kyung Hee University Athletic Training Center',
                                 'FIFA & IOC Certified Sports Medicine Physician',
                                 'Sub-Internship at Asan Medical Center & Samsung Medical Center',
-                                'Orthopedic Surgery Residency Rotation at Seoul National University Hospital (SNUH)'
+                                'Orthopedic Surgery Residency Rotation at Seoul National University Hospital'
                             ],
                             research: []
                         },
@@ -1507,21 +1506,21 @@
                             role: 'Advisory Board Member · VP, CLUST YEIN ACC. / CEO, CLUST VENTURES',
                             customRows: [
                                 { label: 'Affiliation', value: 'Vice President / Partner, CLUST YEIN ACC. · CEO, CLUST VENTURES' },
-                                { label: 'Position', value: 'Director, KSIA · Professor, Eulji Univ. FMP · Mentor, KHU Campus Town' },
-                                { label: 'Degree & Cert', value: 'Certified Public Accountant (KICPA)' },
+                                { label: 'Position', value: 'Director, Korea Sports Industry Association · Professor, Eulji University FMP · Mentor, Kyung Hee University Campus Town' },
+                                { label: 'Degree & Cert', value: 'Certified Public Accountant' },
                                 { label: 'Focus Area', value: 'Startups & VC · Clinics & MSO · Sports & Fitness · Corporate Finance' }
                             ],
                             career: [
                                 'Vice President / Partner, CLUST YEIN Accounting Corp.',
                                 'CEO, CLUST VENTURES',
-                                'Director, KSIA · Professor, Eulji Univ. FMP · Mentor, KHU Campus Town',
+                                'Director, Korea Sports Industry Association · Professor, Eulji University FMP · Mentor, Kyung Hee University Campus Town',
                                 'Evaluator, Seoul Metropolitan Government PPP & KISED',
                                 'Former CPA, Audit Division, Deloitte Anjin LLC',
                                 'Key Advisory: Samsung Biologics IPO · Ulsan U-STAR · SsangYong / Hyundai M&A',
                                 'National Assembly Commendation · Former National Shooting Reserve Athlete'
                             ],
                             research: [
-                                'Lectures on Startup & Sports Industry Tax/Accounting (Ajou Univ., Sejong Univ., Eulji Univ. FMP, SPOEX)',
+                                'Lectures on Startup & Sports Industry Tax/Accounting (Ajou University, Sejong University, Eulji University FMP, SPOEX)',
                                 'Accelerator & Venture Fund Financial Strategy Lectures (MYSC, Genexis, KAIA, CNT Tech)'
                             ]
                         },
@@ -1647,9 +1646,9 @@
 
                     if (badgeEl) {
                         let bTxt = badgeEl.textContent
-                            .replace('경희대학교 AT Center 동문', 'KHU AT Center Alumni')
+                            .replace('경희대학교 AT Center 동문', 'Kyung Hee University AT Center Alumni')
                             .replace('공동 수상', 'Co-Winner')
-                            .replace('팀장', 'Team Lead')
+                            .replace('팀장', 'Team Leader')
                             .replace('연구/교육', 'Research / Education')
                             .replace('스포츠재활', 'Sports Rehabilitation');
                         Object.keys(GA_BADGE_KO_TO_EN).forEach(function (koKey) {
@@ -1662,7 +1661,7 @@
                             .replace(/미공개/g, 'Undisclosed')
                             .replace(/휴직/g, 'On Leave')
                             .replace(/공동 수상/g, 'Co-Winner')
-                            .replace(/현\)\s*/g, 'Current: ');
+                            .replace(/현\)\s*/g, '');
                         Object.keys(PERSON_NAME_KO_TO_EN).forEach(function (koName) {
                             if (jHtml.includes(koName)) {
                                 jHtml = jHtml.split(koName).join(PERSON_NAME_KO_TO_EN[koName]);
