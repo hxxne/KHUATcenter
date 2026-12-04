@@ -758,6 +758,7 @@
             '품새 선수의 고관절 충돌 관련 통증 유무에 따른 움직임 전략': 'Movement Strategies in Poomsae Athletes by Hip Impingement Pain',
             '무릎 및 발목 골관절염 및 신체활동 설문조사': 'Knee & Ankle OA & Physical Activity Survey',
             '운동 동호인들의 무릎, 발목 골관절염 실태조사': 'Knee & Ankle OA Survey in Active Adults',
+            '태권도 선수의 반복 단일다리 착지 후 대퇴 관절연골 단면적의 변화': 'Changes in Femoral Articular Cartilage Cross-Sectional Area After Repeated Single-Leg Landing in Taekwondo Athletes',
             '대학 핸드볼 선수 훈련부하 비율 및 부상 역학 (2026)': 'Injury & ACWR in Collegiate Handball (2026)'
         };
 
@@ -845,6 +846,7 @@
             .replace(/여성 성인 체형별 혈액지표·신체구성 및 신체기능 비교/g, 'Blood Biomarkers, Body Composition & Physical Function in Adult Women')
             .replace(/품새 선수의 고관절 충돌 관련 통증 유무에 따른 움직임 전략/g, 'Movement Strategies in Poomsae Athletes with and without Hip Impingement-Related Pain')
             .replace(/운동 동호인들의 무릎, 발목 골관절염 실태조사/g, 'Knee & Ankle Osteoarthritis Survey in Active Adults')
+            .replace(/태권도 선수의 반복 단일다리 착지 후 대퇴 관절연골 단면적의 변화/g, 'Changes in Femoral Articular Cartilage Cross-Sectional Area After Repeated Single-Leg Landing in Taekwondo Athletes')
             .replace(/무릎 및 발목 골관절염 및 신체활동 설문조사/g, 'Knee and Ankle Osteoarthritis and Physical Activity Survey')
             .replace(/2024 운동학 학술대회/g, '2024 Korean Academy of Kinesiology Conference')
             .replace(/조선대학교 체육학과 졸업/g, 'BS in Physical Education, Chosun University')
