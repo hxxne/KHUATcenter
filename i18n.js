@@ -165,7 +165,7 @@
         { selector: '#adv-bang-line2', en: 'Team Physician, Korea National Short Track Speed Skating Team' },
         { selector: '#adv-bang-line3', en: 'PhD (Cha University)' },
         { selector: '#adv-bang-line4', en: 'National Short Track Team Physician · Asan/Samsung Sub-Intern · SNUH Ortho Rotation' },
-        { selector: '#adv-name-son', en: 'Jin-won Son, KICPA' },
+        { selector: '#adv-name-son', en: 'Jin-Won Son, KICPA' },
         { selector: '#adv-son-line1', en: 'Vice President / Partner, CLUST YEIN ACC. · CEO, CLUST VENTURES' },
         { selector: '#adv-son-line2', en: 'Director, Korea Sports Industry Association · Professor, Eulji University FMP · Mentor, Kyung Hee University Campus Town' },
         { selector: '#adv-son-line3', en: 'Certified Public Accountant' },
@@ -547,7 +547,7 @@
         '방형식': 'Hyeongsig Bang',
         '서동균': 'Dongkyun Seo',
         '성락훈': 'Rakhoon Sung',
-        '손진원': 'Jin-won Son',
+        '손진원': 'Jin-Won Son',
         '송서옥': 'Seook Song',
         '송찬': 'Chan Song',
         '신재윤': 'Jaeyoon Shin',
@@ -688,7 +688,7 @@
             '<li id="adv-parksj-line4">PhD (Ohio State University)</li>',
         '박지홍, PhD, AT, CSCS':
             '<li>Professor, Dept. of Sports Medicine, Kyung Hee University</li>' +
-            '<li>Faculty Advisor, Athletic Training Laboratory &amp; Center</li>' +
+            '<li>Director, Athletic Training Laboratory &amp; Center</li>' +
             '<li>PhD in Exercise Sciences (Physical Medicine &amp; Rehabilitation), Brigham Young University</li>' +
             '<li>Office: College of Physical Education #422 (031-201-2721)</li>' +
             '<li>jihong.park@khu.ac.kr</li>',
@@ -698,17 +698,20 @@
             '<li>Laboratory: Seonseung-gwan AT Center</li>' +
             '<li>sungminoh@khu.ac.kr</li>',
         '김준영 실장':
-            '<li>Education: M.S. in Physical Education (Athletic Training),<br>Kyung Hee University</li>' +
+            '<li>Department: Kyung Hee University Athletics</li>' +
+            '<li>Education: MS (Athletic Training), Kyung Hee University</li>' +
             '<li>Courses: Rehab Exercise &amp; Sports Taping Lab</li>' +
             '<li>031-201-2787</li>' +
             '<li>junyoung0366@khu.ac.kr</li>',
         '최현곤 재활팀장':
-            '<li>Education: M.S in Sports medicine &amp; science (Athletic Training),<br>Kyung Hee University</li>' +
+            '<li>Department: Sports Rehabilitation</li>' +
+            '<li>Education: MS (Sports Medicine &amp; Science), Kyung Hee University</li>' +
             '<li>031-201-2787</li>' +
             '<li>gusrhs24@khu.ac.kr</li>',
         '이재욱 연구팀장':
-            '<li>Education: M.S. in Physical Education (Athletic Training),<br>Kyung Hee University</li>' +
-            '<li>Courses: S&amp;C, Athletic Injury Management,<br>Resistance Exercise Lab</li>' +
+            '<li>Department: Sports Medicine</li>' +
+            '<li>Education: MS (Athletic Training)</li>' +
+            '<li>Courses: Strength &amp; Conditioning Techniques, Athletic Injury Management, Resistance Exercise Lab</li>' +
             '<li>031-201-2786</li>' +
             '<li>jwlee0102@khu.ac.kr</li>'
     };
@@ -722,27 +725,27 @@
             '최종학력: Brigham Young University': 'Courses: Athletic Training, Therapeutic Modalities,<br>Strength & Conditioning Techniques',
             '담당과목: 운동손상, 재활모달리티, 저항운동과컨디셔닝': 'Office: College of Physical Education #422 (031-201-2721)',
             '연구실: 체422호 (031-201-2721)': 'Laboratory: Seonseung-gwan (031-201-2786)',
-            '학위명: 스포츠심리학-운동제어 박사(Motor Control 전공)': 'Degree: Ph.D. in Motor Control & Sport Psych',
+            '학위명: 스포츠심리학-운동제어 박사(Motor Control 전공)': 'Degree: PhD in Motor Control & Sport Psych',
             '최종학력: 성균관대학교': 'Alma Mater: Sungkyunkwan University',
             '담당과목: 운동손상평가': 'Courses: Evaluation of Athletic Injuries',
             '연구실: 경희대학교 선승관 AT Center': 'Office: Seonseung-gwan AT Center, Kyung Hee University',
-            '학위명: 체육학 석사 (Athletic Training 전공)': 'Degree: M.S. in PE (Athletic Training)',
-            '학위명: 체육학 석사 (Sports Medicine and Science 전공)': 'Degree: M.S. in PE (Sports Medicine & Sci.)',
+            '학위명: 체육학 석사 (Athletic Training 전공)': 'Degree: MS (Athletic Training)',
+            '학위명: 체육학 석사 (Sports Medicine and Science 전공)': 'Degree: MS (Sports Medicine & Science)',
             '최종학력: 경희대학교': 'Alma Mater: Kyung Hee University',
-            '담당부서: 체육부': 'Division: Varsity Athletics Department',
-            '담당부서: 체육시설운영단': 'Division: Sports Facility Management Corps',
+            '담당부서: 체육부': 'Department: Kyung Hee University Athletics',
+            '담당부서: 체육시설운영단': 'Department: Sports Rehabilitation',
             '담당과목: 재활운동실습, 스포츠테이핑실습': 'Courses: Rehab Exercise & Sports Taping Lab',
-            '담당과목: 저항운동과컨디셔닝, 운동손상관리, 저항운동실습': 'Courses: S&C, Athletic Injury Management',
-            '경희대학교 무용학부 졸업': 'B.A. in Dance, Kyung Hee University',
-            '경희대학교 무용학과 졸업': 'B.A. in Dance, Kyung Hee University',
-            '경희대학교 무용학부 한국무용 졸업': 'B.A. in Korean Dance, Kyung Hee University',
-            '경희대학교 체육학과 졸업': 'B.S. in Physical Education, Kyung Hee University',
-            '일반대학원 석사 졸업': 'M.S. in Physical Education, Kyung Hee University',
-            '경희대학교 일반대학원 석사 졸업': 'M.S. in Physical Education, Kyung Hee University',
-            '경희대학교 스포츠의학과 졸업': 'B.S. in Sports Medicine, Kyung Hee University',
-            '경희대학교 태권도학과 졸업': 'B.S. in Taekwondo, Kyung Hee University',
-            '조선대학교 체육학과 졸업': 'B.S. in Physical Education, Chosun University',
-            '성결대학교 체육교육과 졸업': 'B.S. in Physical Education, Sungkyul University',
+            '담당과목: 저항운동과컨디셔닝, 운동손상관리, 저항운동실습': 'Courses: Strength & Conditioning Techniques, Athletic Injury Management, Resistance Exercise Lab',
+            '경희대학교 무용학부 졸업': 'BA in Dance, Kyung Hee University',
+            '경희대학교 무용학과 졸업': 'BA in Dance, Kyung Hee University',
+            '경희대학교 무용학부 한국무용 졸업': 'BA in Korean Dance, Kyung Hee University',
+            '경희대학교 체육학과 졸업': 'BS in Physical Education, Kyung Hee University',
+            '일반대학원 석사 졸업': 'MS in Physical Education, Kyung Hee University',
+            '경희대학교 일반대학원 석사 졸업': 'MS in Physical Education, Kyung Hee University',
+            '경희대학교 스포츠의학과 졸업': 'BS in Sports Medicine, Kyung Hee University',
+            '경희대학교 태권도학과 졸업': 'BS in Taekwondo, Kyung Hee University',
+            '조선대학교 체육학과 졸업': 'BS in Physical Education, Chosun University',
+            '성결대학교 체육교육과 졸업': 'BS in Physical Education, Sungkyul University',
             '경희대학교 체육대학': 'College of Physical Education, Kyung Hee University',
             'AT 동아리 회장': 'President, Athletic Training Club',
             'AT 동아리 부회장': 'Vice President, Athletic Training Club',
@@ -795,13 +798,13 @@
         }
 
         if (t === '일반대학원 체육학과 석사 졸업') {
-            return 'M.S. in Physical Education, Kyung Hee University';
+            return 'MS in Physical Education, Kyung Hee University';
         }
         if (t === '스포츠의학과 학사과정') {
-            return 'B.S. Program in Sports Medicine, Kyung Hee University';
+            return 'BS Program in Sports Medicine, Kyung Hee University';
         }
         if (t === '스포츠지도학과 학사과정') {
-            return 'B.S. Program in Sports Coaching, Kyung Hee University';
+            return 'BS Program in Sports Coaching, Kyung Hee University';
         }
 
         // 전담 AT / 보조 AT 패턴
@@ -826,16 +829,16 @@
         return s
             .replace(/현\)\s*/g, '')
             .replace(/전\)\s*/g, 'Former: ')
-            .replace(/경희대학교 일반대학원 석사과정 \((\d+)기\)/g, 'M.S. Program, Kyung Hee University Graduate School (Cohort $1)')
-            .replace(/일반대학원 체육학과 석사 졸업/g, 'M.S. in Physical Education, Kyung Hee University Graduate School')
-            .replace(/덕성여자대학교 레저스포츠학과 졸업/g, 'B.S. in Leisure Sports, Duksung Women\'s University')
-            .replace(/경희대학교 스포츠의학과 졸업/g, 'B.S. in Sports Medicine, Kyung Hee University')
-            .replace(/경희대학교 태권도학과 졸업/g, 'B.S. in Taekwondo, Kyung Hee University')
-            .replace(/경희대학교 무용학부 한국무용 졸업/g, 'B.A. in Korean Dance, Kyung Hee University')
-            .replace(/경희대학교 무용학부 졸업/g, 'B.A. in Dance, Kyung Hee University')
-            .replace(/경희대학교 무용학과 졸업/g, 'B.A. in Dance, Kyung Hee University')
-            .replace(/경희대학교 체육학과 졸업/g, 'B.S. in Physical Education, Kyung Hee University')
-            .replace(/일반대학원 석사 졸업/g, 'M.S. in Physical Education, Kyung Hee University Graduate School')
+            .replace(/경희대학교 일반대학원 석사과정 \((\d+)기\)/g, 'MS Program, Kyung Hee University Graduate School (Cohort $1)')
+            .replace(/일반대학원 체육학과 석사 졸업/g, 'MS in Physical Education, Kyung Hee University Graduate School')
+            .replace(/덕성여자대학교 레저스포츠학과 졸업/g, 'BS in Leisure Sports, Duksung Women\'s University')
+            .replace(/경희대학교 스포츠의학과 졸업/g, 'BS in Sports Medicine, Kyung Hee University')
+            .replace(/경희대학교 태권도학과 졸업/g, 'BS in Taekwondo, Kyung Hee University')
+            .replace(/경희대학교 무용학부 한국무용 졸업/g, 'BA in Korean Dance, Kyung Hee University')
+            .replace(/경희대학교 무용학부 졸업/g, 'BA in Dance, Kyung Hee University')
+            .replace(/경희대학교 무용학과 졸업/g, 'BA in Dance, Kyung Hee University')
+            .replace(/경희대학교 체육학과 졸업/g, 'BS in Physical Education, Kyung Hee University')
+            .replace(/일반대학원 석사 졸업/g, 'MS in Physical Education, Kyung Hee University Graduate School')
             .replace(/무용학부 한국무용/g, 'School of Dance (Korean Dance)')
             .replace(/무용학부/g, 'School of Dance')
             .replace(/저체중, 마른비만, 정상체중 여성 성인의 혈액지표, 신체구성, 신체기능 및 자가보고 설문 비교/g, 'Comparison of Blood Biomarkers, Body Composition, Physical Function, and Self-Reported Questionnaires in Underweight, Normal-Weight Obese, and Normal-Weight Adult Women')
@@ -844,13 +847,13 @@
             .replace(/운동 동호인들의 무릎, 발목 골관절염 실태조사/g, 'Knee & Ankle Osteoarthritis Survey in Active Adults')
             .replace(/무릎 및 발목 골관절염 및 신체활동 설문조사/g, 'Knee and Ankle Osteoarthritis and Physical Activity Survey')
             .replace(/2024 운동학 학술대회/g, '2024 Korean Academy of Kinesiology Conference')
-            .replace(/조선대학교 체육학과 졸업/g, 'B.S. in Physical Education, Chosun University')
-            .replace(/성결대학교 체육교육과 졸업/g, 'B.S. in Physical Education, Sungkyul University')
+            .replace(/조선대학교 체육학과 졸업/g, 'BS in Physical Education, Chosun University')
+            .replace(/성결대학교 체육교육과 졸업/g, 'BS in Physical Education, Sungkyul University')
             .replace(/체육과학 박사\(Physical Medicine & Rehabilitation 전공\)/g, 'PhD in Exercise Sciences (Physical Medicine & Rehabilitation)')
             .replace(/^Brigham Young University$/g, 'Brigham Young University, Utah, USA')
-            .replace(/스포츠심리학-운동제어 박사\(Motor Control 전공\)/g, 'Ph.D. in Sport Psychology & Motor Control')
-            .replace(/체육학 석사 \(Athletic Training 전공\)/g, 'M.S. in Physical Education (Athletic Training)')
-            .replace(/체육학 석사 \(Sports Medicine and Science 전공\)/g, 'M.S. in Physical Education (Sports Medicine & Science)')
+            .replace(/스포츠심리학-운동제어 박사\(Motor Control 전공\)/g, 'PhD in Sport Psychology & Motor Control')
+            .replace(/체육학 석사 \(Athletic Training 전공\)/g, 'MS (Athletic Training)')
+            .replace(/체육학 석사 \(Sports Medicine and Science 전공\)/g, 'MS (Sports Medicine & Science)')
             .replace(/경희대학교 선승관 AT Center/g, 'Seonseung-gwan AT Center, Kyung Hee University')
             .replace(/선승관 AT center/gi, 'Seonseung-gwan AT Center')
             .replace(/경희대학교 AT Center/g, 'Kyung Hee University AT Center')
@@ -899,13 +902,13 @@
             .replace(/보조 AT/g, 'Assistant AT')
             .replace(/센터 AT/g, 'Center AT')
             .replace(/(\d+)학번/g, 'Class of \'$1')
-            .replace(/석사 (\d+)기/g, 'M.S. Cohort $1')
+            .replace(/석사 (\d+)기/g, 'MS Cohort $1')
             .replace(/\((\d+)기\)/g, '(Cohort $1)')
             .replace(/\(석사학위논문\)/g, '(Master\'s Thesis)')
             .replace(/운동손상, 재활모달리티, 저항운동과컨디셔닝/g, 'Athletic Training, Therapeutic Modalities, Strength & Conditioning Techniques')
             .replace(/운동손상평가/g, 'Evaluation of Athletic Injuries')
             .replace(/재활운동실습, 스포츠테이핑실습/g, 'Rehabilitation Exercise Lab, Sports Taping Lab')
-            .replace(/저항운동과컨디셔닝, 운동손상관리, 저항운동실습/g, 'S&C, Athletic Injury Management, Resistance Exercise Lab')
+            .replace(/저항운동과컨디셔닝, 운동손상관리, 저항운동실습/g, 'Strength & Conditioning Techniques, Athletic Injury Management, Resistance Exercise Lab')
             .replace(/체422호 \(031-201-2721\)/g, 'College of Physical Education #422 (031-201-2721) / Laboratory: Seonseung-gwan (031-201-2786)')
             .replace(/체422호/g, 'College of Physical Education #422')
             .replace(/KATA 공인 AT \(선수트레이너\)/g, 'KATA Certified Athletic Trainer (AT)')
@@ -931,8 +934,8 @@
             .replace(/라켓 스포츠 상해 예방 및 선수 재활 트레이닝/g, 'Racket Sports Injury Prevention & Rehab Training')
             .replace(/선수 컨디셔닝 및 기능성 스트렝스 트레이닝/g, 'Athlete Conditioning & Functional Strength Training')
             .replace(/학사과정/g, 'Undergraduate')
-            .replace(/학사 졸업/g, 'B.S. Graduate')
-            .replace(/석사 졸업/g, 'M.S. Graduate')
+            .replace(/학사 졸업/g, 'BS Graduate')
+            .replace(/석사 졸업/g, 'MS Graduate')
             .replace(/학부 연구생 \/ 보조 AT/g, 'Undergraduate Student / Assistant AT')
             .replace(/선수 케어 및 필드 의무지원/g, 'Athlete Care & Field Medical Support')
             .replace(/재학생/g, 'Undergraduate Student')
@@ -1098,7 +1101,7 @@
                         .replace('정태유, PhD, ATC, CAPE', 'Taeyou Jung, PhD, ATC, CAPE')
                         .replace('박욱, PhD', 'Wook Park, PhD')
                         .replace('방형식, MD, PhD', 'Hyeongsig Bang, MD, PhD')
-                        .replace('손진원, KICPA', 'Jin-won Son, KICPA')
+                        .replace('손진원, KICPA', 'Jin-Won Son, KICPA')
                         .replace('박성주, PhD', 'Sungjoo Park, PhD')
                         .replace('박지홍, PhD, AT, CSCS', 'Jihong Park, PhD, AT, CSCS')
                         .replace('오성민, PhD', 'Sungmin Oh, PhD')
@@ -1530,28 +1533,30 @@
                             lab: 'Seonseung-gwan (031-201-2786)'
                         },
                         '오성민': {
-                            edu: 'Ph.D. in Motor Control & Sport Psych, Sungkyunkwan University',
+                            edu: 'PhD in Motor Control & Sport Psych, Sungkyunkwan University',
                             courses: 'Evaluation of Athletic Injuries',
                             office: null,
                             lab: 'Seonseung-gwan AT Center (031-201-2786)'
                         },
                         '김준영': {
-                            edu: 'M.S. in Physical Education (Athletic Training), Kyung Hee University',
-                            courses: 'Rehab Exercise & Sports Taping Lab',
-                            office: null,
-                            lab: null
+                            customRows: [
+                                { label: 'Department', value: 'Kyung Hee University Athletics' },
+                                { label: 'Education', value: 'MS (Athletic Training), Kyung Hee University' },
+                                { label: 'Courses', value: 'Rehab Exercise & Sports Taping Lab' }
+                            ]
                         },
                         '최현곤': {
-                            edu: 'M.S in Sports medicine & science (Athletic Training), Kyung Hee University',
-                            courses: null,
-                            office: null,
-                            lab: null
+                            customRows: [
+                                { label: 'Department', value: 'Sports Rehabilitation' },
+                                { label: 'Education', value: 'MS (Sports Medicine & Science), Kyung Hee University' }
+                            ]
                         },
                         '이재욱': {
-                            edu: 'M.S. in Physical Education (Athletic Training), Kyung Hee University',
-                            courses: 'S&C, Athletic Injury Management, Resistance Exercise Lab',
-                            office: null,
-                            lab: null
+                            customRows: [
+                                { label: 'Department', value: 'Sports Medicine' },
+                                { label: 'Education', value: 'MS (Athletic Training)' },
+                                { label: 'Courses', value: 'Strength & Conditioning Techniques, Athletic Injury Management, Resistance Exercise Lab' }
+                            ]
                         }
                     };
 

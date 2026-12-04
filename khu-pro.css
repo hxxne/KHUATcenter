@@ -5876,20 +5876,32 @@ body.intro-modal-disabled #about .assistant-person-item.has-photo:hover {
     cursor: default !important;
     pointer-events: none;
     align-items: flex-start !important;
-    padding: 12px 14px !important;
+    padding: 16px 14px !important;
+    gap: 14px;
+}
+#stream-past-leaders .ed-term {
+    font-size: 0.92rem;
+    font-weight: 600;
+    padding-top: 4px;
+}
+#stream-past-leaders .ed-name {
+    font-size: 1.32rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.3;
 }
 .ed-leader-identity {
     display: flex;
     flex-direction: column;
     align-items: flex-end;
     text-align: right;
-    gap: 3px;
+    gap: 4px;
 }
 .ed-affil {
-    font-size: 0.8rem;
+    font-size: 0.94rem;
     font-weight: 500;
     color: #52525B;
-    line-height: 1.35;
+    line-height: 1.42;
 }
 
 @media (max-width: 960px) {
@@ -6646,7 +6658,8 @@ html[lang="en"] #research-modal .rtab-btn.active {
     border-bottom: 2.5px solid #A50034 !important;
 }
 html[lang="en"] #research-modal .bklit-tab-indicator,
-html[lang="en"] #research-modal .bklit-research-line {
+html[lang="en"] #research-modal .bklit-research-line,
+html[lang="en"] #research-modal .bklit-rtab-spring-line {
     display: none !important;
 }
 @media (max-width: 640px) {
@@ -6768,25 +6781,26 @@ html[lang="en"] #research-modal .bklit-research-line {
         padding: 14px 12px !important;
     }
     #stream-past-leaders .ed-stream-row .ed-term {
-        font-size: 0.76rem !important;
+        font-size: 0.84rem !important;
         color: #71717A !important;
         order: 1;
+        padding-top: 0;
     }
     #stream-past-leaders .ed-stream-row .ed-leader-identity {
         align-items: flex-start !important;
         text-align: left !important;
         width: 100%;
         order: 2;
-        gap: 2px;
+        gap: 3px;
     }
     #stream-past-leaders .ed-stream-row .ed-name {
-        font-size: 1rem !important;
+        font-size: 1.2rem !important;
         text-align: left !important;
     }
     #stream-past-leaders .ed-stream-row .ed-affil {
-        font-size: 0.84rem !important;
+        font-size: 0.92rem !important;
         text-align: left !important;
-        line-height: 1.4;
+        line-height: 1.42;
         word-break: keep-all;
     }
 
@@ -6833,7 +6847,8 @@ html[lang="en"] #research-modal .bklit-research-line {
         background: rgba(165, 0, 52, 0.05) !important;
     }
     #research-modal .bklit-tab-indicator,
-    #research-modal .bklit-research-line {
+    #research-modal .bklit-research-line,
+    #research-modal .bklit-rtab-spring-line {
         display: none !important;
     }
     #research-modal .rtab-content-area {

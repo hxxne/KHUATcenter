@@ -36,7 +36,7 @@
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="khu-modals.css?v=20261111_pro2">
-    <link rel="stylesheet" href="khu-pro.css?v=20261203_mobile_polish">
+    <link rel="stylesheet" href="khu-pro.css?v=20261204_prof_feedback">
     <link rel="stylesheet" href="ui-motion-bklit.css?v=20261203_mobile_polish">
 </head>
 <body>
@@ -5763,6 +5763,8 @@
                 activePane.style.display = 'block';
                 activePane.classList.add('active');
             }
+            const scrollArea = document.querySelector('#research-modal .rtab-content-area');
+            if (scrollArea) scrollArea.scrollTop = 0;
         };
 
         
@@ -6362,8 +6364,10 @@
                                 <h3 style="margin: 0; font-size: 1.02rem; font-weight: 700; color: #0f172a; line-height: 1.45;">Impact of severity and duration of anterior knee pain on quadriceps function and self-reported function.</h3>
                             </div>
                             <div class="paper-authors" style="font-size: 0.88rem; color: #64748b; margin-bottom: 5px;"><i class="fa-solid fa-user-pen" style="font-size: 0.75rem; margin-right: 4px; opacity: 0.7;"></i>Sungwan Kim, Jihong Park.</div>
-                        <li class="paper-item" style="background: #ffffff; border-radius: 12px; padding: 18px 22px; border: 1px solid #e2e8f0; border-left: 4.5px solid #A50034; box-shadow: 0 2px 8px rgba(0,0,0,0.03); transition: transform 0.2s ease;">
+                            <span class="paper-journal" style="font-size: 0.8rem; font-weight: 700; color: #A50034; background: rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.08); padding: 3px 10px; border-radius: 6px; display: inline-block;"><i class="fa-solid fa-book-bookmark" style="font-size: 0.75rem; margin-right: 4px;"></i>Journal of Athletic Training. 57:771. 2022.</span>
                         </li>
+                        <li class="paper-item" style="background: #ffffff; border-radius: 12px; padding: 18px 22px; border: 1px solid #e2e8f0; border-left: 4.5px solid #A50034; box-shadow: 0 2px 8px rgba(0,0,0,0.03); transition: transform 0.2s ease;">
+                            <div style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px;">
                                 <span style="background: #A50034; color: white; font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; margin-top: 2px;">#13</span>
                                 <h3 style="margin: 0; font-size: 1.02rem; font-weight: 700; color: #0f172a; line-height: 1.45;">Patients with chronic unilateral anterior knee pain experience bilateral deficits in quadriceps function and lower quarter flexibility: A cross-sectional study.</h3>
                             </div>
@@ -6380,25 +6384,26 @@
                         </li>
                         <li class="paper-item" style="background: #ffffff; border-radius: 12px; padding: 18px 22px; border: 1px solid #e2e8f0; border-left: 4.5px solid #A50034; box-shadow: 0 2px 8px rgba(0,0,0,0.03); transition: transform 0.2s ease;">
                             <div style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px;">
+                                <span style="background: #A50034; color: white; font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; margin-top: 2px;">#15</span>
+                                <h3 style="margin: 0; font-size: 1.02rem; font-weight: 700; color: #0f172a; line-height: 1.45;">Anterior knee pain independently alters landing and jumping biomechanics.</h3>
+                            </div>
+                            <div class="paper-authors" style="font-size: 0.88rem; color: #64748b; margin-bottom: 5px;"><i class="fa-solid fa-user-pen" style="font-size: 0.75rem; margin-right: 4px; opacity: 0.7;"></i>Matthew K. Seeley, W. Matt Denning, Jihong Park, Kaitland Croft, W. Zachary Horton, J. Ty Hopkins.</div>
+                            <span class="paper-journal" style="font-size: 0.8rem; font-weight: 700; color: #A50034; background: rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.08); padding: 3px 10px; border-radius: 6px; display: inline-block;"><i class="fa-solid fa-book-bookmark" style="font-size: 0.75rem; margin-right: 4px;"></i>Clinical Biomechanics. 105458. 2021.</span>
+                        </li>
+                        <li class="paper-item" style="background: #ffffff; border-radius: 12px; padding: 18px 22px; border: 1px solid #e2e8f0; border-left: 4.5px solid #A50034; box-shadow: 0 2px 8px rgba(0,0,0,0.03); transition: transform 0.2s ease;">
+                            <div style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px;">
+                                <span style="background: #A50034; color: white; font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; margin-top: 2px;">#16</span>
+                                <h3 style="margin: 0; font-size: 1.02rem; font-weight: 700; color: #0f172a; line-height: 1.45;">Chronic unilateral knee pain experience bilateral deficits in quadriceps function and lower quarter flexibility.</h3>
+                            </div>
+                            <div class="paper-authors" style="font-size: 0.88rem; color: #64748b; margin-bottom: 5px;"><i class="fa-solid fa-user-pen" style="font-size: 0.75rem; margin-right: 4px; opacity: 0.7;"></i>Sungwan Kim, Jihong Park.</div>
+                            <span class="paper-journal" style="font-size: 0.8rem; font-weight: 700; color: #A50034; background: rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.08); padding: 3px 10px; border-radius: 6px; display: inline-block;"><i class="fa-solid fa-book-bookmark" style="font-size: 0.75rem; margin-right: 4px;"></i>Physiotherapy Theory Practice. 28:2531. 2021.</span>
+                        </li>
+                        <li class="paper-item" style="background: #ffffff; border-radius: 12px; padding: 18px 22px; border: 1px solid #e2e8f0; border-left: 4.5px solid #A50034; box-shadow: 0 2px 8px rgba(0,0,0,0.03); transition: transform 0.2s ease;">
+                            <div style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px;">
+                                <span style="background: #A50034; color: white; font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; margin-top: 2px;">#17</span>
                                 <h3 style="margin: 0; font-size: 1.02rem; font-weight: 700; color: #0f172a; line-height: 1.45;">Training and detraining effects of a rehabilitation programme with or without electro-cryotherapy in patients with anterior knee pain.</h3>
                             </div>
                             <div class="paper-authors" style="font-size: 0.88rem; color: #64748b; margin-bottom: 5px;"><i class="fa-solid fa-user-pen" style="font-size: 0.75rem; margin-right: 4px; opacity: 0.7;"></i>Yuyeon Roh, Jihong Park.</div>
-                            <span class="paper-journal" style="font-size: 0.8rem; font-weight: 700; color: #A50034; background: rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.08); padding: 3px 10px; border-radius: 6px; display: inline-block;"><i class="fa-solid fa-book-bookmark" style="font-size: 0.75rem; margin-right: 4px;"></i>Applied Sciences. 11:4812. 2021.</span>
-                        </li>
-                        <li class="paper-item" style="background: #ffffff; border-radius: 12px; padding: 18px 22px; border: 1px solid #e2e8f0; border-left: 4.5px solid #A50034; box-shadow: 0 2px 8px rgba(0,0,0,0.03); transition: transform 0.2s ease;">
-                            <div style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px;">
-                                <span style="background: #A50034; color: white; font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; margin-top: 2px;">#18</span>
-                                <span style="background: #A50034; color: white; font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; margin-top: 2px;">#18</span>
-                                <h3 style="margin: 0; font-size: 1.02rem; font-weight: 700; color: #0f172a; line-height: 1.45;">Bilateral patellar cartilage debridement and exercise rehabilitation for chondromalacia and plica syndrome: A case report.</h3>
-                            </div>
-                            <div class="paper-authors" style="font-size: 0.88rem; color: #64748b; margin-bottom: 5px;"><i class="fa-solid fa-user-pen" style="font-size: 0.75rem; margin-right: 4px; opacity: 0.7;"></i>Jihong Park, Jingoo Kim, Bongseong Ko.</div>
-                            <span class="paper-journal" style="font-size: 0.8rem; font-weight: 700; color: #A50034; background: rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.08); padding: 3px 10px; border-radius: 6px; display: inline-block;"><i class="fa-solid fa-book-bookmark" style="font-size: 0.75rem; margin-right: 4px;"></i>Applied Sciences. 11:4078. 2021.</span>
-                        </li>
-                        <li class="paper-item" style="background: #ffffff; border-radius: 12px; padding: 18px 22px; border: 1px solid #e2e8f0; border-left: 4.5px solid #A50034; box-shadow: 0 2px 8px rgba(0,0,0,0.03); transition: transform 0.2s ease;">
-                            <div style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px;">
-                                <span style="background: #A50034; color: white; font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; margin-top: 2px;">#19</span>
-                                <h3 style="margin: 0; font-size: 1.02rem; font-weight: 700; color: #0f172a; line-height: 1.45;">Emotional changes and functional progressions during postoperative rehabilitation in collegiate student-athletes: A preliminary study.</h3>
-                            </div>
                             <span class="paper-journal" style="font-size: 0.8rem; font-weight: 700; color: #A50034; background: rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.08); padding: 3px 10px; border-radius: 6px; display: inline-block;"><i class="fa-solid fa-book-bookmark" style="font-size: 0.75rem; margin-right: 4px;"></i>Applied Sciences. 11:4812. 2021.</span>
                         </li>
                         <li class="paper-item" style="background: #ffffff; border-radius: 12px; padding: 18px 22px; border: 1px solid #e2e8f0; border-left: 4.5px solid #A50034; box-shadow: 0 2px 8px rgba(0,0,0,0.03); transition: transform 0.2s ease;">
@@ -6415,11 +6420,6 @@
                                 <h3 style="margin: 0; font-size: 1.02rem; font-weight: 700; color: #0f172a; line-height: 1.45;">Emotional changes and functional progressions during postoperative rehabilitation in collegiate student-athletes: A preliminary study.</h3>
                             </div>
                             <div class="paper-authors" style="font-size: 0.88rem; color: #64748b; margin-bottom: 5px;"><i class="fa-solid fa-user-pen" style="font-size: 0.75rem; margin-right: 4px; opacity: 0.7;"></i>Seo Young Lee, Jihong Park.</div>
-                            <span class="paper-journal" style="font-size: 0.8rem; font-weight: 700; color: #A50034; background: rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.08); padding: 3px 10px; border-radius: 6px; display: inline-block;"><i class="fa-solid fa-book-bookmark" style="font-size: 0.75rem; margin-right: 4px;"></i>Healthcare. 92:184. 2021.</span>
-                        </li>
-                        <li class="paper-item" style="background: #ffffff; border-radius: 12px; padding: 18px 22px; border: 1px solid #e2e8f0; border-left: 4.5px solid #A50034; box-shadow: 0 2px 8px rgba(0,0,0,0.03); transition: transform 0.2s ease;">
-                            <div style="display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px;">
-                                <span style="background: #A50034; color: white; font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; margin-top: 2px;">#20</span>
                             <span class="paper-journal" style="font-size: 0.8rem; font-weight: 700; color: #A50034; background: rgba(0,0,0,0.04); border: 1px solid rgba(0,0,0,0.08); padding: 3px 10px; border-radius: 6px; display: inline-block;"><i class="fa-solid fa-book-bookmark" style="font-size: 0.75rem; margin-right: 4px;"></i>Healthcare. 92:184. 2021.</span>
                         </li>
                         <li class="paper-item" style="background: #ffffff; border-radius: 12px; padding: 18px 22px; border: 1px solid #e2e8f0; border-left: 4.5px solid #A50034; box-shadow: 0 2px 8px rgba(0,0,0,0.03); transition: transform 0.2s ease;">
@@ -7670,7 +7670,7 @@ window.showEditorialYear = function(year, btn) {
 </script>
 
 <!-- 다국어 전환 엔진 (국문 | English) -->
-<script src="i18n.js?v=20261203_papers_p2p4"></script>
+<script src="i18n.js?v=20261204_prof_feedback"></script>
 <!-- 오픈소스 모션 & 데이터 시각화 엔진 (anime.js v4.5 · Motion v14.9 · Bklit UI) -->
 <script src="assets/vendor/anime.umd.min.js"></script>
 <script src="assets/vendor/motion.min.js"></script>
