@@ -512,6 +512,7 @@
         '김성준': 'Seongjun Kim',
         '김승연': 'Seungyeon Kim',
         '김예종': 'Yejong Kim',
+        '김장수': 'Jangsu Kim',
         '김재원': 'Jaewon Kim',
         '김주완': 'Juwan Kim',
         '김준영': 'Junyoung Kim',
@@ -538,6 +539,7 @@
         '박성주': 'Sungjoo Park',
         '박욱': 'Wook Park',
         '박유빈': 'Yubin Park',
+        '박은수': 'Eunsu Park',
         '박은지': 'Eunji Park',
         '박인서': 'Inseo Park',
         '박지현': 'Jihyeon Park',
@@ -548,12 +550,14 @@
         '서동균': 'Dongkyun Seo',
         '성락훈': 'Rakhoon Sung',
         '손진원': 'Jin-Won Son',
+        '송상현': 'Sanghyun Song',
         '송서옥': 'Seook Song',
         '송찬': 'Chan Song',
         '신재윤': 'Jaeyoon Shin',
         '안은지': 'Eunji Ahn',
         '안효은': 'Hyoeun Ahn',
         '양창욱': 'Changwook Yang',
+        '염채린': 'Chaerin Yeom',
         '오민섭': 'Minsub Oh',
         '오성민': 'Sungmin Oh',
         '오승진': 'Seungjin Oh',
@@ -564,10 +568,12 @@
         '유승원': 'Seungwon Yu',
         '유영민': 'Youngmin Yoo',
         '유영수': 'Youngsoo Yu',
+        '유종수': 'Jongsu Yu',
         '유주승': 'Juseung Yu',
         '유지민': 'Jimin Yu',
         '윤서연': 'Seoyeon Yun',
         '윤정섭': 'Jungseob Yoon',
+        '윤형준': 'Hyungjun Yoon',
         '이강훈': 'Kanghun Lee',
         '이남송': 'Namsong Lee',
         '이다현': 'Dahyeon Lee',
@@ -584,6 +590,7 @@
         '이은채': 'Eunchae Lee',
         '이재욱': 'Jaewook Lee',
         '이정재': 'Jeongjae Lee',
+        '이종창': 'Jongchang Lee',
         '이주희': 'Joohee Lee',
         '이준혁': 'Junhyeok Lee',
         '이진우': 'Jinwoo Lee',
@@ -1015,8 +1022,8 @@
             }
         });
 
-        // 6) 역대 수상자 카드/명단표 성명, 설명, 힌트, 배지, 현재 소속, 역대 리더 성명, 대학원 졸업자 성명 및 종목 태그 백업
-        document.querySelectorAll('#awards .honor-name-text, #awards .award-stage-career, #awards .award-stream-name, #awards .dual-name-row, #awards .ed-name, #awards .ed-ga-item .gn, #awards .award-stream-desc, #awards .award-click-hint, #awards .award-pill, #awards .ed-ga-item .gb').forEach(el => {
+        // 6) 역대 수상자 카드/명단표 성명, 설명, 힌트, 배지, 현재 소속, 역대 리더 성명, 대학원 졸업자 성명, 기부자 성명 및 종목 태그 백업
+        document.querySelectorAll('#awards .honor-name-text, #awards .award-stage-career, #awards .award-stream-name, #awards .dual-name-row, #awards .ed-name, #awards .ed-ga-item .gn, #awards .award-stream-desc, #awards .award-click-hint, #awards .award-pill, #awards .ed-ga-item .gb, #donate .donor-name-text').forEach(el => {
             if (el.dataset.koOrig === undefined) {
                 el.dataset.koOrig = el.innerHTML;
             }
@@ -1176,8 +1183,8 @@
             }
         });
 
-        // 6) 역대 수상자 성명, 역대 리더 성명, 대학원 졸업자 성명 및 설명·배지 전환
-        document.querySelectorAll('#awards .honor-name-text, #awards .award-stream-name, #awards .dual-name-row, #awards .ed-name, #awards .ed-ga-item .gn').forEach(el => {
+        // 6) 역대 수상자 성명, 역대 리더 성명, 대학원 졸업자 성명, 기부자 성명 및 설명·배지 전환
+        document.querySelectorAll('#awards .honor-name-text, #awards .award-stream-name, #awards .dual-name-row, #awards .ed-name, #awards .ed-ga-item .gn, #donate .donor-name-text').forEach(el => {
             if (el.dataset.koOrig === undefined) return;
             const koName = el.dataset.koOrig.trim();
             el.innerHTML = (lang === 'en')
@@ -1299,8 +1306,8 @@
             opt.textContent = (lang === 'en') ? (inquiryTypeOptionMap[val] || opt.dataset.koOrig) : opt.dataset.koOrig;
         });
 
-        // 10) 통합 멤버 디렉토리 & 역대 기록 아카이브 탭 라벨 / 활동사진 더보기 동기화
-        document.querySelectorAll('.member-dir-tab-btn [data-ko][data-en], .awards-archive-tab-btn [data-ko][data-en], #dashboard [data-ko][data-en], #skip-to-content[data-ko][data-en], #btn-open-privacy-modal[data-ko][data-en], #footer-privacy-notice-btn[data-ko][data-en], #privacy-notice-modal [data-ko][data-en]').forEach(el => {
+        // 10) 통합 멤버 디렉토리 & 역대 기록 아카이브 탭 라벨 / 후원 기부자 명단 / 활동사진 더보기 동기화
+        document.querySelectorAll('.member-dir-tab-btn [data-ko][data-en], .awards-archive-tab-btn [data-ko][data-en], #dashboard [data-ko][data-en], #donate [data-ko][data-en], #skip-to-content[data-ko][data-en], #btn-open-privacy-modal[data-ko][data-en], #footer-privacy-notice-btn[data-ko][data-en], #privacy-notice-modal [data-ko][data-en]').forEach(el => {
             el.innerHTML = (lang === 'en') ? el.getAttribute('data-en') : el.getAttribute('data-ko');
         });
         const expandLabel = document.getElementById('gallery-expand-label');
