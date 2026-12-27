@@ -442,6 +442,8 @@
         '핸드볼부': 'Handball Team',
         '태권도 시범단': 'TKD Demo Team',
         '태권도 겨루기부': 'TKD Kyorugi Team',
+        '태권도 겨루기부(남)': "TKD Kyorugi Team (Men's)",
+        '태권도 겨루기부(여)': "TKD Kyorugi Team (Women's)",
         '태권도 품새부': 'TKD Poomsae Team',
         'AT Center (센터 AT)': 'AT Center',
         'AT Center (센터)': 'AT Center'
@@ -905,6 +907,8 @@
             .replace(/배드민턴부/g, 'Badminton Team')
             .replace(/핸드볼부/g, 'Handball Team')
             .replace(/태권도 시범단/g, 'TKD Demo Team')
+            .replace(/태권도 겨루기부\(남\)/g, "TKD Kyorugi Team (Men's)")
+            .replace(/태권도 겨루기부\(여\)/g, "TKD Kyorugi Team (Women's)")
             .replace(/태권도 겨루기부/g, 'TKD Kyorugi Team')
             .replace(/태권도 품새부/g, 'TKD Poomsae Team')
             .replace(/전담 AT/g, 'Head AT')
