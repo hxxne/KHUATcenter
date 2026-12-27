@@ -1165,8 +1165,9 @@
             }
             if (countEl && countEl.dataset.koOrig !== undefined) {
                 const koCount = countEl.dataset.koOrig.trim();
+                const explicitEn = countEl.getAttribute('data-en');
                 countEl.innerHTML = (lang === 'en')
-                    ? koCount.replace('명', ' ATs')
+                    ? (explicitEn || koCount.replace('명', ' ATs'))
                     : countEl.dataset.koOrig;
             }
         });
@@ -1310,8 +1311,8 @@
             opt.textContent = (lang === 'en') ? (inquiryTypeOptionMap[val] || opt.dataset.koOrig) : opt.dataset.koOrig;
         });
 
-        // 10) 통합 멤버 디렉토리 & 역대 기록 아카이브 탭 라벨 / 후원 기부자 명단 / 활동사진 더보기 동기화
-        document.querySelectorAll('.member-dir-tab-btn [data-ko][data-en], .awards-archive-tab-btn [data-ko][data-en], #dashboard [data-ko][data-en], #donate [data-ko][data-en], #skip-to-content[data-ko][data-en], #btn-open-privacy-modal[data-ko][data-en], #footer-privacy-notice-btn[data-ko][data-en], #privacy-notice-modal [data-ko][data-en]').forEach(el => {
+        // 10) 통합 멤버 디렉토리 & 역대 기록 아카이브 탭 라벨 / 후원 기부자 명단 / 보조 빈 상태 / 활동사진 더보기 동기화
+        document.querySelectorAll('.member-dir-tab-btn [data-ko][data-en], .awards-archive-tab-btn [data-ko][data-en], #dashboard [data-ko][data-en], #donate [data-ko][data-en], #member-panel-assistant .assistant-empty-notice [data-ko][data-en], #skip-to-content[data-ko][data-en], #btn-open-privacy-modal[data-ko][data-en], #footer-privacy-notice-btn[data-ko][data-en], #privacy-notice-modal [data-ko][data-en]').forEach(el => {
             el.innerHTML = (lang === 'en') ? el.getAttribute('data-en') : el.getAttribute('data-ko');
         });
         const expandLabel = document.getElementById('gallery-expand-label');
