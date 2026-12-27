@@ -1449,10 +1449,15 @@ html[lang="en"] .about-detail .pc-br {
     height: 100%;
     object-fit: cover;
     object-position: top center;
+    image-rendering: auto;
+    transform: translate3d(0, 0, 0);
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    will-change: transform;
     transition: transform 0.55s var(--ease-expo);
 }
 .modern-profile-card:hover .modern-avatar-container img {
-    transform: scale(1.045);
+    transform: translate3d(0, 0, 0) scale(1.045);
 }
 
 .modern-avatar-img-fallback {
